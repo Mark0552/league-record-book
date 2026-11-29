@@ -121,19 +121,19 @@
   },
   {
    "owner": "Cliff",
-   "pct": 92.2
-  },
-  {
-   "owner": "Steve",
-   "pct": 49.1
+   "pct": 92.3
   },
   {
    "owner": "Clancy",
-   "pct": 46.7
+   "pct": 47.6
+  },
+  {
+   "owner": "Steve",
+   "pct": 47.2
   },
   {
    "owner": "Mark",
-   "pct": 13.2
+   "pct": 14.1
   },
   {
    "owner": "Sam",
@@ -169,7 +169,7 @@
   },
   {
    "a": "Clancy",
-   "pa": 101.0,
+   "pa": 100.9,
    "b": "Martin",
    "pb": 128.0
   },
@@ -181,15 +181,15 @@
   },
   {
    "a": "Mark",
-   "pa": 113.9,
+   "pa": 113.8,
    "b": "Steve",
-   "pb": 99.4
+   "pb": 94.8
   },
   {
    "a": "Will",
    "pa": 109.9,
    "b": "Lerch",
-   "pb": 117.7
+   "pb": 117.6
   }
  ],
  "elim": [
@@ -226,11 +226,6 @@
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
  "paths": [
-  {
-   "owner": "Sam",
-   "rec": "4-7",
-   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Cliff (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 6-way tie at 7-7 for the last 3 spots. The tie crosses divisions, so it falls to season points-for: Sam (1176.4) must out-score 3 of the 5 \u2014 at minimum overtaking Mark, currently 46.4 points ahead. Simulated odds: 2.0%."
-  },
   {
    "owner": "Luke",
    "rec": "4-7",
@@ -571,32 +566,32 @@
   },
   "12": {
    "playoffs": {
-    "Mark": 13.2,
-    "Clancy": 46.7,
+    "Mark": 14.1,
+    "Clancy": 47.6,
     "Will": 0.0,
     "Sam": 2.0,
-    "Steve": 49.1,
+    "Steve": 47.2,
     "Timmy": 0.0,
     "Bob": 99.9,
     "Lerch": 99.1,
     "Martin": 98.1,
     "Luke": 0.0,
     "Austin": 99.7,
-    "Cliff": 92.2
+    "Cliff": 92.3
    },
    "champ": {
-    "Mark": 0.94,
-    "Clancy": 6.0,
+    "Mark": 1.0,
+    "Clancy": 6.12,
     "Will": 0.0,
-    "Sam": 0.26,
-    "Steve": 6.83,
+    "Sam": 0.27,
+    "Steve": 6.58,
     "Timmy": 0.0,
     "Bob": 8.78,
-    "Lerch": 26.62,
-    "Martin": 16.43,
+    "Lerch": 26.64,
+    "Martin": 16.45,
     "Luke": 0.0,
     "Austin": 20.63,
-    "Cliff": 13.51
+    "Cliff": 13.53
    }
   }
  },
@@ -876,7 +871,7 @@
   ],
   "proj": {
    "Mark": {
-    "12": 113.9,
+    "12": 113.8,
     "13": 79.5,
     "14": 83.9,
     "15": 82.7,
@@ -884,7 +879,7 @@
     "17": 80.8
    },
    "Clancy": {
-    "12": 101.0,
+    "12": 100.9,
     "13": 91.5,
     "14": 93.0,
     "15": 99.3,
@@ -908,7 +903,7 @@
     "17": 97.8
    },
    "Steve": {
-    "12": 99.4,
+    "12": 94.8,
     "13": 82.3,
     "14": 95.4,
     "15": 92.2,
@@ -932,7 +927,7 @@
     "17": 86.9
    },
    "Lerch": {
-    "12": 117.7,
+    "12": 117.6,
     "13": 87.1,
     "14": 90.5,
     "15": 99.0,
@@ -1825,7 +1820,7 @@
      "pos": "WR",
      "n": "Tee Higgins",
      "pw": {
-      "12": 13.1,
+      "12": 0,
       "13": 12.6,
       "14": 12.4,
       "15": 13.1,
