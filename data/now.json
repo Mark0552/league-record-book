@@ -113,7 +113,7 @@
   },
   {
    "owner": "Lerch",
-   "pct": 99.1
+   "pct": 99.2
   },
   {
    "owner": "Martin",
@@ -125,11 +125,11 @@
   },
   {
    "owner": "Steve",
-   "pct": 48.3
+   "pct": 48.4
   },
   {
    "owner": "Clancy",
-   "pct": 47.1
+   "pct": 47.0
   },
   {
    "owner": "Mark",
@@ -159,19 +159,19 @@
    "a": "Sam",
    "pa": 107.8,
    "b": "Timmy",
-   "pb": 88.4
+   "pb": 88.6
   },
   {
    "a": "Bob",
-   "pa": 129.0,
+   "pa": 128.9,
    "b": "Austin",
    "pb": 109.0
   },
   {
    "a": "Clancy",
-   "pa": 101.2,
+   "pa": 101.1,
    "b": "Martin",
-   "pb": 128.0
+   "pb": 128.1
   },
   {
    "a": "Luke",
@@ -189,7 +189,7 @@
    "a": "Will",
    "pa": 109.8,
    "b": "Lerch",
-   "pb": 118.5
+   "pb": 119.6
   }
  ],
  "elim": [
@@ -226,6 +226,11 @@
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
  "paths": [
+  {
+   "owner": "Sam",
+   "rec": "4-7",
+   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Cliff (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 6-way tie at 7-7 for the last 3 spots. The tie crosses divisions, so it falls to season points-for: Sam (1176.4) must out-score 3 of the 5 \u2014 at minimum overtaking Mark, currently 46.4 points ahead. Simulated odds: 2.0%."
+  },
   {
    "owner": "Luke",
    "rec": "4-7",
@@ -567,31 +572,31 @@
   "12": {
    "playoffs": {
     "Mark": 13.5,
-    "Clancy": 47.1,
+    "Clancy": 47.0,
     "Will": 0.0,
     "Sam": 2.0,
-    "Steve": 48.3,
+    "Steve": 48.4,
     "Timmy": 0.0,
     "Bob": 99.9,
-    "Lerch": 99.1,
+    "Lerch": 99.2,
     "Martin": 98.1,
     "Luke": 0.0,
     "Austin": 99.7,
     "Cliff": 92.2
    },
    "champ": {
-    "Mark": 0.96,
+    "Mark": 0.95,
     "Clancy": 6.05,
     "Will": 0.0,
     "Sam": 0.27,
     "Steve": 6.72,
     "Timmy": 0.0,
-    "Bob": 8.76,
-    "Lerch": 26.71,
-    "Martin": 16.43,
+    "Bob": 8.74,
+    "Lerch": 26.82,
+    "Martin": 16.42,
     "Luke": 0.0,
-    "Austin": 20.64,
-    "Cliff": 13.46
+    "Austin": 20.6,
+    "Cliff": 13.43
    }
   }
  },
@@ -879,7 +884,7 @@
     "17": 80.8
    },
    "Clancy": {
-    "12": 101.2,
+    "12": 101.1,
     "13": 91.4,
     "14": 93.0,
     "15": 99.3,
@@ -911,7 +916,7 @@
     "17": 98.7
    },
    "Timmy": {
-    "12": 88.4,
+    "12": 88.6,
     "13": 73.5,
     "14": 80.9,
     "15": 80.3,
@@ -919,7 +924,7 @@
     "17": 80.4
    },
    "Bob": {
-    "12": 129.0,
+    "12": 128.9,
     "13": 93.3,
     "14": 79.3,
     "15": 91.4,
@@ -927,7 +932,7 @@
     "17": 86.9
    },
    "Lerch": {
-    "12": 118.5,
+    "12": 119.6,
     "13": 87.1,
     "14": 90.5,
     "15": 99.0,
@@ -935,7 +940,7 @@
     "17": 102.2
    },
    "Martin": {
-    "12": 128.0,
+    "12": 128.1,
     "13": 95.6,
     "14": 95.0,
     "15": 96.9,
@@ -1239,7 +1244,7 @@
      "pos": "WR",
      "n": "Cooper Kupp",
      "pw": {
-      "12": 4.8,
+      "12": 4.7,
       "13": 5.4,
       "14": 4.3,
       "15": 4.3,
@@ -1557,7 +1562,7 @@
      "pos": "RB",
      "n": "Cam Skattebo",
      "pw": {
-      "12": 15.5,
+      "12": 15.4,
       "13": 12.4,
       "14": 10.6,
       "15": 13.9,
@@ -1583,7 +1588,7 @@
      "pos": "QB",
      "n": "Tyler Shough",
      "pw": {
-      "12": 15.2,
+      "12": 15.1,
       "13": 15.6,
       "14": 15.6,
       "15": 14.4,
@@ -1596,7 +1601,7 @@
      "pos": "WR",
      "n": "Antonio Williams",
      "pw": {
-      "12": 8.7,
+      "12": 8.8,
       "13": 9.5,
       "14": 8.3,
       "15": 8.6,
@@ -1687,7 +1692,7 @@
      "pos": "WR",
      "n": "Zay Flowers",
      "pw": {
-      "12": 12.3,
+      "12": 12.4,
       "13": 0,
       "14": 12.1,
       "15": 12.3,
@@ -1940,7 +1945,7 @@
      "pos": "WR",
      "n": "Stefon Diggs",
      "pw": {
-      "12": 10.6,
+      "12": 10.7,
       "13": 11.6,
       "14": 10.2,
       "15": 10.5,
@@ -2031,7 +2036,7 @@
      "pos": "RB",
      "n": "Travis Etienne Jr.",
      "pw": {
-      "12": 10.6,
+      "12": 10.8,
       "13": 10.2,
       "14": 11.0,
       "15": 8.3,
@@ -2057,7 +2062,7 @@
      "pos": "RB",
      "n": "Zonovan Knight",
      "pw": {
-      "12": 7.5,
+      "12": 7.6,
       "13": 8.1,
       "14": 0,
       "15": 2.3,
@@ -2072,7 +2077,7 @@
      "pos": "QB",
      "n": "Jayden Daniels",
      "pw": {
-      "12": 21.3,
+      "12": 21.4,
       "13": 21.7,
       "14": 18.8,
       "15": 20.4,
@@ -2138,7 +2143,7 @@
      "pos": "TE",
      "n": "Mike Gesicki",
      "pw": {
-      "12": 7.1,
+      "12": 7.5,
       "13": 6.4,
       "14": 6.8,
       "15": 7.0,
@@ -2151,7 +2156,7 @@
      "pos": "TE",
      "n": "Dalton Schultz",
      "pw": {
-      "12": 6.6,
+      "12": 6.7,
       "13": 6.1,
       "14": 7.5,
       "15": 5.6,
@@ -2242,7 +2247,7 @@
      "pos": "WR",
      "n": "Jaxon Smith-Njigba",
      "pw": {
-      "12": 18.7,
+      "12": 18.6,
       "13": 21.3,
       "14": 18.0,
       "15": 17.8,
@@ -2296,7 +2301,7 @@
      "pos": "RB",
      "n": "Alvin Kamara",
      "pw": {
-      "12": 5.1,
+      "12": 5.6,
       "13": 4.9,
       "14": 5.2,
       "15": 4.1,
@@ -2322,7 +2327,7 @@
      "pos": "QB",
      "n": "Sam Darnold",
      "pw": {
-      "12": 13.4,
+      "12": 13.3,
       "13": 18.8,
       "14": 14.4,
       "15": 14.1,
@@ -2335,7 +2340,7 @@
      "pos": "QB",
      "n": "Joe Burrow",
      "pw": {
-      "12": 22.6,
+      "12": 22.4,
       "13": 20.0,
       "14": 19.6,
       "15": 21.1,
@@ -2348,7 +2353,7 @@
      "pos": "WR",
      "n": "Ja'Marr Chase",
      "pw": {
-      "12": 18.0,
+      "12": 18.4,
       "13": 16.9,
       "14": 16.7,
       "15": 17.4,
@@ -2480,7 +2485,7 @@
      "pos": "RB",
      "n": "David Montgomery",
      "pw": {
-      "12": 10.1,
+      "12": 10.2,
       "13": 8.8,
       "14": 10.0,
       "15": 8.6,
@@ -2558,7 +2563,7 @@
      "pos": "WR",
      "n": "Tank Dell",
      "pw": {
-      "12": 7.2,
+      "12": 7.3,
       "13": 6.5,
       "14": 6.7,
       "15": 6.5,
@@ -2969,7 +2974,7 @@
      "pos": "RB",
      "n": "Woody Marks",
      "pw": {
-      "12": 7.6,
+      "12": 7.7,
       "13": 7.1,
       "14": 8.1,
       "15": 7.0,
@@ -3073,7 +3078,7 @@
      "pos": "QB",
      "n": "C.J. Stroud",
      "pw": {
-      "12": 20.8,
+      "12": 20.9,
       "13": 17.6,
       "14": 19.9,
       "15": 16.7,
