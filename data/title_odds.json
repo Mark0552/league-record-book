@@ -4,66 +4,66 @@
  "odds": [
   {
    "owner": "Lerch",
-   "playoffs": 98.44,
-   "bye": 29.04,
-   "final": 40.79,
-   "champ": 23.105
+   "playoffs": 98.42,
+   "bye": 28.13,
+   "final": 40.61,
+   "champ": 22.988
   },
   {
    "owner": "Austin",
    "playoffs": 99.97,
-   "bye": 25.55,
-   "final": 40.02,
-   "champ": 20.935
+   "bye": 25.04,
+   "final": 39.95,
+   "champ": 20.91
   },
   {
    "owner": "Martin",
    "playoffs": 99.95,
-   "bye": 19.12,
-   "final": 31.79,
-   "champ": 16.63
+   "bye": 18.93,
+   "final": 31.78,
+   "champ": 16.637
   },
   {
    "owner": "Cliff",
-   "playoffs": 94.35,
-   "bye": 65.62,
-   "final": 32.37,
-   "champ": 16.461
+   "playoffs": 94.38,
+   "bye": 66.42,
+   "final": 32.51,
+   "champ": 16.525
   },
   {
    "owner": "Bob",
    "playoffs": 99.98,
-   "bye": 55.33,
-   "final": 24.52,
-   "champ": 8.919
+   "bye": 56.03,
+   "final": 24.61,
+   "champ": 8.961
   },
   {
    "owner": "Clancy",
-   "playoffs": 46.74,
+   "playoffs": 46.67,
    "bye": 0.0,
-   "final": 14.6,
-   "champ": 6.397
+   "final": 14.56,
+   "champ": 6.387
   },
   {
    "owner": "Steve",
-   "playoffs": 41.32,
-   "bye": 2.17,
-   "final": 11.54,
-   "champ": 5.952
+   "playoffs": 41.4,
+   "bye": 2.24,
+   "final": 11.6,
+   "champ": 5.976
   },
   {
    "owner": "Mark",
-   "playoffs": 18.68,
-   "bye": 3.17,
-   "final": 4.24,
-   "champ": 1.538
+   "playoffs": 18.66,
+   "bye": 3.21,
+   "final": 4.25,
+   "champ": 1.551
   },
   {
    "owner": "Sam",
-   "playoffs": 0.54,
+   "playoffs": 0.55,
    "bye": 0.0,
    "final": 0.13,
-   "champ": 0.063
+   "champ": 0.065
   },
   {
    "owner": "Will",
