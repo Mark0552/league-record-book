@@ -336,29 +336,29 @@
     "Mark": 17.3,
     "Clancy": 45.4,
     "Will": 0.0,
-    "Sam": 0.5,
-    "Steve": 43.8,
+    "Sam": 0.6,
+    "Steve": 43.9,
     "Timmy": 0.0,
     "Bob": 100.0,
-    "Lerch": 98.5,
-    "Martin": 99.9,
+    "Lerch": 98.4,
+    "Martin": 100.0,
     "Luke": 0.0,
     "Austin": 100.0,
     "Cliff": 94.6
    },
    "champ": {
-    "Mark": 1.4,
-    "Clancy": 6.24,
+    "Mark": 1.41,
+    "Clancy": 6.21,
     "Will": 0.0,
     "Sam": 0.07,
-    "Steve": 6.37,
+    "Steve": 6.4,
     "Timmy": 0.0,
-    "Bob": 9.07,
-    "Lerch": 23.51,
-    "Martin": 16.47,
+    "Bob": 9.04,
+    "Lerch": 23.4,
+    "Martin": 16.52,
     "Luke": 0.0,
-    "Austin": 20.68,
-    "Cliff": 16.19
+    "Austin": 20.73,
+    "Cliff": 16.23
    }
   }
  }
