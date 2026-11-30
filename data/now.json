@@ -159,29 +159,29 @@
    "a": "Sam",
    "pa": 87.4,
    "b": "Timmy",
-   "pb": 99.8
+   "pb": 99.6
   },
   {
    "a": "Bob",
-   "pa": 116.2,
+   "pa": 114.9,
    "b": "Austin",
-   "pb": 108.9
+   "pb": 108.8
   },
   {
    "a": "Clancy",
-   "pa": 87.6,
+   "pa": 87.4,
    "b": "Martin",
    "pb": 129.8
   },
   {
    "a": "Luke",
-   "pa": 111.3,
+   "pa": 111.1,
    "b": "Cliff",
-   "pb": 123.8
+   "pb": 123.5
   },
   {
    "a": "Mark",
-   "pa": 128.4,
+   "pa": 128.2,
    "b": "Steve",
    "pb": 100.2
   },
@@ -189,7 +189,7 @@
    "a": "Will",
    "pa": 157.5,
    "b": "Lerch",
-   "pb": 108.7
+   "pb": 108.9
   }
  ],
  "elim": [
@@ -206,12 +206,13 @@
   {
    "owner": "Luke",
    "needs": [
-    "Loses to Cliff",
-    "Plus one of: Clancy beats Martin  |  Steve beats Mark"
+    "One of: Clancy beats Martin  |  Steve beats Mark"
    ],
    "brinkneeds": [
-    "One of: Clancy beats Martin  |  Cliff beats Luke  |  Steve beats Mark"
-   ]
+    "Martin beats Clancy",
+    "Mark beats Steve"
+   ],
+   "allout": "week"
   }
  ],
  "elimnote": "Shown only when no combination of results and tiebreakers could save the team \u2014 a spot still reachable via a points-for tiebreak counts as alive.",
@@ -229,12 +230,12 @@
   {
    "owner": "Sam",
    "rec": "4-7",
-   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Cliff (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 6-way tie at 7-7 for the last 3 spots. The tie crosses divisions, so it falls to season points-for: Sam (1176.4) must out-score 3 of the 5 \u2014 at minimum overtaking Mark, currently 46.4 points ahead. Simulated odds: 0.6%."
+   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 5-way tie at 7-7 for the last 2 spots. The tie crosses divisions, so it falls to season points-for: Sam (1176.4) must out-score 3 of the 4 \u2014 at minimum overtaking Martin, currently 88.9 points ahead. Simulated odds: 0.6%."
   },
   {
    "owner": "Luke",
-   "rec": "4-7",
-   "text": "Even winning out only gets Luke to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Cliff (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 6-way tie at 7-7 for the last 3 spots. The tie crosses divisions, so it falls to season points-for: Luke (1088.6) must out-score 3 of the 5 \u2014 at minimum overtaking Mark, currently 134.3 points ahead. Simulated odds: 0.0%."
+   "rec": "4-8",
+   "text": "Even winning out only gets Luke to 6-8 \u2014 and the path needs the middle to collapse: Clancy (6-5) can't win again; Steve (6-5) can't win again; Mark (5-6) can win at most 1 more; Sam (4-7) can win at most 2 more. That leaves a 5-way tie at 6-8 for the last spot. The tie crosses divisions, so it falls to season points-for: Luke (1088.6) must out-score 4 of the 4 \u2014 at minimum overtaking Steve, currently 198.4 points ahead. Simulated odds: 0.0%."
   }
  ],
  "pathnote": "The easiest surviving world from a search of the remaining schedule, shown for teams under 2% simulated playoff odds. Records include this week's finished games; points-for totals run through the last fully scored week.",
@@ -586,17 +587,17 @@
    },
    "champ": {
     "Mark": 1.61,
-    "Clancy": 6.75,
+    "Clancy": 6.74,
     "Will": 0.0,
     "Sam": 0.07,
-    "Steve": 5.68,
+    "Steve": 5.69,
     "Timmy": 0.0,
-    "Bob": 9.56,
+    "Bob": 9.55,
     "Lerch": 22.93,
     "Martin": 16.48,
     "Luke": 0.0,
-    "Austin": 20.07,
-    "Cliff": 16.84
+    "Austin": 20.08,
+    "Cliff": 16.85
    }
   }
  },
@@ -605,8 +606,7 @@
    "owner": "Bob",
    "kind": "spot",
    "needs": [
-    "Bob beats Austin",
-    "Plus one of: Martin beats Clancy  |  Luke beats Cliff  |  Mark beats Steve"
+    "One of: Martin beats Clancy  |  Mark beats Steve"
    ]
   },
   {
@@ -614,15 +614,7 @@
    "kind": "spot",
    "needs": [
     "Lerch beats Will",
-    "Plus one of: Martin beats Clancy  |  Luke beats Cliff  |  Mark beats Steve"
-   ]
-  },
-  {
-   "owner": "Austin",
-   "kind": "spot",
-   "needs": [
-    "Austin beats Bob",
-    "Plus one of: Martin beats Clancy  |  Luke beats Cliff  |  Mark beats Steve"
+    "Plus one of: Martin beats Clancy  |  Mark beats Steve"
    ]
   }
  ],
@@ -876,7 +868,7 @@
   ],
   "proj": {
    "Mark": {
-    "12": 128.4,
+    "12": 128.2,
     "13": 79.7,
     "14": 84.1,
     "15": 83.0,
@@ -884,7 +876,7 @@
     "17": 81.0
    },
    "Clancy": {
-    "12": 87.6,
+    "12": 87.4,
     "13": 91.8,
     "14": 93.5,
     "15": 99.8,
@@ -916,7 +908,7 @@
     "17": 98.6
    },
    "Timmy": {
-    "12": 99.8,
+    "12": 99.6,
     "13": 72.9,
     "14": 80.2,
     "15": 79.6,
@@ -924,7 +916,7 @@
     "17": 79.7
    },
    "Bob": {
-    "12": 116.2,
+    "12": 114.9,
     "13": 93.5,
     "14": 79.5,
     "15": 91.6,
@@ -932,7 +924,7 @@
     "17": 86.8
    },
    "Lerch": {
-    "12": 108.7,
+    "12": 108.9,
     "13": 86.7,
     "14": 90.0,
     "15": 98.6,
@@ -948,7 +940,7 @@
     "17": 99.8
    },
    "Luke": {
-    "12": 111.3,
+    "12": 111.1,
     "13": 89.1,
     "14": 94.0,
     "15": 81.9,
@@ -956,7 +948,7 @@
     "17": 87.5
    },
    "Austin": {
-    "12": 108.9,
+    "12": 108.8,
     "13": 95.9,
     "14": 91.9,
     "15": 98.2,
@@ -964,7 +956,7 @@
     "17": 99.2
    },
    "Cliff": {
-    "12": 123.8,
+    "12": 123.5,
     "13": 89.4,
     "14": 98.2,
     "15": 92.1,
@@ -987,18 +979,18 @@
    "Cliff": 19.3
   },
   "sdw": {
-   "Mark": 19.3,
+   "Mark": 19.2,
    "Clancy": 4.0,
    "Will": 8.1,
    "Sam": 13.3,
    "Steve": 4.0,
    "Timmy": 9.8,
-   "Bob": 2.5,
-   "Lerch": 7.8,
+   "Bob": 0.0,
+   "Lerch": 7.4,
    "Martin": 11.0,
-   "Luke": 0.8,
-   "Austin": 1.0,
-   "Cliff": 1.0
+   "Luke": 0.0,
+   "Austin": 0.0,
+   "Cliff": 0.0
   },
   "tradepool": {
    "Mark": [
@@ -3507,6 +3499,9 @@
    "Cliff"
   ],
   "played": 11,
-  "final": {}
+  "final": {
+   "12|Bob|Austin": "Bob",
+   "12|Luke|Cliff": "Cliff"
+  }
  }
 }
