@@ -129,15 +129,15 @@
   },
   {
    "owner": "Steve",
-   "pct": 38.6
+   "pct": 38.5
   },
   {
    "owner": "Mark",
-   "pct": 19.2
+   "pct": 19.3
   },
   {
    "owner": "Sam",
-   "pct": 0.3
+   "pct": 0.4
   },
   {
    "owner": "Will",
@@ -159,7 +159,7 @@
    "a": "Sam",
    "pa": 87.4,
    "b": "Timmy",
-   "pb": 104.8
+   "pb": 104.3
   },
   {
    "a": "Bob",
@@ -171,7 +171,7 @@
    "a": "Clancy",
    "pa": 87.4,
    "b": "Martin",
-   "pb": 131.8
+   "pb": 131.4
   },
   {
    "a": "Luke",
@@ -181,15 +181,15 @@
   },
   {
    "a": "Mark",
-   "pa": 126.0,
+   "pa": 125.7,
    "b": "Steve",
-   "pb": 99.0
+   "pb": 98.6
   },
   {
    "a": "Will",
    "pa": 157.5,
    "b": "Lerch",
-   "pb": 107.2
+   "pb": 106.8
   }
  ],
  "elim": [
@@ -222,7 +222,7 @@
    "needs": [
     "Loses to Steve"
    ],
-   "odds": 1.0
+   "odds": 1.1
   }
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
@@ -230,7 +230,7 @@
   {
    "owner": "Sam",
    "rec": "4-7",
-   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 5-way tie at 7-7 for the last 2 spots. The tie crosses divisions, so it falls to season points-for: Sam (1176.4) must out-score 3 of the 4 \u2014 at minimum overtaking Martin, currently 88.9 points ahead. Simulated odds: 0.3%."
+   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 5-way tie at 7-7 for the last 2 spots. The tie crosses divisions, so it falls to season points-for: Sam (1176.4) must out-score 3 of the 4 \u2014 at minimum overtaking Martin, currently 88.9 points ahead. Simulated odds: 0.4%."
   },
   {
    "owner": "Luke",
@@ -572,11 +572,11 @@
   },
   "12": {
    "playoffs": {
-    "Mark": 19.2,
+    "Mark": 19.3,
     "Clancy": 49.0,
     "Will": 0.0,
-    "Sam": 0.3,
-    "Steve": 38.6,
+    "Sam": 0.4,
+    "Steve": 38.5,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 98.7,
@@ -587,17 +587,17 @@
    },
    "champ": {
     "Mark": 1.64,
-    "Clancy": 6.87,
+    "Clancy": 6.88,
     "Will": 0.0,
     "Sam": 0.04,
-    "Steve": 5.49,
+    "Steve": 5.47,
     "Timmy": 0.0,
     "Bob": 9.59,
     "Lerch": 22.89,
-    "Martin": 16.5,
+    "Martin": 16.48,
     "Luke": 0.0,
-    "Austin": 20.07,
-    "Cliff": 16.91
+    "Austin": 20.08,
+    "Cliff": 16.92
    }
   }
  },
@@ -868,7 +868,7 @@
   ],
   "proj": {
    "Mark": {
-    "12": 126.0,
+    "12": 125.7,
     "13": 79.7,
     "14": 84.1,
     "15": 83.0,
@@ -900,7 +900,7 @@
     "17": 97.9
    },
    "Steve": {
-    "12": 99.0,
+    "12": 98.6,
     "13": 82.3,
     "14": 95.3,
     "15": 92.2,
@@ -908,7 +908,7 @@
     "17": 98.6
    },
    "Timmy": {
-    "12": 104.8,
+    "12": 104.3,
     "13": 73.0,
     "14": 80.2,
     "15": 79.6,
@@ -924,7 +924,7 @@
     "17": 86.8
    },
    "Lerch": {
-    "12": 107.2,
+    "12": 106.8,
     "13": 86.9,
     "14": 90.0,
     "15": 98.6,
@@ -932,7 +932,7 @@
     "17": 101.7
    },
    "Martin": {
-    "12": 131.8,
+    "12": 131.4,
     "13": 94.8,
     "14": 94.6,
     "15": 96.4,
@@ -979,15 +979,15 @@
    "Cliff": 19.3
   },
   "sdw": {
-   "Mark": 16.2,
+   "Mark": 16.0,
    "Clancy": 4.0,
    "Will": 8.1,
    "Sam": 13.3,
-   "Steve": 2.6,
-   "Timmy": 6.3,
+   "Steve": 2.5,
+   "Timmy": 6.1,
    "Bob": 0.0,
-   "Lerch": 4.8,
-   "Martin": 7.1,
+   "Lerch": 4.7,
+   "Martin": 6.9,
    "Luke": 0.0,
    "Austin": 0.0,
    "Cliff": 0.0
