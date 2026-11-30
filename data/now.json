@@ -117,27 +117,27 @@
   },
   {
    "owner": "Lerch",
-   "pct": 98.8
+   "pct": 98.7
   },
   {
    "owner": "Cliff",
-   "pct": 94.1
+   "pct": 94.2
   },
   {
    "owner": "Clancy",
-   "pct": 48.9
+   "pct": 48.8
   },
   {
    "owner": "Steve",
-   "pct": 38.8
+   "pct": 38.9
   },
   {
    "owner": "Mark",
-   "pct": 19.3
+   "pct": 19.2
   },
   {
    "owner": "Sam",
-   "pct": 0.2
+   "pct": 0.3
   },
   {
    "owner": "Will",
@@ -159,7 +159,7 @@
    "a": "Sam",
    "pa": 87.4,
    "b": "Timmy",
-   "pb": 109.1
+   "pb": 108.6
   },
   {
    "a": "Bob",
@@ -171,7 +171,7 @@
    "a": "Clancy",
    "pa": 87.4,
    "b": "Martin",
-   "pb": 129.4
+   "pb": 128.9
   },
   {
    "a": "Luke",
@@ -181,15 +181,15 @@
   },
   {
    "a": "Mark",
-   "pa": 126.5,
+   "pa": 126.2,
    "b": "Steve",
-   "pb": 97.3
+   "pb": 97.7
   },
   {
    "a": "Will",
    "pa": 157.5,
    "b": "Lerch",
-   "pb": 108.5
+   "pb": 108.1
   }
  ],
  "elim": [
@@ -222,7 +222,7 @@
    "needs": [
     "Loses to Steve"
    ],
-   "odds": 1.0
+   "odds": 1.1
   }
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
@@ -230,7 +230,7 @@
   {
    "owner": "Sam",
    "rec": "4-7",
-   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 5-way tie at 7-7 for the last 2 spots. The tie crosses divisions, so it falls to season points-for: Sam (1176.4) must out-score 3 of the 4 \u2014 at minimum overtaking Martin, currently 88.9 points ahead. Simulated odds: 0.2%."
+   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 5-way tie at 7-7 for the last 2 spots. The tie crosses divisions, so it falls to season points-for: Sam (1176.4) must out-score 3 of the 4 \u2014 at minimum overtaking Martin, currently 88.9 points ahead. Simulated odds: 0.3%."
   },
   {
    "owner": "Luke",
@@ -572,31 +572,31 @@
   },
   "12": {
    "playoffs": {
-    "Mark": 19.3,
-    "Clancy": 48.9,
+    "Mark": 19.2,
+    "Clancy": 48.8,
     "Will": 0.0,
-    "Sam": 0.2,
-    "Steve": 38.8,
+    "Sam": 0.3,
+    "Steve": 38.9,
     "Timmy": 0.0,
     "Bob": 100.0,
-    "Lerch": 98.8,
+    "Lerch": 98.7,
     "Martin": 99.9,
     "Luke": 0.0,
     "Austin": 100.0,
-    "Cliff": 94.1
+    "Cliff": 94.2
    },
    "champ": {
-    "Mark": 1.64,
+    "Mark": 1.63,
     "Clancy": 6.85,
     "Will": 0.0,
     "Sam": 0.03,
-    "Steve": 5.55,
+    "Steve": 5.57,
     "Timmy": 0.0,
     "Bob": 9.6,
     "Lerch": 22.9,
-    "Martin": 16.47,
+    "Martin": 16.45,
     "Luke": 0.0,
-    "Austin": 20.08,
+    "Austin": 20.07,
     "Cliff": 16.9
    }
   }
@@ -868,7 +868,7 @@
   ],
   "proj": {
    "Mark": {
-    "12": 126.5,
+    "12": 126.2,
     "13": 79.8,
     "14": 84.1,
     "15": 83.0,
@@ -900,7 +900,7 @@
     "17": 97.9
    },
    "Steve": {
-    "12": 97.3,
+    "12": 97.7,
     "13": 82.2,
     "14": 95.3,
     "15": 92.2,
@@ -908,7 +908,7 @@
     "17": 98.6
    },
    "Timmy": {
-    "12": 109.1,
+    "12": 108.6,
     "13": 73.0,
     "14": 80.2,
     "15": 79.6,
@@ -924,7 +924,7 @@
     "17": 86.8
    },
    "Lerch": {
-    "12": 108.5,
+    "12": 108.1,
     "13": 86.9,
     "14": 90.0,
     "15": 98.6,
@@ -932,7 +932,7 @@
     "17": 101.7
    },
    "Martin": {
-    "12": 129.4,
+    "12": 128.9,
     "13": 94.8,
     "14": 94.6,
     "15": 96.4,
@@ -979,15 +979,15 @@
    "Cliff": 19.3
   },
   "sdw": {
-   "Mark": 18.3,
+   "Mark": 18.2,
    "Clancy": 4.0,
    "Will": 8.1,
    "Sam": 13.3,
-   "Steve": 3.6,
-   "Timmy": 8.8,
+   "Steve": 3.5,
+   "Timmy": 8.6,
    "Bob": 0.0,
-   "Lerch": 6.7,
-   "Martin": 9.9,
+   "Lerch": 6.6,
+   "Martin": 9.8,
    "Luke": 0.0,
    "Austin": 0.0,
    "Cliff": 0.0
