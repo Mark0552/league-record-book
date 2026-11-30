@@ -125,11 +125,11 @@
   },
   {
    "owner": "Clancy",
-   "pct": 47.7
+   "pct": 47.6
   },
   {
    "owner": "Steve",
-   "pct": 36.9
+   "pct": 37.0
   },
   {
    "owner": "Mark",
@@ -137,7 +137,7 @@
   },
   {
    "owner": "Sam",
-   "pct": 0.5
+   "pct": 0.4
   },
   {
    "owner": "Will",
@@ -230,7 +230,7 @@
   {
    "owner": "Sam",
    "rec": "4-7",
-   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 5-way tie at 7-7 for the last 2 spots. The tie crosses divisions, so it falls to season points-for: Sam (1176.4) must out-score 3 of the 4 \u2014 at minimum overtaking Martin, currently 88.9 points ahead. Simulated odds: 0.5%."
+   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Martin (7-4) can't win again; Clancy (6-5) can win at most 1 more; Steve (6-5) can win at most 1 more; Mark (5-6) can win at most 2 more. That leaves a 5-way tie at 7-7 for the last 2 spots. The tie crosses divisions, so it falls to season points-for: Sam (1176.4) must out-score 3 of the 4 \u2014 at minimum overtaking Martin, currently 88.9 points ahead. Simulated odds: 0.4%."
   },
   {
    "owner": "Luke",
@@ -573,10 +573,10 @@
   "12": {
    "playoffs": {
     "Mark": 22.6,
-    "Clancy": 47.7,
+    "Clancy": 47.6,
     "Will": 0.0,
-    "Sam": 0.5,
-    "Steve": 36.9,
+    "Sam": 0.4,
+    "Steve": 37.0,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 98.7,
@@ -586,18 +586,18 @@
     "Cliff": 93.8
    },
    "champ": {
-    "Mark": 2.19,
-    "Clancy": 5.18,
+    "Mark": 2.18,
+    "Clancy": 5.16,
     "Will": 0.0,
     "Sam": 0.04,
-    "Steve": 4.98,
+    "Steve": 5.0,
     "Timmy": 0.0,
-    "Bob": 10.42,
-    "Lerch": 22.2,
-    "Martin": 17.36,
+    "Bob": 10.45,
+    "Lerch": 22.19,
+    "Martin": 17.35,
     "Luke": 0.0,
-    "Austin": 19.43,
-    "Cliff": 18.2
+    "Austin": 19.41,
+    "Cliff": 18.21
    }
   }
  },
@@ -869,7 +869,7 @@
   "proj": {
    "Mark": {
     "12": 124.1,
-    "13": 80.7,
+    "13": 80.5,
     "14": 86.9,
     "15": 85.2,
     "16": 91.6,
@@ -885,7 +885,7 @@
    },
    "Will": {
     "12": 157.5,
-    "13": 87.8,
+    "13": 87.6,
     "14": 85.4,
     "15": 87.0,
     "16": 93.3,
@@ -893,7 +893,7 @@
    },
    "Sam": {
     "12": 87.4,
-    "13": 86.2,
+    "13": 85.8,
     "14": 85.5,
     "15": 92.9,
     "16": 94.8,
@@ -901,7 +901,7 @@
    },
    "Steve": {
     "12": 98.0,
-    "13": 82.9,
+    "13": 82.8,
     "14": 94.5,
     "15": 91.6,
     "16": 99.6,
@@ -909,7 +909,7 @@
    },
    "Timmy": {
     "12": 98.7,
-    "13": 72.2,
+    "13": 72.4,
     "14": 81.2,
     "15": 80.5,
     "16": 78.8,
@@ -917,7 +917,7 @@
    },
    "Bob": {
     "12": 114.9,
-    "13": 94.7,
+    "13": 94.8,
     "14": 79.4,
     "15": 92.5,
     "16": 84.1,
@@ -941,7 +941,7 @@
    },
    "Luke": {
     "12": 111.1,
-    "13": 89.0,
+    "13": 88.9,
     "14": 94.7,
     "15": 82.8,
     "16": 85.3,
@@ -949,7 +949,7 @@
    },
    "Austin": {
     "12": 108.8,
-    "13": 95.1,
+    "13": 95.0,
     "14": 91.8,
     "15": 98.4,
     "16": 99.8,
@@ -1065,7 +1065,7 @@
      "n": "RJ Harvey",
      "pw": {
       "12": 0,
-      "13": 6.4,
+      "13": 6.3,
       "14": 6.4,
       "15": 6.7,
       "16": 5.6,
@@ -1157,7 +1157,7 @@
      "n": "Parker Washington",
      "pw": {
       "12": 0,
-      "13": 12.0,
+      "13": 11.9,
       "14": 12.3,
       "15": 12.9,
       "16": 14.9,
@@ -1224,7 +1224,7 @@
      "n": "Jonah Coleman",
      "pw": {
       "12": 15.4,
-      "13": 14.7,
+      "13": 14.6,
       "14": 15.0,
       "15": 15.8,
       "16": 12.9,
@@ -1409,7 +1409,7 @@
      "n": "Denzel Boston",
      "pw": {
       "12": 0,
-      "13": 9.0,
+      "13": 9.1,
       "14": 9.9,
       "15": 9.0,
       "16": 9.7,
@@ -1435,7 +1435,7 @@
      "n": "Trevor Lawrence",
      "pw": {
       "12": 21.4,
-      "13": 18.3,
+      "13": 18.1,
       "14": 17.7,
       "15": 18.4,
       "16": 22.4,
@@ -1594,7 +1594,7 @@
      "n": "Antonio Williams",
      "pw": {
       "12": 8.8,
-      "13": 9.2,
+      "13": 0,
       "14": 8.2,
       "15": 8.2,
       "16": 6.5,
@@ -1726,7 +1726,7 @@
      "n": "Bhayshul Tuten",
      "pw": {
       "12": 0,
-      "13": 13.9,
+      "13": 13.8,
       "14": 12.5,
       "15": 13.3,
       "16": 16.8,
@@ -1818,7 +1818,7 @@
      "n": "Tee Higgins",
      "pw": {
       "12": 0,
-      "13": 12.4,
+      "13": 12.3,
       "14": 12.2,
       "15": 13.0,
       "16": 13.8,
@@ -2070,7 +2070,7 @@
      "n": "Jayden Daniels",
      "pw": {
       "12": 21.3,
-      "13": 21.6,
+      "13": 21.8,
       "14": 18.3,
       "15": 20.0,
       "16": 14.7,
@@ -2281,7 +2281,7 @@
      "n": "Jacory Croskey-Merritt",
      "pw": {
       "12": 9.6,
-      "13": 9.7,
+      "13": 9.8,
       "14": 8.2,
       "15": 9.3,
       "16": 7.6,
@@ -2715,7 +2715,7 @@
      "n": "D'Andre Swift",
      "pw": {
       "12": 13.1,
-      "13": 12.9,
+      "13": 12.8,
       "14": 14.8,
       "15": 13.3,
       "16": 14.6,
@@ -2899,7 +2899,7 @@
      "n": "Josh Downs",
      "pw": {
       "12": 6.2,
-      "13": 7.8,
+      "13": 7.7,
       "14": 7.8,
       "15": 8.1,
       "16": 7.7,
@@ -2941,7 +2941,7 @@
      "n": "Caleb Williams",
      "pw": {
       "12": 18.4,
-      "13": 17.2,
+      "13": 17.1,
       "14": 18.8,
       "15": 16.6,
       "16": 17.8,
@@ -3058,7 +3058,7 @@
      "n": "Kenneth Walker III",
      "pw": {
       "12": 0,
-      "13": 16.8,
+      "13": 16.9,
       "14": 19.1,
       "15": 19.9,
       "16": 18.2,
@@ -3088,7 +3088,7 @@
     "TE": 6.1
    },
    "13": {
-    "QB": 15.5,
+    "QB": 15.4,
     "RB": 5.8,
     "WR": 6.5,
     "TE": 6.2
