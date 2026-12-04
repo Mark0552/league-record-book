@@ -118,23 +118,23 @@
   },
   {
    "owner": "Lerch",
-   "pct": 98.1
+   "pct": 98.2
   },
   {
    "owner": "Cliff",
-   "pct": 93.3
+   "pct": 93.5
   },
   {
    "owner": "Clancy",
-   "pct": 54.0
+   "pct": 54.3
   },
   {
    "owner": "Steve",
-   "pct": 27.8
+   "pct": 28.0
   },
   {
    "owner": "Mark",
-   "pct": 24.3
+   "pct": 23.6
   },
   {
    "owner": "Sam",
@@ -176,7 +176,7 @@
   },
   {
    "a": "Mark",
-   "pa": 99.7,
+   "pa": 98.2,
    "b": "Cliff",
    "pb": 106.9
   },
@@ -226,7 +226,7 @@
     "Loses to Cliff",
     "Plus one of: Clancy beats Timmy  |  Steve beats Will"
    ],
-   "odds": 4.4
+   "odds": 4.3
   },
   {
    "owner": "Clancy",
@@ -234,7 +234,7 @@
     "Loses to Timmy",
     "Plus one of: Mark beats Cliff  |  Steve beats Will"
    ],
-   "odds": 13.3
+   "odds": 13.4
   },
   {
    "owner": "Steve",
@@ -242,7 +242,7 @@
     "Loses to Will",
     "Plus one of: Clancy beats Timmy  |  Mark beats Cliff"
    ],
-   "odds": 12.1
+   "odds": 12.2
   }
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
@@ -617,32 +617,32 @@
   },
   "13": {
    "playoffs": {
-    "Mark": 24.3,
-    "Clancy": 54.0,
+    "Mark": 23.6,
+    "Clancy": 54.3,
     "Will": 0.0,
     "Sam": 2.5,
-    "Steve": 27.8,
+    "Steve": 28.0,
     "Timmy": 0.0,
     "Bob": 100.0,
-    "Lerch": 98.1,
+    "Lerch": 98.2,
     "Martin": 100.0,
     "Luke": 0.0,
     "Austin": 100.0,
-    "Cliff": 93.3
+    "Cliff": 93.5
    },
    "champ": {
-    "Mark": 3.33,
-    "Clancy": 5.16,
+    "Mark": 3.24,
+    "Clancy": 5.19,
     "Will": 0.0,
-    "Sam": 0.28,
-    "Steve": 2.87,
+    "Sam": 0.29,
+    "Steve": 2.88,
     "Timmy": 0.0,
     "Bob": 9.3,
-    "Lerch": 22.92,
-    "Martin": 17.51,
+    "Lerch": 22.85,
+    "Martin": 17.5,
     "Luke": 0.0,
-    "Austin": 20.86,
-    "Cliff": 17.78
+    "Austin": 20.85,
+    "Cliff": 17.9
    }
   }
  },
@@ -900,7 +900,7 @@
   ],
   "proj": {
    "Mark": {
-    "13": 99.7,
+    "13": 98.2,
     "14": 90.2,
     "15": 95.3,
     "16": 100.1,
@@ -1140,7 +1140,7 @@
      "pos": "WR",
      "n": "Deebo Samuel Sr.",
      "pw": {
-      "13": 8.7,
+      "13": 0,
       "14": 8.9,
       "15": 9.7,
       "16": 8.3,
