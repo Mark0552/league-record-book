@@ -126,11 +126,11 @@
   },
   {
    "owner": "Clancy",
-   "pct": 54.3
+   "pct": 54.2
   },
   {
    "owner": "Steve",
-   "pct": 28.0
+   "pct": 27.9
   },
   {
    "owner": "Mark",
@@ -138,7 +138,7 @@
   },
   {
    "owner": "Sam",
-   "pct": 2.5
+   "pct": 2.6
   },
   {
    "owner": "Will",
@@ -158,7 +158,7 @@
  "matchups": [
   {
    "a": "Sam",
-   "pa": 99.8,
+   "pa": 100.9,
    "b": "Bob",
    "pb": 97.1
   },
@@ -226,7 +226,7 @@
     "Loses to Cliff",
     "Plus one of: Clancy beats Timmy  |  Steve beats Will"
    ],
-   "odds": 4.3
+   "odds": 4.4
   },
   {
    "owner": "Clancy",
@@ -234,7 +234,7 @@
     "Loses to Timmy",
     "Plus one of: Mark beats Cliff  |  Steve beats Will"
    ],
-   "odds": 13.4
+   "odds": 13.3
   },
   {
    "owner": "Steve",
@@ -618,10 +618,10 @@
   "13": {
    "playoffs": {
     "Mark": 23.6,
-    "Clancy": 54.3,
+    "Clancy": 54.2,
     "Will": 0.0,
-    "Sam": 2.5,
-    "Steve": 28.0,
+    "Sam": 2.6,
+    "Steve": 27.9,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 98.2,
@@ -631,15 +631,15 @@
     "Cliff": 93.5
    },
    "champ": {
-    "Mark": 3.24,
-    "Clancy": 5.19,
+    "Mark": 3.25,
+    "Clancy": 5.18,
     "Will": 0.0,
-    "Sam": 0.29,
+    "Sam": 0.3,
     "Steve": 2.88,
     "Timmy": 0.0,
-    "Bob": 9.3,
-    "Lerch": 22.85,
-    "Martin": 17.5,
+    "Bob": 9.26,
+    "Lerch": 22.82,
+    "Martin": 17.56,
     "Luke": 0.0,
     "Austin": 20.85,
     "Cliff": 17.9
@@ -921,7 +921,7 @@
     "17": 91.5
    },
    "Sam": {
-    "13": 99.8,
+    "13": 100.9,
     "14": 87.4,
     "15": 96.9,
     "16": 91.1,
@@ -1565,6 +1565,18 @@
      "ir": true
     },
     {
+     "id": "6130",
+     "pos": "RB",
+     "n": "Devin Singletary",
+     "pw": {
+      "13": 7.9,
+      "14": 2.9,
+      "15": 3.7,
+      "16": 3.7,
+      "17": 4.4
+     }
+    },
+    {
      "id": "6786",
      "pos": "WR",
      "n": "CeeDee Lamb",
@@ -1622,18 +1634,6 @@
       "15": 12.1,
       "16": 11.8,
       "17": 10.4
-     }
-    },
-    {
-     "id": "9225",
-     "pos": "RB",
-     "n": "Tank Bigsby",
-     "pw": {
-      "13": 2.9,
-      "14": 2.8,
-      "15": 2.0,
-      "16": 2.4,
-      "17": 2.2
      }
     },
     {
@@ -2946,7 +2946,7 @@
   "replw": {
    "13": {
     "QB": 13.0,
-    "RB": 5.3,
+    "RB": 4.9,
     "WR": 6.8,
     "TE": 6.3
    },
