@@ -118,27 +118,27 @@
   },
   {
    "owner": "Lerch",
-   "pct": 97.9
+   "pct": 98.3
   },
   {
    "owner": "Cliff",
-   "pct": 90.5
+   "pct": 92.1
   },
   {
    "owner": "Clancy",
-   "pct": 53.2
+   "pct": 51.3
   },
   {
    "owner": "Steve",
-   "pct": 29.1
+   "pct": 31.9
   },
   {
    "owner": "Mark",
-   "pct": 27.5
+   "pct": 24.4
   },
   {
    "owner": "Sam",
-   "pct": 1.8
+   "pct": 2.2
   },
   {
    "owner": "Will",
@@ -160,37 +160,37 @@
    "a": "Sam",
    "pa": 100.9,
    "b": "Bob",
-   "pb": 102.0
+   "pb": 101.0
   },
   {
    "a": "Clancy",
    "pa": 111.6,
    "b": "Timmy",
-   "pb": 78.6
+   "pb": 82.5
   },
   {
    "a": "Martin",
-   "pa": 116.5,
+   "pa": 116.1,
    "b": "Austin",
    "pb": 114.9
   },
   {
    "a": "Mark",
-   "pa": 101.9,
+   "pa": 101.5,
    "b": "Cliff",
-   "pb": 99.5
+   "pb": 106.9
   },
   {
    "a": "Lerch",
    "pa": 104.9,
    "b": "Luke",
-   "pb": 104.8
+   "pb": 103.6
   },
   {
    "a": "Will",
    "pa": 110.2,
    "b": "Steve",
-   "pb": 97.4
+   "pb": 100.3
   }
  ],
  "elim": [
@@ -226,7 +226,7 @@
     "Loses to Cliff",
     "Plus one of: Clancy beats Timmy  |  Steve beats Will"
    ],
-   "odds": 3.5
+   "odds": 3.9
   },
   {
    "owner": "Clancy",
@@ -234,7 +234,7 @@
     "Loses to Timmy",
     "Plus one of: Mark beats Cliff  |  Steve beats Will"
    ],
-   "odds": 12.2
+   "odds": 12.0
   },
   {
    "owner": "Steve",
@@ -242,16 +242,11 @@
     "Loses to Will",
     "Plus one of: Clancy beats Timmy  |  Mark beats Cliff"
    ],
-   "odds": 11.4
+   "odds": 12.5
   }
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
  "paths": [
-  {
-   "owner": "Sam",
-   "rec": "5-7",
-   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Clancy (6-6) can win at most 1 more; Steve (6-6) can win at most 1 more. That leaves a 3-way tie at 7-7 for the last spot. The tie crosses divisions, so it falls to season points-for: Sam (1281.0) must out-score 2 of the 2 \u2014 at minimum overtaking Steve, currently 104.0 points ahead. Simulated odds: 1.8%."
-  },
   {
    "owner": "Luke",
    "rec": "4-8",
@@ -622,32 +617,32 @@
   },
   "13": {
    "playoffs": {
-    "Mark": 27.5,
-    "Clancy": 53.2,
+    "Mark": 24.4,
+    "Clancy": 51.3,
     "Will": 0.0,
-    "Sam": 1.8,
-    "Steve": 29.1,
+    "Sam": 2.2,
+    "Steve": 31.9,
     "Timmy": 0.0,
     "Bob": 100.0,
-    "Lerch": 97.9,
+    "Lerch": 98.3,
     "Martin": 100.0,
     "Luke": 0.0,
     "Austin": 100.0,
-    "Cliff": 90.5
+    "Cliff": 92.1
    },
    "champ": {
-    "Mark": 3.76,
-    "Clancy": 5.08,
+    "Mark": 3.28,
+    "Clancy": 4.93,
     "Will": 0.0,
-    "Sam": 0.21,
-    "Steve": 3.06,
+    "Sam": 0.25,
+    "Steve": 3.33,
     "Timmy": 0.0,
-    "Bob": 9.28,
-    "Lerch": 23.7,
-    "Martin": 17.59,
+    "Bob": 9.15,
+    "Lerch": 23.46,
+    "Martin": 17.63,
     "Luke": 0.0,
-    "Austin": 20.46,
-    "Cliff": 16.87
+    "Austin": 20.55,
+    "Cliff": 17.41
    }
   }
  },
@@ -905,7 +900,7 @@
   ],
   "proj": {
    "Mark": {
-    "13": 101.9,
+    "13": 101.5,
     "14": 90.1,
     "15": 95.2,
     "16": 100.0,
@@ -933,21 +928,21 @@
     "17": 94.1
    },
    "Steve": {
-    "13": 97.4,
+    "13": 100.3,
     "14": 95.1,
     "15": 91.5,
     "16": 96.9,
     "17": 94.3
    },
    "Timmy": {
-    "13": 78.6,
+    "13": 82.5,
     "14": 81.3,
     "15": 80.9,
     "16": 79.1,
     "17": 80.5
    },
    "Bob": {
-    "13": 102.0,
+    "13": 101.0,
     "14": 78.1,
     "15": 93.0,
     "16": 82.6,
@@ -961,14 +956,14 @@
     "17": 101.7
    },
    "Martin": {
-    "13": 116.5,
+    "13": 116.1,
     "14": 94.1,
     "15": 97.4,
     "16": 97.2,
     "17": 101.1
    },
    "Luke": {
-    "13": 104.8,
+    "13": 103.6,
     "14": 97.0,
     "15": 85.1,
     "16": 86.6,
@@ -982,7 +977,7 @@
     "17": 99.6
    },
    "Cliff": {
-    "13": 99.5,
+    "13": 106.9,
     "14": 92.7,
     "15": 93.3,
     "16": 92.5,
@@ -1004,18 +999,18 @@
    "Cliff": 19.1
   },
   "sdw": {
-   "Mark": 37.9,
+   "Mark": 37.8,
    "Clancy": 12.3,
    "Will": 28.5,
    "Sam": 26.9,
    "Steve": 11.9,
    "Timmy": 19.5,
-   "Bob": 21.4,
+   "Bob": 21.3,
    "Lerch": 21.4,
-   "Martin": 30.6,
-   "Luke": 13.4,
+   "Martin": 30.5,
+   "Luke": 13.3,
    "Austin": 19.8,
-   "Cliff": 18.4
+   "Cliff": 18.3
   },
   "tradepool": {
    "Mark": [
