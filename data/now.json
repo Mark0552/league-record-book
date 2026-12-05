@@ -122,19 +122,19 @@
   },
   {
    "owner": "Cliff",
-   "pct": 93.6
+   "pct": 93.5
   },
   {
    "owner": "Clancy",
-   "pct": 54.3
+   "pct": 54.2
   },
   {
    "owner": "Steve",
-   "pct": 27.9
+   "pct": 28.0
   },
   {
    "owner": "Mark",
-   "pct": 23.3
+   "pct": 23.4
   },
   {
    "owner": "Sam",
@@ -242,7 +242,7 @@
     "Loses to Will",
     "Plus one of: Clancy beats Timmy  |  Mark beats Cliff"
    ],
-   "odds": 12.1
+   "odds": 12.2
   }
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
@@ -617,31 +617,31 @@
   },
   "13": {
    "playoffs": {
-    "Mark": 23.3,
-    "Clancy": 54.3,
+    "Mark": 23.4,
+    "Clancy": 54.2,
     "Will": 0.0,
     "Sam": 2.8,
-    "Steve": 27.9,
+    "Steve": 28.0,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 98.2,
     "Martin": 100.0,
     "Luke": 0.0,
     "Austin": 100.0,
-    "Cliff": 93.6
+    "Cliff": 93.5
    },
    "champ": {
     "Mark": 3.21,
-    "Clancy": 5.18,
+    "Clancy": 5.17,
     "Will": 0.0,
     "Sam": 0.29,
     "Steve": 2.87,
     "Timmy": 0.0,
-    "Bob": 9.2,
+    "Bob": 9.22,
     "Lerch": 23.07,
     "Martin": 17.47,
     "Luke": 0.0,
-    "Austin": 20.78,
+    "Austin": 20.77,
     "Cliff": 17.92
    }
   }
@@ -943,7 +943,7 @@
    },
    "Bob": {
     "13": 96.8,
-    "14": 78.7,
+    "14": 78.8,
     "15": 93.0,
     "16": 83.7,
     "17": 87.6
@@ -978,7 +978,7 @@
    },
    "Cliff": {
     "13": 107.2,
-    "14": 93.1,
+    "14": 93.0,
     "15": 93.3,
     "16": 92.5,
     "17": 99.1
@@ -1888,7 +1888,7 @@
      "n": "Stefon Diggs",
      "pw": {
       "13": 10.9,
-      "14": 10.0,
+      "14": 10.1,
       "15": 10.4,
       "16": 8.4,
       "17": 9.5
@@ -2010,7 +2010,7 @@
      "n": "Jayden Daniels",
      "pw": {
       "13": 20.4,
-      "14": 18.3,
+      "14": 18.4,
       "15": 20.0,
       "16": 14.7,
       "17": 16.5
@@ -2205,7 +2205,7 @@
      "n": "Jacory Croskey-Merritt",
      "pw": {
       "13": 11.1,
-      "14": 8.2,
+      "14": 8.3,
       "15": 9.9,
       "16": 8.0,
       "17": 7.4
@@ -2375,7 +2375,7 @@
      "n": "David Montgomery",
      "pw": {
       "13": 8.5,
-      "14": 9.4,
+      "14": 9.3,
       "15": 8.0,
       "16": 9.2,
       "17": 9.4
@@ -2399,7 +2399,7 @@
      "n": "Nico Collins",
      "pw": {
       "13": 11.8,
-      "14": 12.0,
+      "14": 11.9,
       "15": 12.0,
       "16": 12.0,
       "17": 12.6
@@ -2935,7 +2935,7 @@
      "n": "C.J. Stroud",
      "pw": {
       "13": 16.4,
-      "14": 19.2,
+      "14": 19.1,
       "15": 17.0,
       "16": 18.5,
       "17": 17.7
