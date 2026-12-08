@@ -366,8 +366,8 @@
     "Mark": 5.0,
     "Clancy": 79.9,
     "Will": 0.0,
-    "Sam": 6.3,
-    "Steve": 8.7,
+    "Sam": 6.4,
+    "Steve": 8.6,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 100.0,
@@ -378,17 +378,17 @@
    },
    "champ": {
     "Mark": 0.45,
-    "Clancy": 7.37,
+    "Clancy": 7.36,
     "Will": 0.0,
     "Sam": 0.84,
     "Steve": 0.78,
     "Timmy": 0.0,
-    "Bob": 4.91,
+    "Bob": 4.88,
     "Lerch": 21.48,
-    "Martin": 16.08,
+    "Martin": 16.06,
     "Luke": 0.0,
-    "Austin": 29.53,
-    "Cliff": 18.57
+    "Austin": 29.59,
+    "Cliff": 18.56
    }
   }
  }
