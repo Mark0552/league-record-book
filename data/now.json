@@ -1,12 +1,12 @@
 {
- "asof": "entering week 13, 2026",
+ "asof": "entering week 14, 2026",
  "standings": [
   {
    "seed": 1,
-   "owner": "Bob",
-   "team": "Fuck Face Stan",
-   "rec": "9-3",
-   "pf": 1389.6,
+   "owner": "Austin",
+   "team": "Dern close cliff!",
+   "rec": "9-4",
+   "pf": 1496.9,
    "div": "Gooch",
    "leader": true,
    "status": "clinched"
@@ -15,96 +15,96 @@
    "seed": 2,
    "owner": "Cliff",
    "team": "The Bull Nutz",
-   "rec": "8-4",
-   "pf": 1285.0,
+   "rec": "9-4",
+   "pf": 1396.0,
    "div": "Sphincter",
    "leader": true,
    "status": "clinched"
   },
   {
    "seed": 3,
-   "owner": "Martin",
-   "team": "Dern up the heat",
-   "rec": "8-4",
-   "pf": 1395.4,
-   "div": "Gooch",
+   "owner": "Lerch",
+   "team": "Burrow McCockiner",
+   "rec": "9-4",
+   "pf": 1459.5,
+   "div": "Sphincter",
    "status": "clinched"
   },
   {
    "seed": 4,
-   "owner": "Austin",
-   "team": "Dern close cliff!",
-   "rec": "8-4",
-   "pf": 1353.7,
+   "owner": "Bob",
+   "team": "Fuck Face Stan",
+   "rec": "9-4",
+   "pf": 1462.4,
    "div": "Gooch",
    "status": "clinched"
   },
   {
    "seed": 5,
-   "owner": "Lerch",
-   "team": "Burrow McCockiner",
-   "rec": "8-4",
-   "pf": 1348.7,
-   "div": "Sphincter",
+   "owner": "Martin",
+   "team": "Dern up the heat",
+   "rec": "8-5",
+   "pf": 1495.4,
+   "div": "Gooch",
    "status": "clinched"
   },
   {
    "seed": 6,
-   "owner": "Steve",
-   "team": "Sam loves Trains",
-   "rec": "6-6",
-   "pf": 1385.0,
-   "div": "Sphincter"
+   "owner": "Clancy",
+   "team": "My Team Stinks",
+   "rec": "7-6",
+   "pf": 1401.4,
+   "div": "Gooch"
   },
   {
    "seed": 7,
-   "owner": "Mark",
-   "team": "Deer Jesus its Mark agern",
-   "rec": "6-6",
-   "pf": 1358.8,
+   "owner": "Steve",
+   "team": "Sam loves Trains",
+   "rec": "6-7",
+   "pf": 1460.8,
    "div": "Sphincter"
   },
   {
    "seed": 8,
-   "owner": "Clancy",
-   "team": "My Team Stinks",
-   "rec": "6-6",
-   "pf": 1262.2,
-   "div": "Gooch"
+   "owner": "Mark",
+   "team": "Deer Jesus its Mark agern",
+   "rec": "6-7",
+   "pf": 1435.6,
+   "div": "Sphincter"
   },
   {
    "seed": 9,
    "owner": "Sam",
    "team": "Dernty Martini, One Olave",
-   "rec": "5-7",
-   "pf": 1281.0,
+   "rec": "6-7",
+   "pf": 1379.9,
    "div": "Gooch"
   },
   {
    "seed": 10,
    "owner": "Luke",
    "team": "\u00a1Viva la REBA-lution!",
-   "rec": "4-8",
-   "pf": 1199.7,
+   "rec": "4-9",
+   "pf": 1259.4,
    "div": "Sphincter",
    "status": "out"
   },
   {
    "seed": 11,
-   "owner": "Timmy",
-   "team": "Un-DERN-fined",
-   "rec": "2-10",
-   "pf": 989.3,
-   "div": "Gooch",
+   "owner": "Will",
+   "team": "Surrounded By Assholes",
+   "rec": "3-10",
+   "pf": 1241.2,
+   "div": "Sphincter",
    "status": "out"
   },
   {
    "seed": 12,
-   "owner": "Will",
-   "team": "Surrounded By Assholes",
-   "rec": "2-10",
-   "pf": 1152.3,
-   "div": "Sphincter",
+   "owner": "Timmy",
+   "team": "Un-DERN-fined",
+   "rec": "2-11",
+   "pf": 1087.0,
+   "div": "Gooch",
    "status": "out"
   }
  ],
@@ -131,19 +131,19 @@
   },
   {
    "owner": "Clancy",
-   "pct": 79.6
+   "pct": 78.2
   },
   {
    "owner": "Steve",
-   "pct": 8.5
+   "pct": 9.5
   },
   {
    "owner": "Sam",
-   "pct": 6.6
+   "pct": 6.8
   },
   {
    "owner": "Mark",
-   "pct": 5.3
+   "pct": 5.5
   },
   {
    "owner": "Will",
@@ -158,50 +158,93 @@
    "pct": 0.0
   }
  ],
- "oddsnote": "100,000 full-season simulations (regular season + playoff bracket). Weekly player projections are a Sleeper + ESPN + FantasyPros ensemble, averaged wherever each source expects the player to play and scored at this league's settings. Optimized lineups (no K/DEF), bye and injury holes filled with a waiver add (top-5 free agent average). League tiebreakers applied. This week's finished games are locked in: those starters count at their actual points in their actual slots, and only players who haven't kicked off are projected.",
- "week": 13,
+ "oddsnote": "100,000 full-season simulations (regular season + playoff bracket). Weekly player projections are a Sleeper + ESPN + FantasyPros ensemble, averaged wherever each source expects the player to play and scored at this league's settings. Optimized lineups (no K/DEF), bye and injury holes filled with a waiver add (top-5 free agent average). League tiebreakers applied.",
+ "week": 14,
  "matchups": [
   {
    "a": "Sam",
-   "pa": 98.9,
-   "b": "Bob",
-   "pb": 72.9
+   "pa": 87.4,
+   "b": "Austin",
+   "pb": 93.9
+  },
+  {
+   "a": "Timmy",
+   "pa": 78.7,
+   "b": "Martin",
+   "pb": 94.6
   },
   {
    "a": "Clancy",
-   "pa": 139.2,
-   "b": "Timmy",
-   "pb": 97.7
+   "pa": 91.6,
+   "b": "Bob",
+   "pb": 77.1
   },
   {
-   "a": "Martin",
-   "pa": 100.0,
-   "b": "Austin",
-   "pb": 143.2
-  },
-  {
-   "a": "Mark",
-   "pa": 76.8,
+   "a": "Steve",
+   "pa": 94.3,
    "b": "Cliff",
-   "pb": 111.1
-  },
-  {
-   "a": "Lerch",
-   "pa": 110.8,
-   "b": "Luke",
-   "pb": 59.7
+   "pb": 94.8
   },
   {
    "a": "Will",
-   "pa": 89.0,
-   "b": "Steve",
-   "pb": 75.9
+   "pa": 81.8,
+   "b": "Luke",
+   "pb": 97.3
+  },
+  {
+   "a": "Mark",
+   "pa": 87.6,
+   "b": "Lerch",
+   "pb": 90.2
   }
  ],
- "elim": [],
- "elimnote": "",
- "brink": [],
- "brinknote": "",
+ "elim": [
+  {
+   "owner": "Mark",
+   "needs": [
+    "One of: Clancy beats Bob  |  Lerch beats Mark"
+   ],
+   "brinkneeds": [
+    "Bob beats Clancy",
+    "Mark beats Lerch"
+   ],
+   "allout": "week"
+  },
+  {
+   "owner": "Sam",
+   "needs": [
+    "One of: Austin beats Sam  |  Clancy beats Bob"
+   ],
+   "brinkneeds": [
+    "Sam beats Austin",
+    "Bob beats Clancy"
+   ],
+   "allout": "week"
+  },
+  {
+   "owner": "Steve",
+   "needs": [
+    "One of: Clancy beats Bob  |  Cliff beats Steve"
+   ],
+   "brinkneeds": [
+    "Bob beats Clancy",
+    "Steve beats Cliff"
+   ],
+   "allout": "week"
+  }
+ ],
+ "elimnote": "Shown only when no combination of results and tiebreakers could save the team \u2014 a spot still reachable via a points-for tiebreak counts as alive.",
+ "brink": [
+  {
+   "owner": "Clancy",
+   "needs": [
+    "Loses to Bob",
+    "Plus one of: Sam beats Austin  |  Steve beats Cliff  |  Mark beats Lerch"
+   ],
+   "odds": 29.2
+  }
+ ],
+ "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
  "paths": [],
  "pathnote": "",
  "oddshist": {
@@ -594,10 +637,87 @@
     "Austin": 30.19,
     "Cliff": 18.65
    }
+  },
+  "14": {
+   "playoffs": {
+    "Mark": 5.5,
+    "Clancy": 78.2,
+    "Will": 0.0,
+    "Sam": 6.8,
+    "Steve": 9.5,
+    "Timmy": 0.0,
+    "Bob": 100.0,
+    "Lerch": 100.0,
+    "Martin": 100.0,
+    "Luke": 0.0,
+    "Austin": 100.0,
+    "Cliff": 100.0
+   },
+   "champ": {
+    "Mark": 0.49,
+    "Clancy": 7.3,
+    "Will": 0.0,
+    "Sam": 0.88,
+    "Steve": 0.95,
+    "Timmy": 0.0,
+    "Bob": 4.95,
+    "Lerch": 21.13,
+    "Martin": 16.03,
+    "Luke": 0.0,
+    "Austin": 29.61,
+    "Cliff": 18.66
+   }
   }
  },
- "clinch": [],
- "clinchnote": "",
+ "clinch": [
+  {
+   "owner": "Clancy",
+   "kind": "spot",
+   "needs": [
+    "Austin beats Sam",
+    "Clancy beats Bob",
+    "Cliff beats Steve",
+    "Lerch beats Mark"
+   ]
+  },
+  {
+   "owner": "Bob",
+   "kind": "bye",
+   "div": "Gooch",
+   "needs": [
+    "Sam beats Austin",
+    "Bob beats Clancy"
+   ]
+  },
+  {
+   "owner": "Lerch",
+   "kind": "bye",
+   "div": "Sphincter",
+   "needs": [
+    "Steve beats Cliff",
+    "Lerch beats Mark"
+   ]
+  },
+  {
+   "owner": "Austin",
+   "kind": "bye",
+   "div": "Gooch",
+   "needs": [
+    "Austin beats Sam",
+    "Clancy beats Bob"
+   ]
+  },
+  {
+   "owner": "Cliff",
+   "kind": "bye",
+   "div": "Sphincter",
+   "needs": [
+    "Cliff beats Steve",
+    "Mark beats Lerch"
+   ]
+  }
+ ],
+ "clinchnote": "Lock up a playoff spot no matter what happens the rest of the season.",
  "brackets": {
   "projected": true,
   "bwb": [
@@ -606,8 +726,8 @@
     "r": 1,
     "week": 15,
     "label": "Quarterfinal",
-    "t1": "Austin",
-    "t2": "Lerch",
+    "t1": "Bob",
+    "t2": "Martin",
     "s1": null,
     "s2": null,
     "w": null
@@ -617,8 +737,8 @@
     "r": 1,
     "week": 15,
     "label": "Quarterfinal",
-    "t1": "Martin",
-    "t2": "Steve",
+    "t1": "Lerch",
+    "t2": "Clancy",
     "s1": null,
     "s2": null,
     "w": null
@@ -628,7 +748,7 @@
     "r": 2,
     "week": 16,
     "label": "Semifinal",
-    "t1": "Bob",
+    "t1": "Austin",
     "t2": "Winner of M1",
     "s1": null,
     "s2": null,
@@ -686,7 +806,7 @@
     "week": 15,
     "label": "Round 1",
     "t1": "Sam",
-    "t2": "Mark",
+    "t2": "Steve",
     "s1": null,
     "s2": null,
     "w": null
@@ -696,7 +816,7 @@
     "r": 1,
     "week": 15,
     "label": "Round 1",
-    "t1": "Clancy",
+    "t1": "Mark",
     "t2": "Luke",
     "s1": null,
     "s2": null,
@@ -707,7 +827,7 @@
     "r": 2,
     "week": 16,
     "label": "Round 2",
-    "t1": "Will",
+    "t1": "Timmy",
     "t2": "Loser of M1",
     "s1": null,
     "s2": null,
@@ -718,7 +838,7 @@
     "r": 2,
     "week": 16,
     "label": "Round 2",
-    "t1": "Timmy",
+    "t1": "Will",
     "t2": "Loser of M2",
     "s1": null,
     "s2": null,
@@ -761,32 +881,6 @@
  },
  "machine": {
   "weeks": {
-   "13": [
-    [
-     "Sam",
-     "Bob"
-    ],
-    [
-     "Clancy",
-     "Timmy"
-    ],
-    [
-     "Martin",
-     "Austin"
-    ],
-    [
-     "Mark",
-     "Cliff"
-    ],
-    [
-     "Lerch",
-     "Luke"
-    ],
-    [
-     "Will",
-     "Steve"
-    ]
-   ],
    "14": [
     [
      "Sam",
@@ -821,84 +915,72 @@
   ],
   "proj": {
    "Mark": {
-    "13": 76.8,
     "14": 87.6,
     "15": 93.4,
     "16": 93.9,
     "17": 84.8
    },
    "Clancy": {
-    "13": 139.2,
     "14": 91.6,
     "15": 97.8,
     "16": 95.1,
     "17": 92.3
    },
    "Will": {
-    "13": 89.0,
     "14": 81.8,
     "15": 88.2,
     "16": 93.5,
     "17": 90.6
    },
    "Sam": {
-    "13": 98.9,
     "14": 87.4,
     "15": 97.0,
     "16": 95.2,
     "17": 96.2
    },
    "Steve": {
-    "13": 75.9,
     "14": 94.3,
     "15": 91.1,
     "16": 96.5,
     "17": 94.4
    },
    "Timmy": {
-    "13": 97.7,
     "14": 78.7,
     "15": 80.0,
     "16": 78.4,
     "17": 79.0
    },
    "Bob": {
-    "13": 72.9,
     "14": 77.1,
     "15": 89.6,
     "16": 81.8,
     "17": 85.8
    },
    "Lerch": {
-    "13": 110.8,
     "14": 90.2,
     "15": 99.4,
     "16": 102.1,
     "17": 101.9
    },
    "Martin": {
-    "13": 100.0,
     "14": 94.6,
     "15": 97.7,
     "16": 97.8,
     "17": 101.6
    },
    "Luke": {
-    "13": 59.7,
     "14": 97.3,
     "15": 86.7,
     "16": 87.8,
     "17": 92.9
    },
    "Austin": {
-    "13": 143.2,
     "14": 93.9,
     "15": 101.1,
     "16": 102.9,
     "17": 102.3
    },
    "Cliff": {
-    "13": 111.1,
     "14": 94.8,
     "15": 92.3,
     "16": 92.7,
@@ -906,33 +988,20 @@
    }
   },
   "sd": {
-   "Mark": 39.5,
-   "Clancy": 12.3,
-   "Will": 28.5,
-   "Sam": 26.9,
-   "Steve": 12.4,
-   "Timmy": 20.4,
-   "Bob": 23.4,
-   "Lerch": 21.4,
-   "Martin": 31.9,
-   "Luke": 14.6,
-   "Austin": 19.8,
-   "Cliff": 19.1
+   "Mark": 39.2,
+   "Clancy": 15.1,
+   "Will": 27.4,
+   "Sam": 25.8,
+   "Steve": 16.2,
+   "Timmy": 20.0,
+   "Bob": 25.3,
+   "Lerch": 20.5,
+   "Martin": 30.8,
+   "Luke": 17.9,
+   "Austin": 20.7,
+   "Cliff": 18.3
   },
-  "sdw": {
-   "Mark": 0.0,
-   "Clancy": 0.0,
-   "Will": 0.0,
-   "Sam": 0.0,
-   "Steve": 0.0,
-   "Timmy": 0.0,
-   "Bob": 0.0,
-   "Lerch": 0.0,
-   "Martin": 0.0,
-   "Luke": 0.0,
-   "Austin": 0.0,
-   "Cliff": 0.0
-  },
+  "sdw": null,
   "tradepool": {
    "Mark": [
     {
@@ -940,7 +1009,6 @@
      "pos": "QB",
      "n": "Joe Milton",
      "pw": {
-      "13": 15.7,
       "14": 16.2,
       "15": 11.8,
       "16": 14.5,
@@ -952,7 +1020,6 @@
      "pos": "RB",
      "n": "Bucky Irving",
      "pw": {
-      "13": 19.7,
       "14": 16.1,
       "15": 17.9,
       "16": 17.8,
@@ -964,7 +1031,6 @@
      "pos": "TE",
      "n": "Brock Bowers",
      "pw": {
-      "13": 0,
       "14": 13.4,
       "15": 12.7,
       "16": 14.2,
@@ -976,7 +1042,6 @@
      "pos": "RB",
      "n": "Dylan Sampson",
      "pw": {
-      "13": 7.1,
       "14": 7.3,
       "15": 6.8,
       "16": 6.6,
@@ -988,7 +1053,6 @@
      "pos": "RB",
      "n": "RJ Harvey",
      "pw": {
-      "13": 7.6,
       "14": 7.9,
       "15": 8.3,
       "16": 7.2,
@@ -1000,7 +1064,6 @@
      "pos": "RB",
      "n": "Ollie Gordon II",
      "pw": {
-      "13": 10.4,
       "14": 11.5,
       "15": 12.9,
       "16": 13.3,
@@ -1012,7 +1075,6 @@
      "pos": "QB",
      "n": "Cam Ward",
      "pw": {
-      "13": 14.5,
       "14": 17.5,
       "15": 17.9,
       "16": 18.1,
@@ -1024,7 +1086,6 @@
      "pos": "WR",
      "n": "Caleb Douglas",
      "pw": {
-      "13": 7.3,
       "14": 8.5,
       "15": 9.4,
       "16": 9.9,
@@ -1036,7 +1097,6 @@
      "pos": "TE",
      "n": "T.J. Hockenson",
      "pw": {
-      "13": 9.0,
       "14": 8.1,
       "15": 9.5,
       "16": 10.2,
@@ -1048,7 +1108,6 @@
      "pos": "RB",
      "n": "Josh Jacobs",
      "pw": {
-      "13": 12.7,
       "14": 11.5,
       "15": 12.8,
       "16": 12.2,
@@ -1060,7 +1119,6 @@
      "pos": "WR",
      "n": "Deebo Samuel Sr.",
      "pw": {
-      "13": 0,
       "14": 9.1,
       "15": 9.8,
       "16": 8.4,
@@ -1072,7 +1130,6 @@
      "pos": "RB",
      "n": "Rico Dowdle",
      "pw": {
-      "13": 7.5,
       "14": 6.8,
       "15": 7.4,
       "16": 8.9,
@@ -1084,7 +1141,6 @@
      "pos": "WR",
      "n": "Parker Washington",
      "pw": {
-      "13": 0,
       "14": 11.4,
       "15": 12.6,
       "16": 14.6,
@@ -1097,7 +1153,6 @@
      "pos": "WR",
      "n": "Jordan Addison",
      "pw": {
-      "13": 7.8,
       "14": 8.1,
       "15": 8.5,
       "16": 8.0,
@@ -1111,7 +1166,6 @@
      "pos": "QB",
      "n": "Kirk Cousins",
      "pw": {
-      "13": 15.9,
       "14": 15.9,
       "15": 18.0,
       "16": 17.9,
@@ -1123,7 +1177,6 @@
      "pos": "RB",
      "n": "Omarion Hampton",
      "pw": {
-      "13": 12.5,
       "14": 12.7,
       "15": 9.5,
       "16": 10.8,
@@ -1135,7 +1188,6 @@
      "pos": "WR",
      "n": "Tetairoa McMillan",
      "pw": {
-      "13": 11.0,
       "14": 12.0,
       "15": 12.2,
       "16": 11.4,
@@ -1147,7 +1199,6 @@
      "pos": "RB",
      "n": "Jonah Coleman",
      "pw": {
-      "13": 15.6,
       "14": 14.8,
       "15": 15.7,
       "16": 13.3,
@@ -1159,7 +1210,6 @@
      "pos": "WR",
      "n": "Cooper Kupp",
      "pw": {
-      "13": 6.8,
       "14": 5.0,
       "15": 5.2,
       "16": 5.0,
@@ -1171,7 +1221,6 @@
      "pos": "TE",
      "n": "George Kittle",
      "pw": {
-      "13": 12.0,
       "14": 10.4,
       "15": 11.6,
       "16": 11.2,
@@ -1183,7 +1232,6 @@
      "pos": "WR",
      "n": "A.J. Brown",
      "pw": {
-      "13": 0,
       "14": 0.0,
       "15": 0.0,
       "16": 8.4,
@@ -1196,7 +1244,6 @@
      "pos": "WR",
      "n": "Justin Jefferson",
      "pw": {
-      "13": 14.5,
       "14": 14.8,
       "15": 15.6,
       "16": 14.9,
@@ -1208,7 +1255,6 @@
      "pos": "WR",
      "n": "Tutu Atwell",
      "pw": {
-      "13": 3.4,
       "14": 2.7,
       "15": 1.9,
       "16": 1.1,
@@ -1220,7 +1266,6 @@
      "pos": "WR",
      "n": "Romeo Doubs",
      "pw": {
-      "13": 6.4,
       "14": 6.7,
       "15": 6.9,
       "16": 8.1,
@@ -1232,7 +1277,6 @@
      "pos": "RB",
      "n": "Jaylen Warren",
      "pw": {
-      "13": 12.3,
       "14": 10.9,
       "15": 12.2,
       "16": 14.4,
@@ -1244,7 +1288,6 @@
      "pos": "RB",
      "n": "Chase Brown",
      "pw": {
-      "13": 10.9,
       "14": 10.1,
       "15": 12.4,
       "16": 12.0,
@@ -1256,7 +1299,6 @@
      "pos": "WR",
      "n": "DeMario Douglas",
      "pw": {
-      "13": 5.9,
       "14": 5.9,
       "15": 6.2,
       "16": 7.2,
@@ -1270,7 +1312,6 @@
      "pos": "RB",
      "n": "Chris Rodriguez Jr.",
      "pw": {
-      "13": 11.7,
       "14": 5.7,
       "15": 5.8,
       "16": 7.5,
@@ -1282,7 +1323,6 @@
      "pos": "TE",
      "n": "Tyler Warren",
      "pw": {
-      "13": 0,
       "14": 7.0,
       "15": 9.0,
       "16": 8.5,
@@ -1294,7 +1334,6 @@
      "pos": "WR",
      "n": "Chimere Dike",
      "pw": {
-      "13": 0,
       "14": 0.0,
       "15": 0.0,
       "16": 0.0,
@@ -1306,7 +1345,6 @@
      "pos": "WR",
      "n": "Denzel Boston",
      "pw": {
-      "13": 7.5,
       "14": 9.2,
       "15": 8.7,
       "16": 9.3,
@@ -1318,7 +1356,6 @@
      "pos": "WR",
      "n": "Jakobi Meyers",
      "pw": {
-      "13": 9.8,
       "14": 7.6,
       "15": 8.6,
       "16": 10.1,
@@ -1330,7 +1367,6 @@
      "pos": "QB",
      "n": "Trevor Lawrence",
      "pw": {
-      "13": 16.4,
       "14": 16.6,
       "15": 18.3,
       "16": 22.2,
@@ -1342,7 +1378,6 @@
      "pos": "WR",
      "n": "Jaylen Waddle",
      "pw": {
-      "13": 8.6,
       "14": 8.6,
       "15": 9.7,
       "16": 8.0,
@@ -1354,7 +1389,6 @@
      "pos": "RB",
      "n": "Rhamondre Stevenson",
      "pw": {
-      "13": 12.8,
       "14": 12.0,
       "15": 11.4,
       "16": 14.1,
@@ -1366,7 +1400,6 @@
      "pos": "WR",
      "n": "Drake London",
      "pw": {
-      "13": 13.8,
       "14": 11.0,
       "15": 13.0,
       "16": 12.6,
@@ -1378,7 +1411,6 @@
      "pos": "TE",
      "n": "Greg Dulcich",
      "pw": {
-      "13": 4.8,
       "14": 5.2,
       "15": 5.3,
       "16": 6.0,
@@ -1390,7 +1422,6 @@
      "pos": "RB",
      "n": "Jordan Mason",
      "pw": {
-      "13": 10.5,
       "14": 8.8,
       "15": 8.9,
       "16": 8.9,
@@ -1402,7 +1433,6 @@
      "pos": "WR",
      "n": "Puka Nacua",
      "pw": {
-      "13": 0,
       "14": 0,
       "15": 0,
       "16": 0,
@@ -1415,7 +1445,6 @@
      "pos": "RB",
      "n": "Bijan Robinson",
      "pw": {
-      "13": 19.6,
       "14": 17.1,
       "15": 18.1,
       "16": 16.7,
@@ -1429,7 +1458,6 @@
      "pos": "QB",
      "n": "Bo Nix",
      "pw": {
-      "13": 15.9,
       "14": 17.2,
       "15": 18.3,
       "16": 14.6,
@@ -1441,7 +1469,6 @@
      "pos": "RB",
      "n": "Cam Skattebo",
      "pw": {
-      "13": 0,
       "14": 7.8,
       "15": 10.0,
       "16": 9.9,
@@ -1453,7 +1480,6 @@
      "pos": "TE",
      "n": "Harold Fannin Jr.",
      "pw": {
-      "13": 8.0,
       "14": 8.6,
       "15": 8.5,
       "16": 9.0,
@@ -1465,7 +1491,6 @@
      "pos": "QB",
      "n": "Tyler Shough",
      "pw": {
-      "13": 0,
       "14": 0,
       "15": 0,
       "16": 0,
@@ -1478,7 +1503,6 @@
      "pos": "QB",
      "n": "Fernando Mendoza",
      "pw": {
-      "13": 0,
       "14": 16.9,
       "15": 15.2,
       "16": 18.2,
@@ -1490,7 +1514,6 @@
      "pos": "RB",
      "n": "Devin Singletary",
      "pw": {
-      "13": 10.3,
       "14": 2.7,
       "15": 3.5,
       "16": 3.5,
@@ -1502,7 +1525,6 @@
      "pos": "WR",
      "n": "CeeDee Lamb",
      "pw": {
-      "13": 15.5,
       "14": 0,
       "15": 16.4,
       "16": 16.9,
@@ -1514,7 +1536,6 @@
      "pos": "RB",
      "n": "Chuba Hubbard",
      "pw": {
-      "13": 15.5,
       "14": 18.4,
       "15": 17.9,
       "16": 15.3,
@@ -1526,7 +1547,6 @@
      "pos": "WR",
      "n": "Khalil Shakir",
      "pw": {
-      "13": 8.6,
       "14": 8.3,
       "15": 8.3,
       "16": 7.7,
@@ -1538,7 +1558,6 @@
      "pos": "WR",
      "n": "Chris Olave",
      "pw": {
-      "13": 11.7,
       "14": 11.2,
       "15": 11.0,
       "16": 11.9,
@@ -1550,7 +1569,6 @@
      "pos": "RB",
      "n": "Breece Hall",
      "pw": {
-      "13": 0,
       "14": 10.9,
       "15": 12.1,
       "16": 11.8,
@@ -1562,7 +1580,6 @@
      "pos": "TE",
      "n": "Tucker Kraft",
      "pw": {
-      "13": 8.6,
       "14": 7.3,
       "15": 9.0,
       "16": 7.8,
@@ -1574,7 +1591,6 @@
      "pos": "WR",
      "n": "Zay Flowers",
      "pw": {
-      "13": 0,
       "14": 12.8,
       "15": 12.3,
       "16": 12.0,
@@ -1588,7 +1604,6 @@
      "pos": "RB",
      "n": "Braelon Allen",
      "pw": {
-      "13": 0,
       "14": 8.1,
       "15": 9.1,
       "16": 8.8,
@@ -1600,7 +1615,6 @@
      "pos": "WR",
      "n": "Jalen Coker",
      "pw": {
-      "13": 9.4,
       "14": 10.2,
       "15": 10.3,
       "16": 9.7,
@@ -1612,7 +1626,6 @@
      "pos": "RB",
      "n": "Bhayshul Tuten",
      "pw": {
-      "13": 0,
       "14": 12.4,
       "15": 13.0,
       "16": 16.5,
@@ -1624,7 +1637,6 @@
      "pos": "WR",
      "n": "Jordyn Tyson",
      "pw": {
-      "13": 7.1,
       "14": 7.3,
       "15": 7.1,
       "16": 7.8,
@@ -1636,7 +1648,6 @@
      "pos": "TE",
      "n": "Travis Kelce",
      "pw": {
-      "13": 9.3,
       "14": 10.1,
       "15": 9.4,
       "16": 9.6,
@@ -1648,7 +1659,6 @@
      "pos": "RB",
      "n": "Derrick Henry",
      "pw": {
-      "13": 0,
       "14": 13.5,
       "15": 12.2,
       "16": 14.4,
@@ -1660,7 +1670,6 @@
      "pos": "RB",
      "n": "Austin Ekeler",
      "pw": {
-      "13": 7.1,
       "14": 5.5,
       "15": 5.8,
       "16": 4.9,
@@ -1672,7 +1681,6 @@
      "pos": "QB",
      "n": "Lamar Jackson",
      "pw": {
-      "13": 0,
       "14": 0,
       "15": 0,
       "16": 0,
@@ -1685,7 +1693,6 @@
      "pos": "QB",
      "n": "Baker Mayfield",
      "pw": {
-      "13": 15.5,
       "14": 15.5,
       "15": 15.4,
       "16": 15.8,
@@ -1697,7 +1704,6 @@
      "pos": "WR",
      "n": "DJ Moore",
      "pw": {
-      "13": 11.2,
       "14": 11.1,
       "15": 11.2,
       "16": 10.4,
@@ -1709,7 +1715,6 @@
      "pos": "WR",
      "n": "Tee Higgins",
      "pw": {
-      "13": 0,
       "14": 11.7,
       "15": 13.0,
       "16": 13.8,
@@ -1721,7 +1726,6 @@
      "pos": "WR",
      "n": "Amon-Ra St. Brown",
      "pw": {
-      "13": 16.4,
       "14": 17.2,
       "15": 14.1,
       "16": 15.4,
@@ -1733,7 +1737,6 @@
      "pos": "RB",
      "n": "Tyler Allgeier",
      "pw": {
-      "13": 12.0,
       "14": 0,
       "15": 7.8,
       "16": 7.2,
@@ -1745,7 +1748,6 @@
      "pos": "QB",
      "n": "Bryce Young",
      "pw": {
-      "13": 14.1,
       "14": 18.2,
       "15": 18.2,
       "16": 16.3,
@@ -1759,7 +1761,6 @@
      "pos": "WR",
      "n": "Ladd McConkey",
      "pw": {
-      "13": 9.4,
       "14": 10.0,
       "15": 9.3,
       "16": 9.9,
@@ -1771,7 +1772,6 @@
      "pos": "RB",
      "n": "Jeremiyah Love",
      "pw": {
-      "13": 0,
       "14": 0,
       "15": 8.7,
       "16": 8.1,
@@ -1784,7 +1784,6 @@
      "pos": "WR",
      "n": "Makai Lemon",
      "pw": {
-      "13": 6.3,
       "14": 7.2,
       "15": 5.4,
       "16": 7.1,
@@ -1796,7 +1795,6 @@
      "pos": "WR",
      "n": "KC Concepcion Jr.",
      "pw": {
-      "13": 7.7,
       "14": 9.5,
       "15": 8.9,
       "16": 9.5,
@@ -1808,7 +1806,6 @@
      "pos": "WR",
      "n": "Stefon Diggs",
      "pw": {
-      "13": 10.6,
       "14": 9.8,
       "15": 10.0,
       "16": 8.1,
@@ -1820,7 +1817,6 @@
      "pos": "QB",
      "n": "Dak Prescott",
      "pw": {
-      "13": 16.6,
       "14": 0,
       "15": 17.4,
       "16": 18.1,
@@ -1832,7 +1828,6 @@
      "pos": "QB",
      "n": "Patrick Mahomes",
      "pw": {
-      "13": 15.9,
       "14": 18.7,
       "15": 18.9,
       "16": 18.4,
@@ -1844,7 +1839,6 @@
      "pos": "RB",
      "n": "Samaje Perine",
      "pw": {
-      "13": 8.1,
       "14": 7.3,
       "15": 8.9,
       "16": 8.7,
@@ -1856,7 +1850,6 @@
      "pos": "TE",
      "n": "Dallas Goedert",
      "pw": {
-      "13": 0,
       "14": 0,
       "15": 5.8,
       "16": 6.7,
@@ -1868,7 +1861,6 @@
      "pos": "WR",
      "n": "DK Metcalf",
      "pw": {
-      "13": 7.7,
       "14": 7.9,
       "15": 8.6,
       "16": 8.2,
@@ -1880,7 +1872,6 @@
      "pos": "RB",
      "n": "Jonathan Taylor",
      "pw": {
-      "13": 0,
       "14": 14.8,
       "15": 15.9,
       "16": 15.1,
@@ -1892,7 +1883,6 @@
      "pos": "RB",
      "n": "Travis Etienne Jr.",
      "pw": {
-      "13": 10.6,
       "14": 10.1,
       "15": 8.0,
       "16": 9.7,
@@ -1904,7 +1894,6 @@
      "pos": "TE",
      "n": "Kyle Pitts Sr.",
      "pw": {
-      "13": 7.4,
       "14": 5.8,
       "15": 8.1,
       "16": 7.1,
@@ -1916,7 +1905,6 @@
      "pos": "RB",
      "n": "Zonovan Knight",
      "pw": {
-      "13": 0,
       "14": 0,
       "15": 2.3,
       "16": 2.4,
@@ -1930,7 +1918,6 @@
      "pos": "QB",
      "n": "Jayden Daniels",
      "pw": {
-      "13": 19.9,
       "14": 17.7,
       "15": 19.6,
       "16": 14.6,
@@ -1942,7 +1929,6 @@
      "pos": "WR",
      "n": "Elic Ayomanor",
      "pw": {
-      "13": 6.6,
       "14": 7.2,
       "15": 7.2,
       "16": 7.4,
@@ -1954,7 +1940,6 @@
      "pos": "WR",
      "n": "Konata Mumpfield",
      "pw": {
-      "13": 7.4,
       "14": 7.8,
       "15": 7.9,
       "16": 5.2,
@@ -1966,7 +1951,6 @@
      "pos": "WR",
      "n": "Davante Adams",
      "pw": {
-      "13": 0,
       "14": 0,
       "15": 15.1,
       "16": 10.9,
@@ -1979,7 +1963,6 @@
      "pos": "RB",
      "n": "Aaron Jones Sr.",
      "pw": {
-      "13": 10.1,
       "14": 8.7,
       "15": 8.9,
       "16": 9.0,
@@ -1991,7 +1974,6 @@
      "pos": "TE",
      "n": "Mike Gesicki",
      "pw": {
-      "13": 6.2,
       "14": 6.4,
       "15": 7.0,
       "16": 6.7,
@@ -2003,7 +1985,6 @@
      "pos": "TE",
      "n": "Dalton Schultz",
      "pw": {
-      "13": 5.7,
       "14": 6.4,
       "15": 4.9,
       "16": 4.6,
@@ -2015,7 +1996,6 @@
      "pos": "WR",
      "n": "Courtland Sutton",
      "pw": {
-      "13": 6.1,
       "14": 5.5,
       "15": 6.0,
       "16": 4.9,
@@ -2027,7 +2007,6 @@
      "pos": "QB",
      "n": "Jordan Love",
      "pw": {
-      "13": 18.3,
       "14": 16.5,
       "15": 19.1,
       "16": 17.7,
@@ -2039,7 +2018,6 @@
      "pos": "RB",
      "n": "Javonte Williams",
      "pw": {
-      "13": 13.4,
       "14": 0,
       "15": 13.9,
       "16": 14.3,
@@ -2051,7 +2029,6 @@
      "pos": "WR",
      "n": "Treylon Burks",
      "pw": {
-      "13": 6.5,
       "14": 5.9,
       "15": 6.1,
       "16": 4.8,
@@ -2063,7 +2040,6 @@
      "pos": "RB",
      "n": "Kyren Williams",
      "pw": {
-      "13": 12.3,
       "14": 10.5,
       "15": 13.3,
       "16": 9.0,
@@ -2075,7 +2051,6 @@
      "pos": "TE",
      "n": "Chig Okonkwo",
      "pw": {
-      "13": 7.6,
       "14": 7.1,
       "15": 7.5,
       "16": 6.3,
@@ -2087,7 +2062,6 @@
      "pos": "WR",
      "n": "Jaxon Smith-Njigba",
      "pw": {
-      "13": 21.8,
       "14": 18.0,
       "15": 18.4,
       "16": 17.7,
@@ -2101,7 +2075,6 @@
      "pos": "RB",
      "n": "Quinshon Judkins",
      "pw": {
-      "13": 10.3,
       "14": 11.8,
       "15": 10.6,
       "16": 10.0,
@@ -2113,7 +2086,6 @@
      "pos": "RB",
      "n": "Ashton Jeanty",
      "pw": {
-      "13": 0,
       "14": 13.7,
       "15": 12.0,
       "16": 14.1,
@@ -2125,7 +2097,6 @@
      "pos": "RB",
      "n": "Jacory Croskey-Merritt",
      "pw": {
-      "13": 10.9,
       "14": 8.9,
       "15": 10.2,
       "16": 8.2,
@@ -2137,7 +2108,6 @@
      "pos": "RB",
      "n": "Alvin Kamara",
      "pw": {
-      "13": 3.3,
       "14": 3.7,
       "15": 3.0,
       "16": 3.5,
@@ -2149,7 +2119,6 @@
      "pos": "WR",
      "n": "Chris Godwin Jr.",
      "pw": {
-      "13": 6.0,
       "14": 6.1,
       "15": 6.0,
       "16": 6.2,
@@ -2161,7 +2130,6 @@
      "pos": "QB",
      "n": "Sam Darnold",
      "pw": {
-      "13": 17.9,
       "14": 14.8,
       "15": 14.7,
       "16": 12.8,
@@ -2173,7 +2141,6 @@
      "pos": "QB",
      "n": "Joe Burrow",
      "pw": {
-      "13": 18.9,
       "14": 18.6,
       "15": 21.4,
       "16": 23.0,
@@ -2185,7 +2152,6 @@
      "pos": "WR",
      "n": "Ja'Marr Chase",
      "pw": {
-      "13": 15.9,
       "14": 15.6,
       "15": 16.9,
       "16": 17.6,
@@ -2197,7 +2163,6 @@
      "pos": "TE",
      "n": "Trey McBride",
      "pw": {
-      "13": 12.3,
       "14": 0,
       "15": 12.4,
       "16": 11.9,
@@ -2209,7 +2174,6 @@
      "pos": "WR",
      "n": "Garrett Wilson",
      "pw": {
-      "13": 0,
       "14": 11.2,
       "15": 12.1,
       "16": 12.2,
@@ -2221,7 +2185,6 @@
      "pos": "WR",
      "n": "Christian Watson",
      "pw": {
-      "13": 13.4,
       "14": 12.5,
       "15": 14.1,
       "16": 13.4,
@@ -2235,7 +2198,6 @@
      "pos": "TE",
      "n": "Dalton Kincaid",
      "pw": {
-      "13": 7.3,
       "14": 6.9,
       "15": 7.4,
       "16": 7.8,
@@ -2247,7 +2209,6 @@
      "pos": "WR",
      "n": "Matthew Golden",
      "pw": {
-      "13": 14.0,
       "14": 12.8,
       "15": 14.7,
       "16": 13.9,
@@ -2259,7 +2220,6 @@
      "pos": "RB",
      "n": "Kyle Monangai",
      "pw": {
-      "13": 7.2,
       "14": 9.5,
       "15": 8.2,
       "16": 9.1,
@@ -2271,7 +2231,6 @@
      "pos": "WR",
      "n": "Malachi Fields",
      "pw": {
-      "13": 7.6,
       "14": 6.4,
       "15": 7.3,
       "16": 8.3,
@@ -2283,7 +2242,6 @@
      "pos": "TE",
      "n": "Hunter Henry",
      "pw": {
-      "13": 5.8,
       "14": 5.0,
       "15": 5.8,
       "16": 6.5,
@@ -2295,7 +2253,6 @@
      "pos": "QB",
      "n": "Mason Rudolph",
      "pw": {
-      "13": 12.0,
       "14": 10.8,
       "15": 12.9,
       "16": 12.2,
@@ -2307,7 +2264,6 @@
      "pos": "RB",
      "n": "David Montgomery",
      "pw": {
-      "13": 8.4,
       "14": 9.2,
       "15": 8.0,
       "16": 9.1,
@@ -2319,7 +2275,6 @@
      "pos": "RB",
      "n": "Justice Hill",
      "pw": {
-      "13": 0,
       "14": 6.7,
       "15": 6.3,
       "16": 6.9,
@@ -2331,7 +2286,6 @@
      "pos": "WR",
      "n": "Nico Collins",
      "pw": {
-      "13": 11.4,
       "14": 11.8,
       "15": 11.8,
       "16": 11.9,
@@ -2343,7 +2297,6 @@
      "pos": "WR",
      "n": "George Pickens",
      "pw": {
-      "13": 11.8,
       "14": 0,
       "15": 12.8,
       "16": 12.9,
@@ -2355,7 +2308,6 @@
      "pos": "QB",
      "n": "Brock Purdy",
      "pw": {
-      "13": 19.9,
       "14": 19.3,
       "15": 21.9,
       "16": 18.9,
@@ -2367,7 +2319,6 @@
      "pos": "RB",
      "n": "Jahmyr Gibbs",
      "pw": {
-      "13": 25.7,
       "14": 25.1,
       "15": 21.0,
       "16": 23.2,
@@ -2381,7 +2332,6 @@
      "pos": "WR",
      "n": "Rashee Rice",
      "pw": {
-      "13": 9.5,
       "14": 9.6,
       "15": 10.0,
       "16": 9.6,
@@ -2393,7 +2343,6 @@
      "pos": "TE",
      "n": "Sam LaPorta",
      "pw": {
-      "13": 9.6,
       "14": 10.5,
       "15": 8.1,
       "16": 9.1,
@@ -2405,7 +2354,6 @@
      "pos": "QB",
      "n": "J.J. McCarthy",
      "pw": {
-      "13": 14.8,
       "14": 12.3,
       "15": 14.3,
       "16": 16.9,
@@ -2417,7 +2365,6 @@
      "pos": "RB",
      "n": "Blake Corum",
      "pw": {
-      "13": 13.8,
       "14": 14.4,
       "15": 19.0,
       "16": 12.9,
@@ -2429,7 +2376,6 @@
      "pos": "WR",
      "n": "Luther Burden III",
      "pw": {
-      "13": 11.0,
       "14": 12.2,
       "15": 10.6,
       "16": 11.9,
@@ -2441,7 +2387,6 @@
      "pos": "WR",
      "n": "Germie Bernard",
      "pw": {
-      "13": 5.7,
       "14": 6.1,
       "15": 6.6,
       "16": 6.2,
@@ -2453,7 +2398,6 @@
      "pos": "WR",
      "n": "Omar Cooper Jr.",
      "pw": {
-      "13": 0,
       "14": 7.9,
       "15": 8.4,
       "16": 8.4,
@@ -2465,7 +2409,6 @@
      "pos": "RB",
      "n": "Emmett Johnson",
      "pw": {
-      "13": 6.6,
       "14": 7.2,
       "15": 7.2,
       "16": 7.0,
@@ -2477,7 +2420,6 @@
      "pos": "WR",
      "n": "De'Zhaun Stribling",
      "pw": {
-      "13": 0,
       "14": 0,
       "15": 0,
       "16": 4.3,
@@ -2490,7 +2432,6 @@
      "pos": "QB",
      "n": "Jared Goff",
      "pw": {
-      "13": 19.1,
       "14": 20.3,
       "15": 14.4,
       "16": 18.3,
@@ -2502,7 +2443,6 @@
      "pos": "RB",
      "n": "Saquon Barkley",
      "pw": {
-      "13": 11.0,
       "14": 12.5,
       "15": 9.1,
       "16": 10.6,
@@ -2514,7 +2454,6 @@
      "pos": "RB",
      "n": "D'Andre Swift",
      "pw": {
-      "13": 12.9,
       "14": 15.1,
       "15": 13.1,
       "16": 14.3,
@@ -2526,7 +2465,6 @@
      "pos": "WR",
      "n": "Jameson Williams",
      "pw": {
-      "13": 11.2,
       "14": 12.3,
       "15": 9.3,
       "16": 10.7,
@@ -2538,7 +2476,6 @@
      "pos": "RB",
      "n": "Zach Charbonnet",
      "pw": {
-      "13": 15.1,
       "14": 12.4,
       "15": 11.7,
       "16": 10.0,
@@ -2552,7 +2489,6 @@
      "pos": "RB",
      "n": "Emanuel Wilson",
      "pw": {
-      "13": 6.8,
       "14": 4.9,
       "15": 4.7,
       "16": 4.0,
@@ -2564,7 +2500,6 @@
      "pos": "TE",
      "n": "AJ Barner",
      "pw": {
-      "13": 6.9,
       "14": 6.0,
       "15": 5.6,
       "16": 5.2,
@@ -2576,7 +2511,6 @@
      "pos": "WR",
      "n": "Rome Odunze",
      "pw": {
-      "13": 9.7,
       "14": 11.2,
       "15": 9.7,
       "16": 10.9,
@@ -2588,7 +2522,6 @@
      "pos": "WR",
      "n": "Malik Nabers",
      "pw": {
-      "13": 12.4,
       "14": 10.4,
       "15": 11.8,
       "16": 13.4,
@@ -2600,7 +2533,6 @@
      "pos": "WR",
      "n": "Emeka Egbuka",
      "pw": {
-      "13": 8.9,
       "14": 9.1,
       "15": 8.8,
       "16": 9.1,
@@ -2612,7 +2544,6 @@
      "pos": "WR",
      "n": "Carnell Tate",
      "pw": {
-      "13": 10.5,
       "14": 12.2,
       "15": 12.1,
       "16": 12.4,
@@ -2624,7 +2555,6 @@
      "pos": "RB",
      "n": "Kaelon Black",
      "pw": {
-      "13": 6.0,
       "14": 5.5,
       "15": 6.5,
       "16": 5.7,
@@ -2636,7 +2566,6 @@
      "pos": "RB",
      "n": "Christian McCaffrey",
      "pw": {
-      "13": 18.6,
       "14": 17.2,
       "15": 19.6,
       "16": 17.4,
@@ -2648,7 +2577,6 @@
      "pos": "QB",
      "n": "Josh Allen",
      "pw": {
-      "13": 20.4,
       "14": 20.1,
       "15": 22.0,
       "16": 20.6,
@@ -2660,7 +2588,6 @@
      "pos": "RB",
      "n": "Tony Pollard",
      "pw": {
-      "13": 14.4,
       "14": 14.2,
       "15": 15.9,
       "16": 16.7,
@@ -2672,7 +2599,6 @@
      "pos": "TE",
      "n": "Isaiah Likely",
      "pw": {
-      "13": 10.1,
       "14": 8.5,
       "15": 9.9,
       "16": 11.6,
@@ -2684,7 +2610,6 @@
      "pos": "WR",
      "n": "Josh Downs",
      "pw": {
-      "13": 6.3,
       "14": 8.5,
       "15": 8.8,
       "16": 8.5,
@@ -2698,7 +2623,6 @@
      "pos": "WR",
      "n": "Tre Tucker",
      "pw": {
-      "13": 0,
       "14": 7.8,
       "15": 7.0,
       "16": 8.5,
@@ -2710,7 +2634,6 @@
      "pos": "WR",
      "n": "Jayden Reed",
      "pw": {
-      "13": 0,
       "14": 0,
       "15": 0,
       "16": 0,
@@ -2723,7 +2646,6 @@
      "pos": "QB",
      "n": "Caleb Williams",
      "pw": {
-      "13": 15.7,
       "14": 20.0,
       "15": 17.1,
       "16": 18.4,
@@ -2735,7 +2657,6 @@
      "pos": "WR",
      "n": "Adonai Mitchell",
      "pw": {
-      "13": 0,
       "14": 7.9,
       "15": 8.6,
       "16": 8.7,
@@ -2747,7 +2668,6 @@
      "pos": "RB",
      "n": "Tyrone Tracy Jr.",
      "pw": {
-      "13": 0,
       "14": 4.2,
       "15": 5.2,
       "16": 5.2,
@@ -2759,7 +2679,6 @@
      "pos": "RB",
      "n": "Woody Marks",
      "pw": {
-      "13": 6.4,
       "14": 7.7,
       "15": 6.6,
       "16": 7.6,
@@ -2771,7 +2690,6 @@
      "pos": "TE",
      "n": "Colston Loveland",
      "pw": {
-      "13": 0,
       "14": 0,
       "15": 0,
       "16": 7.9,
@@ -2783,7 +2701,6 @@
      "pos": "WR",
      "n": "Mike Evans",
      "pw": {
-      "13": 13.4,
       "14": 12.6,
       "15": 13.4,
       "16": 11.7,
@@ -2795,7 +2712,6 @@
      "pos": "RB",
      "n": "J.K. Dobbins",
      "pw": {
-      "13": 0,
       "14": 4.1,
       "15": 4.2,
       "16": 4.3,
@@ -2807,7 +2723,6 @@
      "pos": "WR",
      "n": "DeVonta Smith",
      "pw": {
-      "13": 13.6,
       "14": 13.0,
       "15": 10.5,
       "16": 12.8,
@@ -2819,7 +2734,6 @@
      "pos": "TE",
      "n": "Pat Freiermuth",
      "pw": {
-      "13": 5.2,
       "14": 5.7,
       "15": 6.0,
       "16": 6.3,
@@ -2831,7 +2745,6 @@
      "pos": "RB",
      "n": "James Cook III",
      "pw": {
-      "13": 17.5,
       "14": 16.7,
       "15": 17.4,
       "16": 15.5,
@@ -2843,7 +2756,6 @@
      "pos": "RB",
      "n": "Kenneth Walker III",
      "pw": {
-      "13": 15.9,
       "14": 18.8,
       "15": 19.2,
       "16": 17.7,
@@ -2855,7 +2767,6 @@
      "pos": "QB",
      "n": "C.J. Stroud",
      "pw": {
-      "13": 15.9,
       "14": 19.1,
       "15": 16.8,
       "16": 18.4,
@@ -2865,12 +2776,6 @@
    ]
   },
   "replw": {
-   "13": {
-    "QB": 13.0,
-    "RB": 5.5,
-    "WR": 7.0,
-    "TE": 5.8
-   },
    "14": {
     "QB": 14.5,
     "RB": 5.8,
@@ -2898,31 +2803,31 @@
   },
   "wins": {
    "Mark": 6,
-   "Clancy": 6,
-   "Will": 2,
-   "Sam": 5,
+   "Clancy": 7,
+   "Will": 3,
+   "Sam": 6,
    "Steve": 6,
    "Timmy": 2,
    "Bob": 9,
-   "Lerch": 8,
+   "Lerch": 9,
    "Martin": 8,
    "Luke": 4,
-   "Austin": 8,
-   "Cliff": 8
+   "Austin": 9,
+   "Cliff": 9
   },
   "pf": {
-   "Mark": 1358.78,
-   "Clancy": 1262.2,
-   "Will": 1152.28,
-   "Sam": 1280.96,
-   "Steve": 1384.98,
-   "Timmy": 989.26,
-   "Bob": 1389.58,
-   "Lerch": 1348.7,
-   "Martin": 1395.4,
-   "Luke": 1199.7,
-   "Austin": 1353.7,
-   "Cliff": 1284.98
+   "Mark": 1435.58,
+   "Clancy": 1401.38,
+   "Will": 1241.24,
+   "Sam": 1379.88,
+   "Steve": 1460.84,
+   "Timmy": 1086.96,
+   "Bob": 1462.44,
+   "Lerch": 1459.54,
+   "Martin": 1495.44,
+   "Luke": 1259.42,
+   "Austin": 1496.88,
+   "Cliff": 1396.04
   },
   "h2hw": {
    "Mark": {
@@ -2943,7 +2848,7 @@
     "Will": 1,
     "Sam": 0,
     "Steve": 0,
-    "Timmy": 1,
+    "Timmy": 2,
     "Bob": 0,
     "Lerch": 1,
     "Martin": 0,
@@ -2955,7 +2860,7 @@
     "Mark": 0,
     "Clancy": 0,
     "Sam": 0,
-    "Steve": 0,
+    "Steve": 1,
     "Timmy": 0,
     "Bob": 0,
     "Lerch": 1,
@@ -2970,7 +2875,7 @@
     "Will": 1,
     "Steve": 1,
     "Timmy": 1,
-    "Bob": 0,
+    "Bob": 1,
     "Lerch": 1,
     "Martin": 0,
     "Luke": 0,
@@ -3025,7 +2930,7 @@
     "Timmy": 1,
     "Bob": 1,
     "Martin": 1,
-    "Luke": 1,
+    "Luke": 2,
     "Austin": 1,
     "Cliff": 0
    },
@@ -3064,12 +2969,12 @@
     "Timmy": 1,
     "Bob": 1,
     "Lerch": 0,
-    "Martin": 0,
+    "Martin": 1,
     "Luke": 1,
     "Cliff": 1
    },
    "Cliff": {
-    "Mark": 1,
+    "Mark": 2,
     "Clancy": 0,
     "Will": 1,
     "Sam": 1,
@@ -3276,14 +3181,7 @@
    "Austin",
    "Cliff"
   ],
-  "played": 12,
-  "final": {
-   "13|Sam|Bob": "Sam",
-   "13|Clancy|Timmy": "Clancy",
-   "13|Martin|Austin": "Austin",
-   "13|Mark|Cliff": "Cliff",
-   "13|Lerch|Luke": "Lerch",
-   "13|Will|Steve": "Will"
-  }
+  "played": 13,
+  "final": {}
  }
 }
