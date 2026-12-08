@@ -18,7 +18,8 @@
    "rec": "8-4",
    "pf": 1285.0,
    "div": "Sphincter",
-   "leader": true
+   "leader": true,
+   "status": "clinched"
   },
   {
    "seed": 3,
@@ -26,7 +27,8 @@
    "team": "Dern up the heat",
    "rec": "8-4",
    "pf": 1395.4,
-   "div": "Gooch"
+   "div": "Gooch",
+   "status": "clinched"
   },
   {
    "seed": 4,
@@ -34,7 +36,8 @@
    "team": "Dern close cliff!",
    "rec": "8-4",
    "pf": 1353.7,
-   "div": "Gooch"
+   "div": "Gooch",
+   "status": "clinched"
   },
   {
    "seed": 5,
@@ -42,7 +45,8 @@
    "team": "Burrow McCockiner",
    "rec": "8-4",
    "pf": 1348.7,
-   "div": "Sphincter"
+   "div": "Sphincter",
+   "status": "clinched"
   },
   {
    "seed": 6,
@@ -82,7 +86,8 @@
    "team": "\u00a1Viva la REBA-lution!",
    "rec": "4-8",
    "pf": 1199.7,
-   "div": "Sphincter"
+   "div": "Sphincter",
+   "status": "out"
   },
   {
    "seed": 11,
@@ -158,19 +163,19 @@
  "matchups": [
   {
    "a": "Sam",
-   "pa": 99.3,
+   "pa": 98.9,
    "b": "Bob",
-   "pb": 73.7
+   "pb": 72.9
   },
   {
    "a": "Clancy",
-   "pa": 139.4,
+   "pa": 139.2,
    "b": "Timmy",
    "pb": 97.7
   },
   {
    "a": "Martin",
-   "pa": 100.3,
+   "pa": 100.0,
    "b": "Austin",
    "pb": 143.2
   },
@@ -178,11 +183,11 @@
    "a": "Mark",
    "pa": 76.8,
    "b": "Cliff",
-   "pb": 111.2
+   "pb": 111.1
   },
   {
    "a": "Lerch",
-   "pa": 111.0,
+   "pa": 110.8,
    "b": "Luke",
    "pb": 59.7
   },
@@ -193,64 +198,12 @@
    "pb": 75.9
   }
  ],
- "elim": [
-  {
-   "owner": "Sam",
-   "needs": [
-    "Loses to Bob",
-    "Plus one of: Clancy beats Timmy  |  Mark beats Cliff"
-   ],
-   "brinkneeds": [
-    "One of: Bob beats Sam  |  Clancy beats Timmy  |  Mark beats Cliff"
-   ]
-  },
-  {
-   "owner": "Luke",
-   "needs": [
-    "One of: Clancy beats Timmy  |  Mark beats Cliff  |  Lerch beats Luke"
-   ],
-   "brinkneeds": [
-    "Timmy beats Clancy",
-    "Cliff beats Mark",
-    "Luke beats Lerch"
-   ],
-   "allout": "week"
-  }
- ],
- "elimnote": "Shown only when no combination of results and tiebreakers could save the team \u2014 a spot still reachable via a points-for tiebreak counts as alive.",
- "brink": [
-  {
-   "owner": "Mark",
-   "needs": [
-    "Clancy beats Timmy",
-    "Loses to Cliff"
-   ],
-   "odds": 5.2
-  },
-  {
-   "owner": "Clancy",
-   "needs": [
-    "Loses to Timmy",
-    "Mark beats Cliff"
-   ],
-   "odds": null
-  },
-  {
-   "owner": "Steve",
-   "needs": [
-    "One of: Clancy beats Timmy  |  Mark beats Cliff"
-   ]
-  }
- ],
- "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
- "paths": [
-  {
-   "owner": "Luke",
-   "rec": "4-8",
-   "text": "Even winning out only gets Luke to 6-8 \u2014 and the path needs the middle to collapse: Mark (6-6) can't win again; Clancy (6-6) can't win again; Steve (6-7) can't win again; Sam (5-7) can win at most 1 more. That leaves a 5-way tie at 6-8 for the last spot. The tie crosses divisions, so it falls to season points-for: Luke (1199.7) must out-score 4 of the 4 \u2014 at minimum overtaking Steve, currently 185.3 points ahead. Simulated odds: 0.0%."
-  }
- ],
- "pathnote": "The easiest surviving world from a search of the remaining schedule, shown for teams under 2% simulated playoff odds. Records include this week's finished games; points-for totals run through the last fully scored week.",
+ "elim": [],
+ "elimnote": "",
+ "brink": [],
+ "brinknote": "",
+ "paths": [],
+ "pathnote": "",
  "oddshist": {
   "1": {
    "playoffs": {
@@ -634,46 +587,17 @@
     "Sam": 0.87,
     "Steve": 0.78,
     "Timmy": 0.0,
-    "Bob": 4.6,
-    "Lerch": 21.34,
-    "Martin": 15.93,
+    "Bob": 4.61,
+    "Lerch": 21.32,
+    "Martin": 15.9,
     "Luke": 0.0,
-    "Austin": 30.14,
-    "Cliff": 18.63
+    "Austin": 30.18,
+    "Cliff": 18.64
    }
   }
  },
- "clinch": [
-  {
-   "owner": "Lerch",
-   "kind": "spot",
-   "needs": [
-    "One of: Timmy beats Clancy  |  Cliff beats Mark  |  Lerch beats Luke"
-   ]
-  },
-  {
-   "owner": "Martin",
-   "kind": "spot",
-   "needs": [
-    "One of: Timmy beats Clancy  |  Martin beats Austin  |  Cliff beats Mark"
-   ]
-  },
-  {
-   "owner": "Austin",
-   "kind": "spot",
-   "needs": [
-    "One of: Timmy beats Clancy  |  Austin beats Martin  |  Cliff beats Mark"
-   ]
-  },
-  {
-   "owner": "Cliff",
-   "kind": "spot",
-   "needs": [
-    "One of: Timmy beats Clancy  |  Cliff beats Mark"
-   ]
-  }
- ],
- "clinchnote": "Lock up a playoff spot no matter what happens the rest of the season.",
+ "clinch": [],
+ "clinchnote": "",
  "brackets": {
   "projected": true,
   "bwb": [
@@ -904,7 +828,7 @@
     "17": 84.8
    },
    "Clancy": {
-    "13": 139.4,
+    "13": 139.2,
     "14": 91.6,
     "15": 97.8,
     "16": 95.1,
@@ -918,7 +842,7 @@
     "17": 90.6
    },
    "Sam": {
-    "13": 99.3,
+    "13": 98.9,
     "14": 87.5,
     "15": 97.0,
     "16": 95.2,
@@ -939,21 +863,21 @@
     "17": 79.0
    },
    "Bob": {
-    "13": 73.7,
+    "13": 72.9,
     "14": 77.0,
     "15": 89.6,
     "16": 81.8,
     "17": 85.8
    },
    "Lerch": {
-    "13": 111.0,
+    "13": 110.8,
     "14": 90.3,
     "15": 99.4,
     "16": 102.1,
     "17": 101.9
    },
    "Martin": {
-    "13": 100.3,
+    "13": 100.0,
     "14": 94.6,
     "15": 97.7,
     "16": 97.8,
@@ -974,7 +898,7 @@
     "17": 102.3
    },
    "Cliff": {
-    "13": 111.2,
+    "13": 111.1,
     "14": 94.8,
     "15": 92.3,
     "16": 92.7,
@@ -997,17 +921,17 @@
   },
   "sdw": {
    "Mark": 0.0,
-   "Clancy": 0.6,
+   "Clancy": 0.0,
    "Will": 0.0,
-   "Sam": 1.4,
+   "Sam": 0.0,
    "Steve": 0.0,
    "Timmy": 0.0,
-   "Bob": 1.7,
-   "Lerch": 1.1,
-   "Martin": 1.6,
+   "Bob": 0.0,
+   "Lerch": 0.0,
+   "Martin": 0.0,
    "Luke": 0.0,
    "Austin": 0.0,
-   "Cliff": 1.0
+   "Cliff": 0.0
   },
   "tradepool": {
    "Mark": [
@@ -3354,6 +3278,11 @@
   ],
   "played": 12,
   "final": {
+   "13|Sam|Bob": "Sam",
+   "13|Clancy|Timmy": "Clancy",
+   "13|Martin|Austin": "Austin",
+   "13|Mark|Cliff": "Cliff",
+   "13|Lerch|Luke": "Lerch",
    "13|Will|Steve": "Will"
   }
  }
