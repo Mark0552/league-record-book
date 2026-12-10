@@ -131,7 +131,7 @@
   },
   {
    "owner": "Clancy",
-   "pct": 83.8
+   "pct": 83.7
   },
   {
    "owner": "Steve",
@@ -139,7 +139,7 @@
   },
   {
    "owner": "Sam",
-   "pct": 5.7
+   "pct": 5.6
   },
   {
    "owner": "Mark",
@@ -171,7 +171,7 @@
    "a": "Timmy",
    "pa": 78.3,
    "b": "Martin",
-   "pb": 94.7
+   "pb": 94.5
   },
   {
    "a": "Clancy",
@@ -187,13 +187,13 @@
   },
   {
    "a": "Will",
-   "pa": 85.3,
+   "pa": 85.2,
    "b": "Luke",
-   "pb": 95.8
+   "pb": 95.9
   },
   {
    "a": "Mark",
-   "pa": 86.2,
+   "pa": 86.3,
    "b": "Lerch",
    "pb": 90.2
   }
@@ -241,7 +241,7 @@
     "Loses to Bob",
     "Plus one of: Sam beats Austin  |  Steve beats Cliff  |  Mark beats Lerch"
    ],
-   "odds": 36.6
+   "odds": 36.5
   }
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
@@ -641,9 +641,9 @@
   "14": {
    "playoffs": {
     "Mark": 4.5,
-    "Clancy": 83.8,
+    "Clancy": 83.7,
     "Will": 0.0,
-    "Sam": 5.7,
+    "Sam": 5.6,
     "Steve": 6.1,
     "Timmy": 0.0,
     "Bob": 100.0,
@@ -661,8 +661,8 @@
     "Steve": 0.52,
     "Timmy": 0.0,
     "Bob": 4.84,
-    "Lerch": 19.39,
-    "Martin": 15.02,
+    "Lerch": 19.4,
+    "Martin": 15.01,
     "Luke": 0.0,
     "Austin": 29.74,
     "Cliff": 21.78
@@ -915,7 +915,7 @@
   ],
   "proj": {
    "Mark": {
-    "14": 86.2,
+    "14": 86.3,
     "15": 93.3,
     "16": 93.6,
     "17": 84.9
@@ -927,7 +927,7 @@
     "17": 92.0
    },
    "Will": {
-    "14": 85.3,
+    "14": 85.2,
     "15": 86.6,
     "16": 93.3,
     "17": 91.1
@@ -963,13 +963,13 @@
     "17": 101.0
    },
    "Martin": {
-    "14": 94.7,
+    "14": 94.5,
     "15": 95.8,
     "16": 96.6,
     "17": 100.0
    },
    "Luke": {
-    "14": 95.8,
+    "14": 95.9,
     "15": 88.6,
     "16": 88.0,
     "17": 93.0
@@ -1097,7 +1097,7 @@
      "pos": "TE",
      "n": "T.J. Hockenson",
      "pw": {
-      "14": 8.9,
+      "14": 9.0,
       "15": 9.5,
       "16": 10.3,
       "17": 9.3
@@ -1153,7 +1153,7 @@
      "pos": "WR",
      "n": "Jordan Addison",
      "pw": {
-      "14": 8.0,
+      "14": 8.1,
       "15": 8.2,
       "16": 8.1,
       "17": 8.1
@@ -1458,7 +1458,7 @@
      "pos": "RB",
      "n": "Sione Vaki",
      "pw": {
-      "14": 3.9,
+      "14": 4.0,
       "15": 2.9,
       "16": 3.4,
       "17": 3.4
@@ -1480,7 +1480,7 @@
      "pos": "TE",
      "n": "Harold Fannin Jr.",
      "pw": {
-      "14": 8.6,
+      "14": 8.5,
       "15": 8.6,
       "16": 9.1,
       "17": 9.2
@@ -2253,7 +2253,7 @@
      "pos": "TE",
      "n": "Hunter Henry",
      "pw": {
-      "14": 5.7,
+      "14": 6.0,
       "15": 6.2,
       "16": 7.0,
       "17": 6.2
@@ -2331,7 +2331,7 @@
      "pos": "RB",
      "n": "Jahmyr Gibbs",
      "pw": {
-      "14": 25.5,
+      "14": 25.2,
       "15": 20.4,
       "16": 23.3,
       "17": 23.1
