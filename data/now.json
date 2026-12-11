@@ -42,7 +42,7 @@
   {
    "seed": 5,
    "owner": "Martin",
-   "team": "Dern up the heat",
+   "team": "Dern\u2019t stop beliebing",
    "rec": "8-5",
    "pf": 1495.4,
    "div": "Gooch",
@@ -134,16 +134,16 @@
    "pct": 75.2
   },
   {
-   "owner": "Sam",
-   "pct": 9.9
+   "owner": "Steve",
+   "pct": 9.7
   },
   {
-   "owner": "Steve",
-   "pct": 9.6
+   "owner": "Sam",
+   "pct": 9.5
   },
   {
    "owner": "Mark",
-   "pct": 5.4
+   "pct": 5.6
   },
   {
    "owner": "Will",
@@ -195,7 +195,7 @@
    "a": "Mark",
    "pa": 97.4,
    "b": "Lerch",
-   "pb": 105.8
+   "pb": 103.7
   }
  ],
  "elim": [
@@ -640,11 +640,11 @@
   },
   "14": {
    "playoffs": {
-    "Mark": 5.4,
+    "Mark": 5.6,
     "Clancy": 75.2,
     "Will": 0.0,
-    "Sam": 9.9,
-    "Steve": 9.6,
+    "Sam": 9.5,
+    "Steve": 9.7,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 100.0,
@@ -654,18 +654,18 @@
     "Cliff": 100.0
    },
    "champ": {
-    "Mark": 0.48,
+    "Mark": 0.5,
     "Clancy": 6.85,
     "Will": 0.0,
-    "Sam": 1.26,
-    "Steve": 0.82,
+    "Sam": 1.22,
+    "Steve": 0.83,
     "Timmy": 0.0,
-    "Bob": 5.18,
-    "Lerch": 19.91,
-    "Martin": 14.84,
+    "Bob": 5.19,
+    "Lerch": 19.8,
+    "Martin": 14.81,
     "Luke": 0.0,
-    "Austin": 29.09,
-    "Cliff": 21.57
+    "Austin": 29.08,
+    "Cliff": 21.72
    }
   }
  },
@@ -957,7 +957,7 @@
     "17": 85.7
    },
    "Lerch": {
-    "14": 105.8,
+    "14": 103.7,
     "15": 98.2,
     "16": 100.4,
     "17": 101.0
@@ -2077,7 +2077,7 @@
      "pos": "RB",
      "n": "Quinshon Judkins",
      "pw": {
-      "14": 11.6,
+      "14": 0,
       "15": 10.4,
       "16": 9.8,
       "17": 11.7
