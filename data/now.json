@@ -131,15 +131,15 @@
   },
   {
    "owner": "Clancy",
-   "pct": 88.4
+   "pct": 89.0
   },
   {
    "owner": "Steve",
-   "pct": 9.6
+   "pct": 8.7
   },
   {
    "owner": "Sam",
-   "pct": 2.0
+   "pct": 2.3
   },
   {
    "owner": "Mark",
@@ -163,39 +163,39 @@
  "matchups": [
   {
    "a": "Sam",
-   "pa": 129.0,
+   "pa": 130.7,
    "b": "Austin",
-   "pb": 139.4
+   "pb": 138.5
   },
   {
    "a": "Timmy",
-   "pa": 86.4,
+   "pa": 86.2,
    "b": "Martin",
-   "pb": 98.0
+   "pb": 97.2
   },
   {
    "a": "Clancy",
-   "pa": 89.6,
+   "pa": 89.0,
    "b": "Bob",
-   "pb": 70.0
+   "pb": 69.1
   },
   {
    "a": "Steve",
    "pa": 125.2,
    "b": "Cliff",
-   "pb": 88.8
+   "pb": 88.2
   },
   {
    "a": "Will",
    "pa": 92.7,
    "b": "Luke",
-   "pb": 133.5
+   "pb": 132.6
   },
   {
    "a": "Mark",
-   "pa": 94.1,
+   "pa": 97.6,
    "b": "Lerch",
-   "pb": 104.6
+   "pb": 107.4
   }
  ],
  "elim": [
@@ -250,11 +250,6 @@
    "owner": "Mark",
    "rec": "6-7",
    "text": "Even winning out only gets Mark to 7-7 \u2014 and the path needs the middle to collapse: Clancy (7-6) can't win again; Sam (6-7) can win at most 1 more; Steve (6-7) can win at most 1 more. That leaves a 4-way tie at 7-7 for the last spot. The tie crosses divisions, so it falls to season points-for: Mark (1435.6) must out-score 3 of the 3 \u2014 at minimum overtaking Steve, currently 25.3 points ahead. Simulated odds: 0.0%."
-  },
-  {
-   "owner": "Sam",
-   "rec": "6-7",
-   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Clancy (7-6) can't win again; Mark (6-7) can win at most 1 more. That leaves a 3-way tie at 7-7 for the last spot. The tie crosses divisions, so it falls to season points-for: Sam (1379.9) must out-score 2 of the 2 \u2014 at minimum overtaking Mark, currently 55.7 points ahead. Simulated odds: 2.0%."
   }
  ],
  "pathnote": "The easiest surviving world from a search of the remaining schedule, shown for teams under 2% simulated playoff odds. Records include this week's finished games; points-for totals run through the last fully scored week.",
@@ -652,10 +647,10 @@
   "14": {
    "playoffs": {
     "Mark": 0.0,
-    "Clancy": 88.4,
+    "Clancy": 89.0,
     "Will": 0.0,
-    "Sam": 2.0,
-    "Steve": 9.6,
+    "Sam": 2.3,
+    "Steve": 8.7,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 100.0,
@@ -666,17 +661,17 @@
    },
    "champ": {
     "Mark": 0.0,
-    "Clancy": 7.84,
+    "Clancy": 7.89,
     "Will": 0.0,
-    "Sam": 0.25,
-    "Steve": 0.81,
+    "Sam": 0.29,
+    "Steve": 0.74,
     "Timmy": 0.0,
-    "Bob": 4.11,
-    "Lerch": 26.3,
-    "Martin": 12.68,
+    "Bob": 4.13,
+    "Lerch": 26.18,
+    "Martin": 12.7,
     "Luke": 0.0,
-    "Austin": 33.54,
-    "Cliff": 14.48
+    "Austin": 33.52,
+    "Cliff": 14.55
    }
   }
  },
@@ -926,13 +921,13 @@
   ],
   "proj": {
    "Mark": {
-    "14": 94.1,
+    "14": 97.6,
     "15": 93.3,
     "16": 93.7,
     "17": 84.9
    },
    "Clancy": {
-    "14": 89.6,
+    "14": 89.0,
     "15": 95.7,
     "16": 95.5,
     "17": 92.0
@@ -944,7 +939,7 @@
     "17": 91.2
    },
    "Sam": {
-    "14": 129.0,
+    "14": 130.7,
     "15": 95.7,
     "16": 95.5,
     "17": 96.0
@@ -956,43 +951,43 @@
     "17": 93.1
    },
    "Timmy": {
-    "14": 86.4,
+    "14": 86.2,
     "15": 79.8,
     "16": 80.4,
     "17": 79.8
    },
    "Bob": {
-    "14": 70.0,
+    "14": 69.1,
     "15": 90.4,
     "16": 81.3,
     "17": 85.7
    },
    "Lerch": {
-    "14": 104.6,
+    "14": 107.4,
     "15": 97.8,
     "16": 100.4,
     "17": 101.0
    },
    "Martin": {
-    "14": 98.0,
+    "14": 97.2,
     "15": 95.5,
     "16": 96.3,
     "17": 99.7
    },
    "Luke": {
-    "14": 133.5,
+    "14": 132.6,
     "15": 89.2,
     "16": 88.6,
     "17": 93.3
    },
    "Austin": {
-    "14": 139.4,
+    "14": 138.5,
     "15": 101.2,
     "16": 102.1,
     "17": 102.3
    },
    "Cliff": {
-    "14": 88.8,
+    "14": 88.2,
     "15": 92.3,
     "16": 93.4,
     "17": 102.2
@@ -1013,18 +1008,18 @@
    "Cliff": 18.3
   },
   "sdw": {
-   "Mark": 15.8,
-   "Clancy": 8.8,
+   "Mark": 15.7,
+   "Clancy": 8.7,
    "Will": 9.1,
-   "Sam": 5.9,
+   "Sam": 5.7,
    "Steve": 7.6,
-   "Timmy": 10.5,
-   "Bob": 14.0,
-   "Lerch": 13.0,
-   "Martin": 17.9,
-   "Luke": 9.7,
-   "Austin": 13.4,
-   "Cliff": 10.9
+   "Timmy": 10.4,
+   "Bob": 13.7,
+   "Lerch": 12.9,
+   "Martin": 17.8,
+   "Luke": 9.5,
+   "Austin": 13.2,
+   "Cliff": 10.8
   },
   "tradepool": {
    "Mark": [
