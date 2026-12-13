@@ -131,19 +131,19 @@
   },
   {
    "owner": "Clancy",
-   "pct": 68.0
+   "pct": 70.7
   },
   {
    "owner": "Sam",
-   "pct": 13.8
+   "pct": 11.8
   },
   {
    "owner": "Steve",
-   "pct": 10.5
+   "pct": 9.9
   },
   {
    "owner": "Mark",
-   "pct": 7.8
+   "pct": 7.6
   },
   {
    "owner": "Will",
@@ -163,39 +163,39 @@
  "matchups": [
   {
    "a": "Sam",
-   "pa": 119.4,
+   "pa": 120.1,
    "b": "Austin",
-   "pb": 108.1
+   "pb": 111.8
   },
   {
    "a": "Timmy",
-   "pa": 90.3,
+   "pa": 90.1,
    "b": "Martin",
-   "pb": 109.4
+   "pb": 115.6
   },
   {
    "a": "Clancy",
-   "pa": 102.4,
+   "pa": 104.1,
    "b": "Bob",
-   "pb": 96.0
+   "pb": 96.3
   },
   {
    "a": "Steve",
-   "pa": 111.7,
+   "pa": 112.0,
    "b": "Cliff",
-   "pb": 113.3
+   "pb": 114.7
   },
   {
    "a": "Will",
-   "pa": 90.4,
+   "pa": 100.1,
    "b": "Luke",
-   "pb": 113.4
+   "pb": 114.2
   },
   {
    "a": "Mark",
-   "pa": 100.7,
+   "pa": 103.6,
    "b": "Lerch",
-   "pb": 103.3
+   "pb": 104.3
   }
  ],
  "elim": [
@@ -241,7 +241,7 @@
     "Loses to Bob",
     "Plus one of: Sam beats Austin  |  Steve beats Cliff  |  Mark beats Lerch"
    ],
-   "odds": 18.7
+   "odds": 21.5
   }
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
@@ -640,11 +640,11 @@
   },
   "14": {
    "playoffs": {
-    "Mark": 7.8,
-    "Clancy": 68.0,
+    "Mark": 7.6,
+    "Clancy": 70.7,
     "Will": 0.0,
-    "Sam": 13.8,
-    "Steve": 10.5,
+    "Sam": 11.8,
+    "Steve": 9.9,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 100.0,
@@ -654,18 +654,18 @@
     "Cliff": 100.0
    },
    "champ": {
-    "Mark": 0.71,
-    "Clancy": 5.98,
+    "Mark": 0.7,
+    "Clancy": 6.25,
     "Will": 0.0,
-    "Sam": 1.8,
-    "Steve": 0.92,
+    "Sam": 1.53,
+    "Steve": 0.86,
     "Timmy": 0.0,
-    "Bob": 5.95,
-    "Lerch": 20.42,
-    "Martin": 15.42,
+    "Bob": 5.78,
+    "Lerch": 20.14,
+    "Martin": 15.45,
     "Luke": 0.0,
-    "Austin": 27.18,
-    "Cliff": 21.62
+    "Austin": 27.41,
+    "Cliff": 21.87
    }
   }
  },
@@ -915,73 +915,73 @@
   ],
   "proj": {
    "Mark": {
-    "14": 100.7,
+    "14": 103.6,
     "15": 93.3,
     "16": 93.6,
     "17": 84.9
    },
    "Clancy": {
-    "14": 102.4,
+    "14": 104.1,
     "15": 95.7,
     "16": 95.5,
     "17": 92.0
    },
    "Will": {
-    "14": 90.4,
+    "14": 100.1,
     "15": 86.6,
     "16": 93.3,
     "17": 91.2
    },
    "Sam": {
-    "14": 119.4,
+    "14": 120.1,
     "15": 95.9,
     "16": 95.5,
     "17": 96.0
    },
    "Steve": {
-    "14": 111.7,
+    "14": 112.0,
     "15": 89.5,
     "16": 95.4,
     "17": 92.9
    },
    "Timmy": {
-    "14": 90.3,
+    "14": 90.1,
     "15": 79.8,
     "16": 80.4,
     "17": 79.8
    },
    "Bob": {
-    "14": 96.0,
+    "14": 96.3,
     "15": 90.4,
     "16": 81.3,
     "17": 85.7
    },
    "Lerch": {
-    "14": 103.3,
+    "14": 104.3,
     "15": 98.2,
     "16": 100.4,
     "17": 101.0
    },
    "Martin": {
-    "14": 109.4,
+    "14": 115.6,
     "15": 95.5,
     "16": 96.2,
     "17": 99.7
    },
    "Luke": {
-    "14": 113.4,
+    "14": 114.2,
     "15": 89.2,
     "16": 88.6,
     "17": 93.3
    },
    "Austin": {
-    "14": 108.1,
+    "14": 111.8,
     "15": 101.0,
     "16": 102.1,
     "17": 102.3
    },
    "Cliff": {
-    "14": 113.3,
+    "14": 114.7,
     "15": 92.4,
     "16": 93.2,
     "17": 102.2
@@ -1002,18 +1002,18 @@
    "Cliff": 18.3
   },
   "sdw": {
-   "Mark": 31.8,
-   "Clancy": 12.7,
-   "Will": 23.3,
-   "Sam": 21.9,
-   "Steve": 14.0,
-   "Timmy": 18.5,
-   "Bob": 21.3,
-   "Lerch": 19.5,
-   "Martin": 29.0,
-   "Luke": 16.8,
-   "Austin": 19.7,
-   "Cliff": 17.2
+   "Mark": 31.5,
+   "Clancy": 12.6,
+   "Will": 23.0,
+   "Sam": 21.6,
+   "Steve": 13.8,
+   "Timmy": 18.3,
+   "Bob": 21.2,
+   "Lerch": 19.4,
+   "Martin": 28.7,
+   "Luke": 16.6,
+   "Austin": 19.6,
+   "Cliff": 17.1
   },
   "tradepool": {
    "Mark": [
