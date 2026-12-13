@@ -131,19 +131,19 @@
   },
   {
    "owner": "Clancy",
-   "pct": 72.5
-  },
-  {
-   "owner": "Sam",
-   "pct": 10.2
+   "pct": 74.6
   },
   {
    "owner": "Steve",
-   "pct": 10.2
+   "pct": 10.0
+  },
+  {
+   "owner": "Sam",
+   "pct": 8.9
   },
   {
    "owner": "Mark",
-   "pct": 7.1
+   "pct": 6.4
   },
   {
    "owner": "Will",
@@ -163,39 +163,39 @@
  "matchups": [
   {
    "a": "Sam",
-   "pa": 116.0,
+   "pa": 123.8,
    "b": "Austin",
-   "pb": 109.6
+   "pb": 110.4
   },
   {
    "a": "Timmy",
-   "pa": 92.7,
+   "pa": 92.0,
    "b": "Martin",
-   "pb": 112.6
+   "pb": 113.5
   },
   {
    "a": "Clancy",
-   "pa": 104.0,
+   "pa": 108.0,
    "b": "Bob",
-   "pb": 94.4
+   "pb": 94.5
   },
   {
    "a": "Steve",
-   "pa": 112.2,
+   "pa": 118.3,
    "b": "Cliff",
-   "pb": 112.9
+   "pb": 113.8
   },
   {
    "a": "Will",
-   "pa": 94.3,
+   "pa": 94.9,
    "b": "Luke",
-   "pb": 108.0
+   "pb": 106.1
   },
   {
    "a": "Mark",
-   "pa": 103.6,
+   "pa": 108.1,
    "b": "Lerch",
-   "pb": 102.8
+   "pb": 102.3
   }
  ],
  "elim": [
@@ -241,7 +241,7 @@
     "Loses to Bob",
     "Plus one of: Sam beats Austin  |  Steve beats Cliff  |  Mark beats Lerch"
    ],
-   "odds": 21.5
+   "odds": 14.0
   }
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
@@ -640,11 +640,11 @@
   },
   "14": {
    "playoffs": {
-    "Mark": 7.1,
-    "Clancy": 72.5,
+    "Mark": 6.4,
+    "Clancy": 74.6,
     "Will": 0.0,
-    "Sam": 10.2,
-    "Steve": 10.2,
+    "Sam": 8.9,
+    "Steve": 10.0,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 100.0,
@@ -654,18 +654,18 @@
     "Cliff": 100.0
    },
    "champ": {
-    "Mark": 0.66,
-    "Clancy": 6.44,
+    "Mark": 0.59,
+    "Clancy": 6.51,
     "Will": 0.0,
-    "Sam": 1.33,
-    "Steve": 0.9,
+    "Sam": 1.2,
+    "Steve": 0.89,
     "Timmy": 0.0,
-    "Bob": 5.64,
-    "Lerch": 20.22,
-    "Martin": 15.26,
+    "Bob": 5.59,
+    "Lerch": 20.59,
+    "Martin": 15.93,
     "Luke": 0.0,
-    "Austin": 27.82,
-    "Cliff": 21.72
+    "Austin": 27.07,
+    "Cliff": 21.63
    }
   }
  },
@@ -915,73 +915,73 @@
   ],
   "proj": {
    "Mark": {
-    "14": 103.6,
+    "14": 108.1,
     "15": 93.3,
     "16": 93.6,
     "17": 84.9
    },
    "Clancy": {
-    "14": 104.0,
+    "14": 108.0,
     "15": 95.7,
     "16": 95.5,
     "17": 92.0
    },
    "Will": {
-    "14": 94.3,
+    "14": 94.9,
     "15": 86.6,
     "16": 93.3,
     "17": 91.2
    },
    "Sam": {
-    "14": 116.0,
+    "14": 123.8,
     "15": 95.9,
     "16": 95.5,
     "17": 96.0
    },
    "Steve": {
-    "14": 112.2,
+    "14": 118.3,
     "15": 89.5,
     "16": 95.4,
     "17": 92.9
    },
    "Timmy": {
-    "14": 92.7,
+    "14": 92.0,
     "15": 79.8,
     "16": 80.4,
     "17": 79.8
    },
    "Bob": {
-    "14": 94.4,
+    "14": 94.5,
     "15": 90.4,
     "16": 81.3,
     "17": 85.7
    },
    "Lerch": {
-    "14": 102.8,
+    "14": 102.3,
     "15": 98.2,
     "16": 100.4,
     "17": 101.0
    },
    "Martin": {
-    "14": 112.6,
+    "14": 113.5,
     "15": 95.5,
     "16": 96.2,
     "17": 99.7
    },
    "Luke": {
-    "14": 108.0,
+    "14": 106.1,
     "15": 89.2,
     "16": 88.6,
     "17": 93.3
    },
    "Austin": {
-    "14": 109.6,
+    "14": 110.4,
     "15": 101.0,
     "16": 102.1,
     "17": 102.3
    },
    "Cliff": {
-    "14": 112.9,
+    "14": 113.8,
     "15": 92.4,
     "16": 93.2,
     "17": 102.2
@@ -1002,18 +1002,18 @@
    "Cliff": 18.3
   },
   "sdw": {
-   "Mark": 33.5,
-   "Clancy": 13.1,
-   "Will": 24.9,
-   "Sam": 23.4,
-   "Steve": 14.8,
-   "Timmy": 19.4,
-   "Bob": 21.9,
-   "Lerch": 20.1,
-   "Martin": 30.1,
-   "Luke": 17.5,
-   "Austin": 20.4,
-   "Cliff": 17.9
+   "Mark": 33.2,
+   "Clancy": 13.0,
+   "Will": 24.6,
+   "Sam": 23.1,
+   "Steve": 14.6,
+   "Timmy": 19.2,
+   "Bob": 21.8,
+   "Lerch": 20.0,
+   "Martin": 29.9,
+   "Luke": 17.3,
+   "Austin": 20.2,
+   "Cliff": 17.8
   },
   "tradepool": {
    "Mark": [
