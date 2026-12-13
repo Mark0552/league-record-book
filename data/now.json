@@ -131,7 +131,7 @@
   },
   {
    "owner": "Clancy",
-   "pct": 73.3
+   "pct": 73.2
   },
   {
    "owner": "Sam",
@@ -163,7 +163,7 @@
  "matchups": [
   {
    "a": "Sam",
-   "pa": 109.9,
+   "pa": 110.3,
    "b": "Austin",
    "pb": 110.2
   },
@@ -181,7 +181,7 @@
   },
   {
    "a": "Steve",
-   "pa": 112.7,
+   "pa": 112.9,
    "b": "Cliff",
    "pb": 117.4
   },
@@ -241,7 +241,7 @@
     "Loses to Bob",
     "Plus one of: Sam beats Austin  |  Steve beats Cliff  |  Mark beats Lerch"
    ],
-   "odds": 29.2
+   "odds": 28.8
   }
  ],
  "brinknote": "On the brink: those results leave no path to the playoffs without winning a points-for tiebreak. The percentage is the team's playoff odds across 100,000 simulations if the loss happens; under 1% counts as effectively out.",
@@ -641,7 +641,7 @@
   "14": {
    "playoffs": {
     "Mark": 6.2,
-    "Clancy": 73.3,
+    "Clancy": 73.2,
     "Will": 0.0,
     "Sam": 10.4,
     "Steve": 10.1,
@@ -660,12 +660,12 @@
     "Sam": 1.32,
     "Steve": 0.89,
     "Timmy": 0.0,
-    "Bob": 5.36,
-    "Lerch": 19.89,
-    "Martin": 14.39,
+    "Bob": 5.37,
+    "Lerch": 19.93,
+    "Martin": 14.41,
     "Luke": 0.0,
-    "Austin": 29.33,
-    "Cliff": 21.6
+    "Austin": 29.27,
+    "Cliff": 21.59
    }
   }
  },
@@ -933,13 +933,13 @@
     "17": 91.2
    },
    "Sam": {
-    "14": 109.9,
+    "14": 110.3,
     "15": 95.7,
     "16": 95.2,
     "17": 95.7
    },
    "Steve": {
-    "14": 112.7,
+    "14": 112.9,
     "15": 89.6,
     "16": 95.4,
     "17": 92.9
@@ -1033,7 +1033,7 @@
      "pos": "RB",
      "n": "Bucky Irving",
      "pw": {
-      "14": 17.4,
+      "14": 17.5,
       "15": 19.1,
       "16": 18.5,
       "17": 15.2
@@ -1538,7 +1538,7 @@
      "pos": "RB",
      "n": "Chuba Hubbard",
      "pw": {
-      "14": 19.4,
+      "14": 19.5,
       "15": 17.7,
       "16": 15.2,
       "17": 14.4
@@ -1560,7 +1560,7 @@
      "pos": "WR",
      "n": "Chris Olave",
      "pw": {
-      "14": 11.1,
+      "14": 11.4,
       "15": 10.8,
       "16": 12.0,
       "17": 11.7
@@ -1617,7 +1617,7 @@
      "pos": "WR",
      "n": "Jalen Coker",
      "pw": {
-      "14": 9.9,
+      "14": 10.0,
       "15": 10.1,
       "16": 9.3,
       "17": 8.4
@@ -1639,7 +1639,7 @@
      "pos": "WR",
      "n": "Jordyn Tyson",
      "pw": {
-      "14": 5.8,
+      "14": 5.9,
       "15": 6.8,
       "16": 7.5,
       "17": 7.4
@@ -1695,7 +1695,7 @@
      "pos": "QB",
      "n": "Baker Mayfield",
      "pw": {
-      "14": 14.7,
+      "14": 14.8,
       "15": 15.5,
       "16": 15.2,
       "17": 13.1
@@ -1750,7 +1750,7 @@
      "pos": "QB",
      "n": "Bryce Young",
      "pw": {
-      "14": 17.7,
+      "14": 17.8,
       "15": 17.9,
       "16": 15.8,
       "17": 14.8
@@ -2803,7 +2803,7 @@
   "replw": {
    "14": {
     "QB": 14.2,
-    "RB": 6.4,
+    "RB": 6.5,
     "WR": 6.7,
     "TE": 6.1
    },
