@@ -131,15 +131,15 @@
   },
   {
    "owner": "Steve",
-   "pct": 90.3
+   "pct": 88.3
   },
   {
    "owner": "Sam",
-   "pct": 7.2
+   "pct": 11.1
   },
   {
    "owner": "Clancy",
-   "pct": 2.5
+   "pct": 0.6
   },
   {
    "owner": "Mark",
@@ -165,25 +165,25 @@
    "a": "Sam",
    "pa": 126.7,
    "b": "Austin",
-   "pb": 134.6
+   "pb": 134.1
   },
   {
    "a": "Timmy",
-   "pa": 81.1,
+   "pa": 80.9,
    "b": "Martin",
-   "pb": 95.3
+   "pb": 96.0
   },
   {
    "a": "Clancy",
-   "pa": 84.6,
+   "pa": 85.4,
    "b": "Bob",
-   "pb": 99.9
+   "pb": 104.9
   },
   {
    "a": "Steve",
-   "pa": 122.4,
+   "pa": 122.1,
    "b": "Cliff",
-   "pb": 84.0
+   "pb": 83.6
   },
   {
    "a": "Will",
@@ -193,9 +193,9 @@
   },
   {
    "a": "Mark",
-   "pa": 94.0,
+   "pa": 96.1,
    "b": "Lerch",
-   "pb": 92.6
+   "pb": 99.6
   }
  ],
  "elim": [
@@ -250,6 +250,11 @@
    "owner": "Mark",
    "rec": "6-7",
    "text": "Even winning out only gets Mark to 7-7 \u2014 and the path needs the middle to collapse: Clancy (7-6) can't win again; Sam (6-7) can win at most 1 more; Steve (6-7) can win at most 1 more. That leaves a 4-way tie at 7-7 for the last spot. The tie crosses divisions, so it falls to season points-for: Mark (1435.6) must out-score 3 of the 3 \u2014 at minimum overtaking Steve, currently 25.3 points ahead. Simulated odds: 0.0%."
+  },
+  {
+   "owner": "Clancy",
+   "rec": "7-6",
+   "text": "Even winning out only gets Clancy to 8-6 \u2014 and the path needs the middle to collapse: Martin (8-5) can't win again. That leaves a 2-way tie at 8-6 with room for everyone inside the field \u2014 win out and the spot is there. Simulated odds: 0.6%."
   }
  ],
  "pathnote": "The easiest surviving world from a search of the remaining schedule, shown for teams under 2% simulated playoff odds. Records include this week's finished games; points-for totals run through the last fully scored week.",
@@ -647,10 +652,10 @@
   "14": {
    "playoffs": {
     "Mark": 0.0,
-    "Clancy": 2.5,
+    "Clancy": 0.6,
     "Will": 0.0,
-    "Sam": 7.2,
-    "Steve": 90.3,
+    "Sam": 11.1,
+    "Steve": 88.3,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 100.0,
@@ -661,17 +666,17 @@
    },
    "champ": {
     "Mark": 0.0,
-    "Clancy": 0.25,
+    "Clancy": 0.06,
     "Will": 0.0,
-    "Sam": 1.0,
-    "Steve": 8.19,
+    "Sam": 1.53,
+    "Steve": 7.66,
     "Timmy": 0.0,
-    "Bob": 6.09,
-    "Lerch": 21.32,
-    "Martin": 12.06,
+    "Bob": 5.9,
+    "Lerch": 24.05,
+    "Martin": 12.37,
     "Luke": 0.0,
-    "Austin": 33.05,
-    "Cliff": 18.04
+    "Austin": 33.21,
+    "Cliff": 15.23
    }
   }
  },
@@ -921,13 +926,13 @@
   ],
   "proj": {
    "Mark": {
-    "14": 94.0,
+    "14": 96.1,
     "15": 93.6,
     "16": 93.7,
     "17": 85.5
    },
    "Clancy": {
-    "14": 84.6,
+    "14": 85.4,
     "15": 96.2,
     "16": 95.1,
     "17": 92.0
@@ -945,31 +950,31 @@
     "17": 97.2
    },
    "Steve": {
-    "14": 122.4,
+    "14": 122.1,
     "15": 90.1,
     "16": 95.3,
     "17": 92.9
    },
    "Timmy": {
-    "14": 81.1,
+    "14": 80.9,
     "15": 80.4,
     "16": 81.7,
     "17": 80.7
    },
    "Bob": {
-    "14": 99.9,
+    "14": 104.9,
     "15": 90.6,
     "16": 81.2,
     "17": 86.0
    },
    "Lerch": {
-    "14": 92.6,
+    "14": 99.6,
     "15": 97.8,
     "16": 99.8,
     "17": 100.2
    },
    "Martin": {
-    "14": 95.3,
+    "14": 96.0,
     "15": 95.2,
     "16": 96.0,
     "17": 99.3
@@ -981,13 +986,13 @@
     "17": 93.0
    },
    "Austin": {
-    "14": 134.6,
+    "14": 134.1,
     "15": 101.7,
     "16": 102.9,
     "17": 103.2
    },
    "Cliff": {
-    "14": 84.0,
+    "14": 83.6,
     "15": 90.7,
     "16": 91.9,
     "17": 100.5
@@ -1008,17 +1013,17 @@
    "Cliff": 18.3
   },
   "sdw": {
-   "Mark": 7.9,
-   "Clancy": 5.9,
+   "Mark": 7.6,
+   "Clancy": 5.8,
    "Will": 9.1,
    "Sam": 0.0,
-   "Steve": 6.3,
-   "Timmy": 7.8,
-   "Bob": 5.1,
-   "Lerch": 8.0,
-   "Martin": 8.8,
+   "Steve": 6.2,
+   "Timmy": 7.7,
+   "Bob": 4.9,
+   "Lerch": 7.9,
+   "Martin": 8.5,
    "Luke": 6.0,
-   "Austin": 8.1,
+   "Austin": 8.0,
    "Cliff": 7.1
   },
   "tradepool": {
