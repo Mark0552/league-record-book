@@ -974,6 +974,17 @@ future_eff = {w: [g for g in gs if not (w == cur_week and frozenset(g) in decide
 if decided:
     print(f"on-the-field finals: {len(decided)} of this week's games already count for the solvers")
 
+def exact_final(x, w, hh):
+    """Final regular-season week: every result is in the combo, so the house
+    tiebreak can be applied for real instead of assuming ties go either way.
+    Head-to-head is known; only points-for is still open, so x is tested at
+    both extremes of it. Returns (can still get in, in even losing every
+    points-for tiebreak, wins the division even losing every points-for tiebreak)."""
+    hi = dict(pf0); hi[x] = 1e9
+    lo = dict(pf0); lo[x] = -1e9
+    return (qualifies(x, w, hi, hh), qualifies(x, w, lo, hh),
+            contextual_rank(D[division[x]], w, lo, hh)[0] == x)
+
 elim_cards = []
 brink_cards = []
 clinch_cards = []
@@ -997,7 +1008,13 @@ if not FAST and future_eff.get(cur_week):
                 hh[wi][lo][1] += 1; hh[lo][wi][1] += 1; hh[wi][lo][0] += 1
             for wt, (a, b) in zip(combo, WEEKG):
                 w9[wt] += 1; rec2(wt, b if wt == a else a)
-            if not alive(x, w9, hh, FUTA):
+            if not any(FUTA.values()):
+                can, sure, _ = exact_final(x, w9, hh)
+                if not can:
+                    combos.append(combo)
+                elif not sure:
+                    brink_combos.append(combo)
+            elif not alive(x, w9, hh, FUTA):
                 combos.append(combo)
             elif not alive(x, w9, hh, FUTA, tie_ok=False):
                 brink_combos.append(combo)
@@ -1031,9 +1048,9 @@ if not FAST and future_eff.get(cur_week):
 # ---------------- 4a. clinched / eliminated right now ----------------
 def can_miss(x, wins_now=None, h2h_now=None, future_games=None):
     """Does ANY remaining outcome leave x out of the playoffs? (x loses out = worst case)"""
-    wins_now = wins_now or wins0
-    h2h_now = h2h_now or h2h0
-    future_games = future_games or future
+    wins_now = wins0 if wins_now is None else wins_now
+    h2h_now = h2h0 if h2h_now is None else h2h_now
+    future_games = future if future_games is None else future_games   # {} = no games left, not "default"
     allg = [g for w in sorted(future_games) for g in future_games[w]]
     M = wins_now[x]
     others = [t for t in TEAMS if t != x]
@@ -1133,7 +1150,13 @@ if weeks_left:
                     wC[wt] += 1
                     lt = b if wt == a else a
                     hh[wt][lt][1] += 1; hh[lt][wt][1] += 1; hh[wt][lt][0] += 1
-                if not can_lose_division(x, wC, hh, futa_c):
+                if not any(futa_c.values()):
+                    _, sure, divw = exact_final(x, wC, hh)
+                    if divw:
+                        bye_combos.append(combo)
+                    elif status.get(x) != "clinched" and sure:
+                        spot_combos.append(combo)
+                elif not can_lose_division(x, wC, hh, futa_c):
                     bye_combos.append(combo)
                 elif status.get(x) != "clinched" and not can_miss(x, wC, hh, futa_c):
                     spot_combos.append(combo)
@@ -1179,21 +1202,46 @@ if weeks_left and not FAST:
         maxw = pre_wins[x] + left[x]
         random.seed(11)
         best = None
-        for _ in range(150000):
+        og = [(a, b) for _, a, b in sched_open if x not in (a, b)]
+        xg_ = [(a, b) for _, a, b in sched_open if x in (a, b)]
+        lastweek = all(w == REGW for w, _, _ in sched_open)
+        def worlds():
+            if len(og) <= 14:      # few enough games left: try every outcome
+                for bits in itertools.product((0, 1), repeat=len(og)):
+                    yield [(a, b) if bt == 0 else (b, a) for bt, (a, b) in zip(bits, og)]
+            else:
+                for _ in range(150000):
+                    res = []
+                    for a, b in og:
+                        lo_, hi_ = (a, b) if pre_wins[a] <= pre_wins[b] else (b, a)
+                        res.append((lo_, hi_) if random.random() < 0.65 else (hi_, lo_))   # collapse-friendly worlds
+                    yield res
+        for res in worlds():
             fw = dict(pre_wins)
             fw[x] = maxw
-            for w, a, b in sched_open:
-                if x in (a, b):
+            for wn, _ in res:
+                fw[wn] += 1
+            if not final_alive(x, fw):
+                continue
+            sure = False
+            if lastweek:
+                # last week: head-to-head inside the tie is already knowable, so
+                # only keep worlds x survives for real (given the points-for he needs)
+                hh = {t: {u: list(v) for u, v in dd.items()} for t, dd in h2h_eff.items()}
+                for wn, ls in res + [((x, b) if a == x else (x, a)) for a, b in xg_]:
+                    hh[wn][ls][0] += 1; hh[wn][ls][1] += 1; hh[ls][wn][1] += 1
+                can, sure, _ = exact_final(x, fw, hh)
+                if not can:
                     continue
-                lo_, hi_ = (a, b) if pre_wins[a] <= pre_wins[b] else (b, a)
-                fw[lo_ if random.random() < 0.65 else hi_] += 1   # collapse-friendly worlds
-            if final_alive(x, fw):
-                above = sum(1 for t in TEAMS if t != x and fw[t] > fw[x])
-                if best is None or above < best[0]:
-                    best = (above, dict(fw))
+            above = sum(1 for t in TEAMS if t != x and fw[t] > fw[x])
+            tied = sum(1 for t in TEAMS if t != x and fw[t] == fw[x])
+            # prefer worlds that need no points-for help, then the smallest tie
+            if best is None or (above, not sure, tied) < best[:3]:
+                best = (above, not sure, tied, dict(fw))
         if not best:
             continue
-        above, fw = best
+        above, need_pf, _, fw = best
+        h2h_win = lastweek and not need_pf
         spots = 6 - above
         group = [t for t in TEAMS if t != x and fw[t] == fw[x]]
         rec = f"{maxw}-{REGW - maxw}"
@@ -1203,14 +1251,20 @@ if weeks_left and not FAST:
             allow = maxw - pre_wins[t]
             collapse.append(f"{OWNER[t]} ({prec(t)}) can't win again" if allow <= 0
                             else f"{OWNER[t]} ({prec(t)}) can win at most {allow} more")
-        text = f"Even winning out only gets {OWNER[x]} to {rec} — and the path needs the middle to collapse: " \
-               + "; ".join(collapse) + ". "
         r_needed = len(group) - (spots - 1)
+        winout = "A win this week" if left[x] == 1 else "Winning out"
         if not group or r_needed <= 0:
-            text += (f"That leaves a {len(group) + 1}-way tie at {rec} with room for everyone inside the field — "
-                     "win out and the spot is there." if group else
-                     f"In that world {OWNER[x]} slots straight into the field at {rec}.")
+            # no help needed: the low odds come from this week's scoreboard, not the standings
+            text = f"No help needed: {winout.lower()} puts {OWNER[x]} at {rec} and into the field."
+        elif h2h_win:
+            text = f"{winout} only gets {OWNER[x]} to {rec} — and the path needs the middle to collapse: " \
+                   + "; ".join(collapse) + ". " \
+                   + (f"That leaves a {len(group) + 1}-way tie at {rec} for the last "
+                      + (f"{spots} spots" if spots > 1 else "spot")
+                      + f", and {OWNER[x]} wins it on head-to-head — no points race needed.")
         else:
+            text = f"{winout} only gets {OWNER[x]} to {rec} — and the path needs the middle to collapse: " \
+                   + "; ".join(collapse) + ". "
             text += (f"That leaves a {len(group) + 1}-way tie at {rec} for the last "
                      + (f"{spots} spots" if spots > 1 else "spot") + ". ")
             mixed = len({division[t] for t in group + [x]}) > 1
@@ -1224,7 +1278,12 @@ if weeks_left and not FAST:
                          f"at minimum overtaking {binding_name}, currently {gap:.1f} points ahead.")
             else:
                 text += tiebk + f"{OWNER[x]} ({pf0[x]:.1f}) already leads the group's points race."
-        text += f" Simulated odds: {pct:.1f}%."
+        xo = next(((b if a == x else a) for a, b in future_eff.get(cur_week, []) if x in (a, b)), None)
+        if blended and xo is not None and WP[x][cur_week] < WP[xo][cur_week]:
+            text += (f" On the live scoreboard {OWNER[x]} trails {OWNER[xo]} "
+                     f"{WP[x][cur_week]:.1f}–{WP[xo][cur_week]:.1f} this week (points already scored plus "
+                     "projections for players still to play).")
+        text += f" Simulated odds: {'under 0.1' if 0 <= pct < 0.05 else f'{pct:.1f}'}%."
         paths_cards.append(dict(owner=OWNER[x], rec=prec(x), text=text))
 
 # ---------------- 4b. playoff brackets (appear automatically once seeded) ----------------
@@ -1281,11 +1340,26 @@ brackets = None
 if weeks_left:
     # projected brackets seeded by OUR standings (house tiebreak rules), using the
     # league's bracket template as verified against the actual 2025 brackets
-    S = [None] + [OWNER[t] for t in seed_order]   # S[1]..S[12]
+    proj_order = seed_order
+    if blended and future.get(cur_week):
+        # the week is under way: seed as things stand on the live scoreboard
+        wl = dict(wins0); pl_ = dict(pf0)
+        hl = {t: {u: list(v) for u, v in dd.items()} for t, dd in h2h0.items()}
+        for a, b in future[cur_week]:
+            pl_[a] += WP[a][cur_week]; pl_[b] += WP[b][cur_week]
+            if WP[a][cur_week] != WP[b][cur_week]:
+                wn, ls = (a, b) if WP[a][cur_week] > WP[b][cur_week] else (b, a)
+                wl[wn] += 1; hl[wn][ls][0] += 1
+            hl[a][b][1] += 1; hl[b][a][1] += 1
+        ordl = contextual_rank(TEAMS, wl, pl_, hl)
+        leadl = {contextual_rank(D[dn], wl, pl_, hl)[0] for dn in (1, 2)}
+        proj_order = (sorted(leadl, key=lambda t: ordl.index(t))
+                      + contextual_rank([t for t in TEAMS if t not in leadl], wl, pl_, hl))
+    S = [None] + [OWNER[t] for t in proj_order]   # S[1]..S[12]
     def pm(m, r, wk, label, t1, t2):
         return dict(m=m, r=r, week=wk, label=label, t1=t1, t2=t2, s1=None, s2=None, w=None)
     W1, W2, W3 = PSTART, PSTART + 1, PSTART + 2
-    brackets = dict(projected=True, bwb=[
+    brackets = dict(projected=True, live=bool(blended and future.get(cur_week)), bwb=[
         pm(1, 1, W1, "Quarterfinal", S[4], S[5]),
         pm(2, 1, W1, "Quarterfinal", S[3], S[6]),
         pm(3, 2, W2, "Semifinal", S[1], "Winner of M1"),

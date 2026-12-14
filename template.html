@@ -663,12 +663,16 @@ if(now.standings){
     rows.map((s,i)=>`<tr><td><b>${esc(s.owner)}</b>${i===0?' <span class="badge div">leader</span>':''}</td><td class="num">${s.rec}</td><td class="num">${f1(s.pf)}</td></tr>`).join('') +
     '</table></div>').join('');
   const title = {}; (now.title && now.title.odds || []).forEach(t=>title[t.owner]=t.champ);
+  // 100.0% / 0.0% are reserved for mathematical locks; a sim that merely never saw the other outcome says so
+  const stOf = {}; now.standings.forEach(s=>stOf[s.owner]=s.status);
+  const oddsPct = o => (o.pct >= 99.95 && !['clinched','bye'].includes(stOf[o.owner])) ? '&gt;99.9%'
+    : (o.pct < 0.05 && stOf[o.owner] !== 'out') ? '&lt;0.1%' : o.pct.toFixed(1)+'%';
   $('odds').innerHTML = now.odds.map(o=>{
     const t = title[o.owner];
     return `<div class="bar"><div class="nm">${esc(o.owner)}</div><div style="flex:1">
       <div class="tr"><div class="fl" style="width:${Math.max(o.pct,.6)}%"></div></div>
       ${t!=null?`<div class="tr" style="margin-top:3px;height:7px"><div class="fl g" style="width:${Math.max(t,.4)}%"></div></div>`:''}
-      </div><div class="pc">${o.pct.toFixed(1)}%${t!=null?`<div style="font-size:10.5px;color:var(--bwb)">${t.toFixed(1)}%</div>`:''}</div></div>`;
+      </div><div class="pc">${oddsPct(o)}${t!=null?`<div style="font-size:10.5px;color:var(--bwb)">${t.toFixed(1)}%</div>`:''}</div></div>`;
   }).join('');
   $('oddsnote').textContent = (now.oddsnote||'') + (now.title ? ' Teal bar = make the playoffs, gold bar = win the championship.' : '');
   // odds trend charts (entering-week playoff / championship odds)
@@ -811,8 +815,9 @@ if(now.standings){
     renderBracket(now.brackets.lerch, $('lc'));
     if(now.brackets.projected){
       $('brhdr').textContent = 'Season brackets (projected)';
-      $('bwbnote').textContent = 'Projected from today’s standings — seeds lock in after week 14. Seeds 1-2 (division winners) get byes.';
-      $('lcnote').textContent = 'Projected from today’s standings. The toilet bowl: losers advance, and the Lerch Cup game decides last place.';
+      const src = now.brackets.live ? 'Projected as if this week’s games ended on the current live scoreboard (points scored plus projections for players still to play)' : 'Projected from today’s standings';
+      $('bwbnote').textContent = src + ' — seeds lock in after week 14. Seeds 1-2 (division winners) get byes.';
+      $('lcnote').textContent = src + '. The toilet bowl: losers advance, and the Lerch Cup game decides last place.';
     }
     $('brcard').style.display = '';
   }
