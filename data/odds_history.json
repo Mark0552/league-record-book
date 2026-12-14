@@ -394,10 +394,10 @@
   "14": {
    "playoffs": {
     "Mark": 0.0,
-    "Clancy": 21.0,
+    "Clancy": 30.2,
     "Will": 0.0,
-    "Sam": 12.4,
-    "Steve": 66.6,
+    "Sam": 11.2,
+    "Steve": 58.5,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 100.0,
@@ -408,17 +408,17 @@
    },
    "champ": {
     "Mark": 0.0,
-    "Clancy": 1.88,
+    "Clancy": 2.72,
     "Will": 0.0,
-    "Sam": 1.6,
-    "Steve": 5.75,
+    "Sam": 1.43,
+    "Steve": 5.07,
     "Timmy": 0.0,
-    "Bob": 5.53,
-    "Lerch": 25.9,
+    "Bob": 5.36,
+    "Lerch": 25.79,
     "Martin": 12.36,
     "Luke": 0.0,
-    "Austin": 31.41,
-    "Cliff": 15.57
+    "Austin": 31.71,
+    "Cliff": 15.56
    }
   }
  }
