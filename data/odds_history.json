@@ -396,8 +396,8 @@
     "Mark": 0.0,
     "Clancy": 0.0,
     "Will": 0.0,
-    "Sam": 1.0,
-    "Steve": 99.0,
+    "Sam": 1.1,
+    "Steve": 98.9,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 100.0,
@@ -410,15 +410,15 @@
     "Mark": 0.0,
     "Clancy": 0.0,
     "Will": 0.0,
-    "Sam": 0.12,
-    "Steve": 8.41,
+    "Sam": 0.14,
+    "Steve": 8.37,
     "Timmy": 0.0,
     "Bob": 4.91,
-    "Lerch": 24.89,
-    "Martin": 12.25,
+    "Lerch": 25.03,
+    "Martin": 12.27,
     "Luke": 0.0,
-    "Austin": 35.26,
-    "Cliff": 14.16
+    "Austin": 35.25,
+    "Cliff": 14.02
    }
   }
  }
