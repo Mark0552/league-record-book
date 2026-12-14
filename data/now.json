@@ -131,11 +131,11 @@
   },
   {
    "owner": "Steve",
-   "pct": 99.5
+   "pct": 99.6
   },
   {
    "owner": "Sam",
-   "pct": 0.5
+   "pct": 0.4
   },
   {
    "owner": "Mark",
@@ -165,7 +165,7 @@
    "a": "Sam",
    "pa": 126.7,
    "b": "Austin",
-   "pb": 143.6
+   "pb": 144.4
   },
   {
    "a": "Timmy",
@@ -181,7 +181,7 @@
   },
   {
    "a": "Steve",
-   "pa": 130.1,
+   "pa": 131.5,
    "b": "Cliff",
    "pb": 92.0
   },
@@ -259,7 +259,7 @@
   {
    "owner": "Sam",
    "rec": "6-7",
-   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Clancy (7-6) can't win again; Mark (6-7) can win at most 1 more. That leaves a 3-way tie at 7-7 for the last spot. The tie crosses divisions, so it falls to season points-for: Sam (1379.9) must out-score 2 of the 2 \u2014 at minimum overtaking Mark, currently 55.7 points ahead. Simulated odds: 0.5%."
+   "text": "Even winning out only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Clancy (7-6) can't win again; Mark (6-7) can win at most 1 more. That leaves a 3-way tie at 7-7 for the last spot. The tie crosses divisions, so it falls to season points-for: Sam (1379.9) must out-score 2 of the 2 \u2014 at minimum overtaking Mark, currently 55.7 points ahead. Simulated odds: 0.4%."
   }
  ],
  "pathnote": "The easiest surviving world from a search of the remaining schedule, shown for teams under 2% simulated playoff odds. Records include this week's finished games; points-for totals run through the last fully scored week.",
@@ -659,8 +659,8 @@
     "Mark": 0.0,
     "Clancy": 0.0,
     "Will": 0.0,
-    "Sam": 0.5,
-    "Steve": 99.5,
+    "Sam": 0.4,
+    "Steve": 99.6,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 100.0,
@@ -673,15 +673,15 @@
     "Mark": 0.0,
     "Clancy": 0.0,
     "Will": 0.0,
-    "Sam": 0.07,
+    "Sam": 0.05,
     "Steve": 8.39,
     "Timmy": 0.0,
-    "Bob": 4.85,
-    "Lerch": 25.18,
-    "Martin": 12.29,
+    "Bob": 4.83,
+    "Lerch": 25.17,
+    "Martin": 12.28,
     "Luke": 0.0,
-    "Austin": 35.45,
-    "Cliff": 13.78
+    "Austin": 35.49,
+    "Cliff": 13.79
    }
   }
  },
@@ -955,7 +955,7 @@
     "17": 97.2
    },
    "Steve": {
-    "14": 130.1,
+    "14": 131.5,
     "15": 90.2,
     "16": 95.3,
     "17": 92.9
@@ -991,7 +991,7 @@
     "17": 93.0
    },
    "Austin": {
-    "14": 143.6,
+    "14": 144.4,
     "15": 101.7,
     "16": 102.9,
     "17": 103.2
