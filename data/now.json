@@ -131,15 +131,15 @@
   },
   {
    "owner": "Steve",
-   "pct": 96.0
+   "pct": 95.5
   },
   {
    "owner": "Sam",
-   "pct": 3.8
+   "pct": 4.4
   },
   {
    "owner": "Clancy",
-   "pct": 0.2
+   "pct": 0.1
   },
   {
    "owner": "Mark",
@@ -165,25 +165,25 @@
    "a": "Sam",
    "pa": 126.7,
    "b": "Austin",
-   "pb": 137.9
+   "pb": 137.4
   },
   {
    "a": "Timmy",
-   "pa": 81.4,
+   "pa": 81.2,
    "b": "Martin",
-   "pb": 93.5
+   "pb": 93.0
   },
   {
    "a": "Clancy",
-   "pa": 83.0,
+   "pa": 82.8,
    "b": "Bob",
-   "pb": 101.8
+   "pb": 102.4
   },
   {
    "a": "Steve",
-   "pa": 129.9,
+   "pa": 129.6,
    "b": "Cliff",
-   "pb": 92.6
+   "pb": 92.1
   },
   {
    "a": "Will",
@@ -193,9 +193,9 @@
   },
   {
    "a": "Mark",
-   "pa": 95.1,
+   "pa": 96.8,
    "b": "Lerch",
-   "pb": 96.7
+   "pb": 98.7
   }
  ],
  "elim": [
@@ -254,7 +254,7 @@
   {
    "owner": "Clancy",
    "rec": "7-6",
-   "text": "Even winning out only gets Clancy to 8-6 \u2014 and the path needs the middle to collapse: Martin (8-5) can't win again. That leaves a 2-way tie at 8-6 with room for everyone inside the field \u2014 win out and the spot is there. Simulated odds: 0.2%."
+   "text": "Even winning out only gets Clancy to 8-6 \u2014 and the path needs the middle to collapse: Martin (8-5) can't win again. That leaves a 2-way tie at 8-6 with room for everyone inside the field \u2014 win out and the spot is there. Simulated odds: 0.1%."
   }
  ],
  "pathnote": "The easiest surviving world from a search of the remaining schedule, shown for teams under 2% simulated playoff odds. Records include this week's finished games; points-for totals run through the last fully scored week.",
@@ -652,10 +652,10 @@
   "14": {
    "playoffs": {
     "Mark": 0.0,
-    "Clancy": 0.2,
+    "Clancy": 0.1,
     "Will": 0.0,
-    "Sam": 3.8,
-    "Steve": 96.0,
+    "Sam": 4.4,
+    "Steve": 95.5,
     "Timmy": 0.0,
     "Bob": 100.0,
     "Lerch": 100.0,
@@ -666,17 +666,17 @@
    },
    "champ": {
     "Mark": 0.0,
-    "Clancy": 0.03,
+    "Clancy": 0.01,
     "Will": 0.0,
-    "Sam": 0.52,
-    "Steve": 8.49,
+    "Sam": 0.6,
+    "Steve": 8.43,
     "Timmy": 0.0,
-    "Bob": 5.42,
-    "Lerch": 22.82,
-    "Martin": 12.04,
+    "Bob": 5.44,
+    "Lerch": 23.09,
+    "Martin": 12.09,
     "Luke": 0.0,
-    "Austin": 34.3,
-    "Cliff": 16.39
+    "Austin": 34.22,
+    "Cliff": 16.12
    }
   }
  },
@@ -926,13 +926,13 @@
   ],
   "proj": {
    "Mark": {
-    "14": 95.1,
+    "14": 96.8,
     "15": 93.5,
     "16": 93.7,
     "17": 85.5
    },
    "Clancy": {
-    "14": 83.0,
+    "14": 82.8,
     "15": 96.2,
     "16": 95.1,
     "17": 92.0
@@ -950,31 +950,31 @@
     "17": 97.2
    },
    "Steve": {
-    "14": 129.9,
+    "14": 129.6,
     "15": 90.2,
     "16": 95.3,
     "17": 92.9
    },
    "Timmy": {
-    "14": 81.4,
+    "14": 81.2,
     "15": 80.5,
     "16": 81.7,
     "17": 80.7
    },
    "Bob": {
-    "14": 101.8,
+    "14": 102.4,
     "15": 90.6,
     "16": 81.2,
     "17": 86.0
    },
    "Lerch": {
-    "14": 96.7,
+    "14": 98.7,
     "15": 97.9,
     "16": 99.8,
     "17": 100.2
    },
    "Martin": {
-    "14": 93.5,
+    "14": 93.0,
     "15": 95.2,
     "16": 96.0,
     "17": 99.3
@@ -986,13 +986,13 @@
     "17": 93.0
    },
    "Austin": {
-    "14": 137.9,
+    "14": 137.4,
     "15": 101.7,
     "16": 102.9,
     "17": 103.2
    },
    "Cliff": {
-    "14": 92.6,
+    "14": 92.1,
     "15": 90.7,
     "16": 91.9,
     "17": 100.5
@@ -1013,17 +1013,17 @@
    "Cliff": 18.3
   },
   "sdw": {
-   "Mark": 5.6,
-   "Clancy": 5.5,
+   "Mark": 5.1,
+   "Clancy": 5.4,
    "Will": 9.1,
    "Sam": 0.0,
-   "Steve": 5.9,
-   "Timmy": 7.2,
-   "Bob": 3.6,
-   "Lerch": 7.4,
-   "Martin": 6.2,
+   "Steve": 5.8,
+   "Timmy": 7.1,
+   "Bob": 3.3,
+   "Lerch": 7.3,
+   "Martin": 5.7,
    "Luke": 6.0,
-   "Austin": 7.5,
+   "Austin": 7.4,
    "Cliff": 6.6
   },
   "tradepool": {
