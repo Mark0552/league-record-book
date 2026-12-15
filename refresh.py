@@ -305,7 +305,7 @@ for w in range(1, 19):
 wins0 = {t: 0 for t in TEAMS}; pf0 = {t: 0.0 for t in TEAMS}
 h2h0 = {t: {u: [0, 0] for u in TEAMS} for t in TEAMS}
 sc = {t: [] for t in TEAMS}
-for w in range(1, cur_week):
+for w in range(1, min(last_scored, PSTART - 1) + 1):
     for a, b, p, q in games[w]:
         if p == 0 and q == 0:
             continue
