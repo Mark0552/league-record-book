@@ -165,37 +165,37 @@
    "a": "Sam",
    "pa": 126.7,
    "b": "Austin",
-   "pb": 152.9
+   "pb": 152.7
   },
   {
    "a": "Timmy",
-   "pa": 81.5,
+   "pa": 83.9,
    "b": "Martin",
    "pb": 101.2
   },
   {
    "a": "Clancy",
-   "pa": 80.6,
+   "pa": 80.3,
    "b": "Bob",
    "pb": 106.9
   },
   {
    "a": "Steve",
-   "pa": 132.6,
+   "pa": 132.4,
    "b": "Cliff",
-   "pb": 94.6
+   "pb": 94.5
   },
   {
    "a": "Will",
-   "pa": 88.9,
+   "pa": 88.5,
    "b": "Luke",
-   "pb": 119.2
+   "pb": 119.0
   },
   {
    "a": "Mark",
    "pa": 95.1,
    "b": "Lerch",
-   "pb": 93.7
+   "pb": 93.5
   }
  ],
  "elim": [
@@ -259,12 +259,12 @@
   {
    "owner": "Clancy",
    "rec": "7-6",
-   "text": "No help needed: a win this week puts Clancy at 8-6 and into the field. On the live scoreboard Clancy trails Bob 80.6\u2013106.9 this week (points already scored plus projections for players still to play). Simulated odds: under 0.1%."
+   "text": "No help needed: a win this week puts Clancy at 8-6 and into the field. On the live scoreboard Clancy trails Bob 80.3\u2013106.9 this week (points already scored plus projections for players still to play). Simulated odds: under 0.1%."
   },
   {
    "owner": "Sam",
    "rec": "6-7",
-   "text": "A win this week only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Clancy (7-6) can't win again. That leaves a 2-way tie at 7-7 for the last spot, and Sam wins it on head-to-head \u2014 no points race needed. On the live scoreboard Sam trails Austin 126.7\u2013152.9 this week (points already scored plus projections for players still to play). Simulated odds: under 0.1%."
+   "text": "A win this week only gets Sam to 7-7 \u2014 and the path needs the middle to collapse: Clancy (7-6) can't win again. That leaves a 2-way tie at 7-7 for the last spot, and Sam wins it on head-to-head \u2014 no points race needed. On the live scoreboard Sam trails Austin 126.7\u2013152.7 this week (points already scored plus projections for players still to play). Simulated odds: under 0.1%."
   }
  ],
  "pathnote": "The easiest surviving world from a search of the remaining schedule, shown for teams under 2% simulated playoff odds. Records include this week's finished games; points-for totals run through the last fully scored week.",
@@ -679,14 +679,14 @@
     "Clancy": 0.0,
     "Will": 0.0,
     "Sam": 0.0,
-    "Steve": 9.79,
+    "Steve": 9.88,
     "Timmy": 0.0,
-    "Bob": 5.67,
-    "Lerch": 19.01,
-    "Martin": 11.44,
+    "Bob": 5.72,
+    "Lerch": 18.4,
+    "Martin": 11.36,
     "Luke": 0.0,
-    "Austin": 34.22,
-    "Cliff": 19.88
+    "Austin": 34.19,
+    "Cliff": 20.44
    }
   }
  },
@@ -958,13 +958,13 @@
     "17": 86.4
    },
    "Clancy": {
-    "14": 80.6,
+    "14": 80.3,
     "15": 96.3,
     "16": 95.0,
     "17": 91.8
    },
    "Will": {
-    "14": 88.9,
+    "14": 88.5,
     "15": 86.7,
     "16": 94.3,
     "17": 92.3
@@ -976,13 +976,13 @@
     "17": 97.2
    },
    "Steve": {
-    "14": 132.6,
+    "14": 132.4,
     "15": 90.5,
     "16": 95.4,
     "17": 93.0
    },
    "Timmy": {
-    "14": 81.5,
+    "14": 83.9,
     "15": 80.5,
     "16": 81.8,
     "17": 80.8
@@ -994,7 +994,7 @@
     "17": 86.2
    },
    "Lerch": {
-    "14": 93.7,
+    "14": 93.5,
     "15": 98.7,
     "16": 99.7,
     "17": 99.8
@@ -1006,19 +1006,19 @@
     "17": 99.5
    },
    "Luke": {
-    "14": 119.2,
+    "14": 119.0,
     "15": 88.7,
     "16": 88.9,
     "17": 92.9
    },
    "Austin": {
-    "14": 152.9,
+    "14": 152.7,
     "15": 101.1,
     "16": 102.7,
     "17": 103.0
    },
    "Cliff": {
-    "14": 94.6,
+    "14": 94.5,
     "15": 90.6,
     "16": 91.1,
     "17": 99.3
@@ -1040,17 +1040,17 @@
   },
   "sdw": {
    "Mark": 0.0,
-   "Clancy": 2.1,
-   "Will": 3.9,
+   "Clancy": 2.0,
+   "Will": 3.6,
    "Sam": 0.0,
-   "Steve": 2.3,
-   "Timmy": 2.8,
+   "Steve": 2.1,
+   "Timmy": 2.6,
    "Bob": 0.0,
-   "Lerch": 2.9,
+   "Lerch": 2.7,
    "Martin": 0.0,
-   "Luke": 2.5,
-   "Austin": 2.9,
-   "Cliff": 2.6
+   "Luke": 2.4,
+   "Austin": 2.7,
+   "Cliff": 2.4
   },
   "tradepool": {
    "Mark": [
