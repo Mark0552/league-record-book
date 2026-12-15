@@ -1,48 +1,48 @@
 {
- "asof": "entering week 14, 2026",
+ "asof": "playoffs, 2026 (through week 14)",
  "sims": 100000,
  "odds": [
   {
    "owner": "Austin",
    "playoffs": 100.0,
    "bye": 100.0,
-   "final": 55.27,
-   "champ": 33.438
-  },
-  {
-   "owner": "Cliff",
-   "playoffs": 100.0,
-   "bye": 100.0,
-   "final": 52.61,
-   "champ": 24.772
+   "final": 61.08,
+   "champ": 35.875
   },
   {
    "owner": "Lerch",
    "playoffs": 100.0,
-   "bye": 0.0,
-   "final": 25.04,
-   "champ": 14.167
+   "bye": 100.0,
+   "final": 63.96,
+   "champ": 30.164
   },
   {
    "owner": "Martin",
    "playoffs": 100.0,
    "bye": 0.0,
-   "final": 19.69,
-   "champ": 10.825
+   "final": 23.55,
+   "champ": 12.749
+  },
+  {
+   "owner": "Cliff",
+   "playoffs": 100.0,
+   "bye": 0.0,
+   "final": 15.37,
+   "champ": 8.428
   },
   {
    "owner": "Steve",
-   "playoffs": 100.0,
+   "playoffs": 0.0,
    "bye": 0.0,
-   "final": 28.28,
-   "champ": 10.598
+   "final": 21.57,
+   "champ": 8.141
   },
   {
    "owner": "Bob",
    "playoffs": 100.0,
    "bye": 0.0,
-   "final": 19.11,
-   "champ": 6.2
+   "final": 14.46,
+   "champ": 4.643
   },
   {
    "owner": "Mark",
@@ -53,8 +53,8 @@
   },
   {
    "owner": "Clancy",
-   "playoffs": 0.0,
-   "bye": 0.0,
+   "playoffs": 100.0,
+   "bye": 100.0,
    "final": 0.0,
    "champ": 0.0
   },

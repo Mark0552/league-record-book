@@ -420,6 +420,36 @@
     "Austin": 33.44,
     "Cliff": 24.77
    }
+  },
+  "15": {
+   "playoffs": {
+    "Mark": 0.0,
+    "Clancy": 100.0,
+    "Will": 0.0,
+    "Sam": 0.0,
+    "Steve": 0.0,
+    "Timmy": 0.0,
+    "Bob": 100.0,
+    "Lerch": 100.0,
+    "Martin": 100.0,
+    "Luke": 0.0,
+    "Austin": 100.0,
+    "Cliff": 100.0
+   },
+   "champ": {
+    "Austin": 35.875,
+    "Lerch": 30.164,
+    "Martin": 12.749,
+    "Cliff": 8.428,
+    "Steve": 8.141,
+    "Bob": 4.643,
+    "Mark": 0.0,
+    "Clancy": 0.0,
+    "Will": 0.0,
+    "Sam": 0.0,
+    "Timmy": 0.0,
+    "Luke": 0.0
+   }
   }
  }
 }
