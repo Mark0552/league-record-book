@@ -5,8 +5,8 @@
    "seed": 1,
    "owner": "Austin",
    "team": "Dern close cliff!",
-   "rec": "9-5",
-   "pf": 1496.9,
+   "rec": "10-4",
+   "pf": 1648.1,
    "div": "Gooch",
    "leader": true,
    "status": "bye"
@@ -16,63 +16,63 @@
    "owner": "Cliff",
    "team": "The Bull Nutz",
    "rec": "9-5",
-   "pf": 1396.0,
+   "pf": 1489.6,
    "div": "Sphincter",
    "leader": true,
    "status": "bye"
   },
   {
    "seed": 3,
-   "owner": "Lerch",
-   "team": "Burrow McCockiner",
-   "rec": "9-5",
-   "pf": 1459.5,
-   "div": "Sphincter",
+   "owner": "Bob",
+   "team": "Fuck Face Stan",
+   "rec": "10-4",
+   "pf": 1569.3,
+   "div": "Gooch",
    "status": "clinched"
   },
   {
    "seed": 4,
-   "owner": "Bob",
-   "team": "Fuck Face Stan",
+   "owner": "Lerch",
+   "team": "Burrow McCockiner",
    "rec": "9-5",
-   "pf": 1462.4,
-   "div": "Gooch",
+   "pf": 1552.0,
+   "div": "Sphincter",
    "status": "clinched"
   },
   {
    "seed": 5,
    "owner": "Martin",
    "team": "Undern da sea",
-   "rec": "8-6",
-   "pf": 1495.4,
+   "rec": "9-5",
+   "pf": 1596.6,
    "div": "Gooch",
    "status": "clinched"
   },
   {
    "seed": 6,
-   "owner": "Clancy",
-   "team": "My Team Stinks",
+   "owner": "Steve",
+   "team": "Sam loves Trains",
    "rec": "7-7",
-   "pf": 1401.4,
-   "div": "Gooch",
+   "pf": 1591.7,
+   "div": "Sphincter",
    "status": "clinched"
   },
   {
    "seed": 7,
-   "owner": "Steve",
-   "team": "Sam loves Trains",
-   "rec": "6-8",
-   "pf": 1460.8,
+   "owner": "Mark",
+   "team": "Deer Jesus its Mark agern",
+   "rec": "7-7",
+   "pf": 1530.7,
    "div": "Sphincter",
    "status": "out"
   },
   {
    "seed": 8,
-   "owner": "Mark",
-   "team": "Deer Jesus its Mark agern",
-   "rec": "6-8",
-   "pf": 1435.6,
-   "div": "Sphincter",
+   "owner": "Clancy",
+   "team": "My Team Stinks",
+   "rec": "7-7",
+   "pf": 1480.5,
+   "div": "Gooch",
    "status": "out"
   },
   {
@@ -80,7 +80,7 @@
    "owner": "Sam",
    "team": "Dernty Martini, One Olave",
    "rec": "6-8",
-   "pf": 1379.9,
+   "pf": 1506.6,
    "div": "Gooch",
    "status": "out"
   },
@@ -88,8 +88,8 @@
    "seed": 10,
    "owner": "Luke",
    "team": "\u00a1Viva la REBA-lution!",
-   "rec": "4-10",
-   "pf": 1259.4,
+   "rec": "5-9",
+   "pf": 1377.3,
    "div": "Sphincter",
    "status": "out"
   },
@@ -98,7 +98,7 @@
    "owner": "Will",
    "team": "Surrounded By Assholes",
    "rec": "3-11",
-   "pf": 1241.2,
+   "pf": 1324.9,
    "div": "Sphincter",
    "status": "out"
   },
@@ -107,14 +107,14 @@
    "owner": "Timmy",
    "team": "Un-DERN-fined",
    "rec": "2-12",
-   "pf": 1087.0,
+   "pf": 1169.7,
    "div": "Gooch",
    "status": "out"
   }
  ],
  "odds": [
   {
-   "owner": "Clancy",
+   "owner": "Steve",
    "pct": 100.0
   },
   {
@@ -142,15 +142,15 @@
    "pct": 0.0
   },
   {
+   "owner": "Clancy",
+   "pct": 0.0
+  },
+  {
    "owner": "Will",
    "pct": 0.0
   },
   {
    "owner": "Sam",
-   "pct": 0.0
-  },
-  {
-   "owner": "Steve",
    "pct": 0.0
   },
   {
