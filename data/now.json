@@ -169,7 +169,7 @@
   },
   {
    "a": "Timmy",
-   "pa": 79.9,
+   "pa": 79.8,
    "b": "Martin",
    "pb": 101.2
   },
@@ -195,7 +195,7 @@
    "a": "Mark",
    "pa": 95.1,
    "b": "Lerch",
-   "pb": 99.3
+   "pb": 99.2
   }
  ],
  "elim": [
@@ -254,7 +254,7 @@
   {
    "owner": "Mark",
    "rec": "6-7",
-   "text": "A win this week only gets Mark to 7-7 \u2014 and the path needs the middle to collapse: Clancy (7-6) can't win again; Sam (6-7) can win at most 1 more. That leaves a 3-way tie at 7-7 for the last spot. The tie crosses divisions, so it falls to season points-for: Mark (1435.6) already leads the group's points race. On the live scoreboard Mark trails Lerch 95.1\u201399.3 this week (points already scored plus projections for players still to play). Simulated odds: under 0.1%."
+   "text": "A win this week only gets Mark to 7-7 \u2014 and the path needs the middle to collapse: Clancy (7-6) can't win again; Sam (6-7) can win at most 1 more. That leaves a 3-way tie at 7-7 for the last spot. The tie crosses divisions, so it falls to season points-for: Mark (1435.6) already leads the group's points race. On the live scoreboard Mark trails Lerch 95.1\u201399.2 this week (points already scored plus projections for players still to play). Simulated odds: under 0.1%."
   },
   {
    "owner": "Clancy",
@@ -679,14 +679,14 @@
     "Clancy": 0.0,
     "Will": 0.0,
     "Sam": 0.0,
-    "Steve": 8.64,
+    "Steve": 8.65,
     "Timmy": 0.0,
     "Bob": 4.96,
-    "Lerch": 25.3,
-    "Martin": 12.29,
+    "Lerch": 25.25,
+    "Martin": 12.28,
     "Luke": 0.0,
-    "Austin": 35.72,
-    "Cliff": 13.1
+    "Austin": 35.7,
+    "Cliff": 13.15
    }
   }
  },
@@ -982,7 +982,7 @@
     "17": 93.0
    },
    "Timmy": {
-    "14": 79.9,
+    "14": 79.8,
     "15": 80.5,
     "16": 81.8,
     "17": 80.8
@@ -994,7 +994,7 @@
     "17": 86.2
    },
    "Lerch": {
-    "14": 99.3,
+    "14": 99.2,
     "15": 98.7,
     "16": 99.7,
     "17": 99.8
@@ -1180,7 +1180,7 @@
      "pos": "RB",
      "n": "Rico Dowdle",
      "pw": {
-      "14": 6.6,
+      "14": 6.7,
       "15": 7.6,
       "16": 8.9,
       "17": 8.3
@@ -1316,7 +1316,7 @@
      "pos": "RB",
      "n": "Jaylen Warren",
      "pw": {
-      "14": 11.2,
+      "14": 11.3,
       "15": 12.2,
       "16": 14.3,
       "17": 13.4
@@ -1406,7 +1406,7 @@
      "pos": "WR",
      "n": "Jakobi Meyers",
      "pw": {
-      "14": 9.3,
+      "14": 9.4,
       "15": 8.5,
       "16": 9.7,
       "17": 8.3
@@ -1665,7 +1665,7 @@
      "pos": "RB",
      "n": "Bhayshul Tuten",
      "pw": {
-      "14": 10.7,
+      "14": 11.3,
       "15": 12.7,
       "16": 16.0,
       "17": 13.2
@@ -1900,7 +1900,7 @@
      "pos": "WR",
      "n": "DK Metcalf",
      "pw": {
-      "14": 7.8,
+      "14": 7.7,
       "15": 8.8,
       "16": 8.5,
       "17": 9.5
@@ -2235,7 +2235,7 @@
      "pos": "TE",
      "n": "Brenton Strange",
      "pw": {
-      "14": 6.8,
+      "14": 6.7,
       "15": 6.5,
       "16": 7.3,
       "17": 8.5
@@ -2774,7 +2774,7 @@
      "pos": "RB",
      "n": "J.K. Dobbins",
      "pw": {
-      "14": 2.1,
+      "14": 3.0,
       "15": 3.9,
       "16": 5.1,
       "17": 4.2
@@ -2796,7 +2796,7 @@
      "pos": "TE",
      "n": "Pat Freiermuth",
      "pw": {
-      "14": 5.7,
+      "14": 5.6,
       "15": 6.4,
       "16": 6.6,
       "17": 6.8
