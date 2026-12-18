@@ -634,9 +634,9 @@
     "label": "Quarterfinal",
     "t1": "Martin",
     "t2": "Lerch",
-    "s1": null,
-    "s2": null,
-    "w": null
+    "s1": 0.0,
+    "s2": 12.0,
+    "w": "Lerch"
    },
    {
     "m": 2,
@@ -713,9 +713,9 @@
     "label": "Round 1",
     "t1": "Sam",
     "t2": "Clancy",
-    "s1": null,
-    "s2": null,
-    "w": null
+    "s1": 0.0,
+    "s2": 0.1,
+    "w": "Clancy"
    },
    {
     "m": 2,
