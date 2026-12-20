@@ -634,7 +634,7 @@
     "label": "Quarterfinal",
     "t1": "Martin",
     "t2": "Lerch",
-    "s1": 33.18,
+    "s1": 35.08,
     "s2": 43.14,
     "w": "Lerch"
    },
@@ -645,8 +645,8 @@
     "label": "Quarterfinal",
     "t1": "Steve",
     "t2": "Bob",
-    "s1": 63.2,
-    "s2": 35.56,
+    "s1": 64.6,
+    "s2": 36.12,
     "w": "Steve"
    },
    {
@@ -713,7 +713,7 @@
     "label": "Round 1",
     "t1": "Sam",
     "t2": "Clancy",
-    "s1": 21.9,
+    "s1": 24.6,
     "s2": 58.7,
     "w": "Clancy"
    },
@@ -724,7 +724,7 @@
     "label": "Round 1",
     "t1": "Mark",
     "t2": "Luke",
-    "s1": 38.98,
+    "s1": 41.0,
     "s2": 47.9,
     "w": "Luke"
    },
