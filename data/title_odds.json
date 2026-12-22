@@ -6,29 +6,22 @@
    "owner": "Austin",
    "playoffs": 100.0,
    "bye": 100.0,
-   "final": 57.89,
-   "champ": 37.203
+   "final": 57.93,
+   "champ": 37.224
   },
   {
    "owner": "Cliff",
    "playoffs": 100.0,
    "bye": 100.0,
-   "final": 49.2,
-   "champ": 21.37
+   "final": 49.28,
+   "champ": 21.397
   },
   {
    "owner": "Lerch",
    "playoffs": 100.0,
    "bye": 0.0,
-   "final": 23.07,
-   "champ": 12.815
-  },
-  {
-   "owner": "Steve",
-   "playoffs": 100.0,
-   "bye": 0.0,
-   "final": 30.35,
-   "champ": 11.034
+   "final": 23.04,
+   "champ": 12.793
   },
   {
    "owner": "Martin",
@@ -38,11 +31,18 @@
    "champ": 11.01
   },
   {
+   "owner": "Steve",
+   "playoffs": 100.0,
+   "bye": 0.0,
+   "final": 30.19,
+   "champ": 10.979
+  },
+  {
    "owner": "Bob",
    "playoffs": 100.0,
    "bye": 0.0,
-   "final": 20.45,
-   "champ": 6.568
+   "final": 20.53,
+   "champ": 6.597
   },
   {
    "owner": "Mark",
