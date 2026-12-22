@@ -6,8 +6,8 @@
    "owner": "Austin",
    "playoffs": 100.0,
    "bye": 100.0,
-   "final": 52.59,
-   "champ": 33.101
+   "final": 52.57,
+   "champ": 33.088
   },
   {
    "owner": "Cliff",
@@ -20,8 +20,8 @@
    "owner": "Lerch",
    "playoffs": 100.0,
    "bye": 0.0,
-   "final": 26.68,
-   "champ": 14.718
+   "final": 26.7,
+   "champ": 14.73
   },
   {
    "owner": "Martin",
@@ -35,7 +35,7 @@
    "playoffs": 100.0,
    "bye": 0.0,
    "final": 29.05,
-   "champ": 10.412
+   "champ": 10.413
   },
   {
    "owner": "Bob",
