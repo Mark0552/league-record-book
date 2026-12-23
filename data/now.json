@@ -655,7 +655,7 @@
     "week": 16,
     "label": "Semifinal",
     "t1": "Austin",
-    "t2": "Winner of M1",
+    "t2": "Lerch",
     "s1": null,
     "s2": null,
     "w": null
@@ -666,7 +666,7 @@
     "week": 16,
     "label": "Semifinal",
     "t1": "Cliff",
-    "t2": "Winner of M2",
+    "t2": "Steve",
     "s1": null,
     "s2": null,
     "w": null
@@ -676,8 +676,8 @@
     "r": 2,
     "week": 16,
     "label": "Place game",
-    "t1": "Loser of M1",
-    "t2": "Loser of M2",
+    "t1": "Martin",
+    "t2": "Bob",
     "s1": null,
     "s2": null,
     "w": null
@@ -734,7 +734,7 @@
     "week": 16,
     "label": "Round 2",
     "t1": "Timmy",
-    "t2": "Loser of M1",
+    "t2": "Sam",
     "s1": null,
     "s2": null,
     "w": null
@@ -745,7 +745,7 @@
     "week": 16,
     "label": "Round 2",
     "t1": "Will",
-    "t2": "Loser of M2",
+    "t2": "Luke",
     "s1": null,
     "s2": null,
     "w": null
@@ -755,8 +755,8 @@
     "r": 2,
     "week": 16,
     "label": "Place game",
-    "t1": "Winner of M1",
-    "t2": "Winner of M2",
+    "t1": "Clancy",
+    "t2": "Mark",
     "s1": null,
     "s2": null,
     "w": null
