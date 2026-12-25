@@ -667,7 +667,7 @@
     "label": "Semifinal",
     "t1": "Cliff",
     "t2": "Steve",
-    "s1": 1.8,
+    "s1": 3.4,
     "s2": 0.0,
     "w": "Cliff"
    },
@@ -678,7 +678,7 @@
     "label": "Place game",
     "t1": "Martin",
     "t2": "Bob",
-    "s1": 0.8,
+    "s1": 1.8,
     "s2": 0.0,
     "w": "Martin"
    },
