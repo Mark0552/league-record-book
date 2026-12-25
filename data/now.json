@@ -656,9 +656,9 @@
     "label": "Semifinal",
     "t1": "Austin",
     "t2": "Lerch",
-    "s1": null,
-    "s2": null,
-    "w": null
+    "s1": 0.0,
+    "s2": 0.1,
+    "w": "Lerch"
    },
    {
     "m": 4,
@@ -667,9 +667,9 @@
     "label": "Semifinal",
     "t1": "Cliff",
     "t2": "Steve",
-    "s1": null,
-    "s2": null,
-    "w": null
+    "s1": 1.9,
+    "s2": 0.0,
+    "w": "Cliff"
    },
    {
     "m": 5,
@@ -678,9 +678,9 @@
     "label": "Place game",
     "t1": "Martin",
     "t2": "Bob",
-    "s1": null,
-    "s2": null,
-    "w": null
+    "s1": 0.8,
+    "s2": 0.0,
+    "w": "Martin"
    },
    {
     "m": 6,
@@ -757,9 +757,9 @@
     "label": "Place game",
     "t1": "Clancy",
     "t2": "Mark",
-    "s1": null,
-    "s2": null,
-    "w": null
+    "s1": 0.0,
+    "s2": 10.0,
+    "w": "Mark"
    },
    {
     "m": 6,
