@@ -656,7 +656,7 @@
     "label": "Semifinal",
     "t1": "Austin",
     "t2": "Lerch",
-    "s1": 1.0,
+    "s1": 0.0,
     "s2": 10.2,
     "w": "Lerch"
    },
@@ -678,7 +678,7 @@
     "label": "Place game",
     "t1": "Martin",
     "t2": "Bob",
-    "s1": 2.7,
+    "s1": 2.8,
     "s2": 0.0,
     "w": "Martin"
    },
@@ -758,7 +758,7 @@
     "t1": "Clancy",
     "t2": "Mark",
     "s1": 0.0,
-    "s2": 9.0,
+    "s2": 11.0,
     "w": "Mark"
    },
    {
