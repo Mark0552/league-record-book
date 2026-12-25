@@ -735,7 +735,7 @@
     "label": "Round 2",
     "t1": "Timmy",
     "t2": "Sam",
-    "s1": 4.0,
+    "s1": 5.0,
     "s2": 0.0,
     "w": "Timmy"
    },
@@ -757,7 +757,7 @@
     "label": "Place game",
     "t1": "Clancy",
     "t2": "Mark",
-    "s1": 3.2,
+    "s1": 3.5,
     "s2": 14.6,
     "w": "Mark"
    },
