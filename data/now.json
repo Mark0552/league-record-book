@@ -656,7 +656,7 @@
     "label": "Semifinal",
     "t1": "Austin",
     "t2": "Lerch",
-    "s1": 26.12,
+    "s1": 26.32,
     "s2": 20.76,
     "w": "Austin"
    },
@@ -667,7 +667,7 @@
     "label": "Semifinal",
     "t1": "Cliff",
     "t2": "Steve",
-    "s1": 31.5,
+    "s1": 32.5,
     "s2": -0.3,
     "w": "Cliff"
    },
@@ -735,7 +735,7 @@
     "label": "Round 2",
     "t1": "Timmy",
     "t2": "Sam",
-    "s1": 5.0,
+    "s1": 4.0,
     "s2": 0.0,
     "w": "Timmy"
    },
@@ -746,7 +746,7 @@
     "label": "Round 2",
     "t1": "Will",
     "t2": "Luke",
-    "s1": 7.8,
+    "s1": 10.6,
     "s2": 24.7,
     "w": "Luke"
    },
