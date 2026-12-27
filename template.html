@@ -807,7 +807,7 @@ if(now.standings){
           const won = mt.w && mt.w === t;
           return `<span class="${won?'wk-w':''}" style="${t.startsWith('Winner of')||t.startsWith('Loser of')||t==='TBD'?'color:var(--ink3)':''}">${esc(t)}${s!=null?' '+s.toFixed(2):''}</span>`;
         };
-        html += `<div class="meet"><span style="${fin?'color:var(--bwb);font-weight:700':''}">${esc(mt.label)}</span><span>${cell(mt.t1, mt.s1)} — ${cell(mt.t2, mt.s2)}</span></div>`;
+        html += `<div class="meet"><span style="${fin?'color:var(--bwb);font-weight:700':''}">${esc(mt.label)}${mt.live?' <span style="color:var(--gold);font-weight:700;font-size:11px">· LIVE</span>':''}</span><span>${cell(mt.t1, mt.s1)} — ${cell(mt.t2, mt.s2)}</span></div>`;
       });
       el.innerHTML = html;
     };

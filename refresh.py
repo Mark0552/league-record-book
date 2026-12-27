@@ -305,11 +305,13 @@ for w in range(1, 19):
 wins0 = {t: 0 for t in TEAMS}; pf0 = {t: 0.0 for t in TEAMS}
 h2h0 = {t: {u: [0, 0] for u in TEAMS} for t in TEAMS}
 sc = {t: [] for t in TEAMS}
+gp0 = {t: 0 for t in TEAMS}   # regular-season games played (playoff weeks never count)
 for w in range(1, min(last_scored, PSTART - 1) + 1):
     for a, b, p, q in games[w]:
         if p == 0 and q == 0:
             continue
         pf0[a] += p; pf0[b] += q; sc[a].append(p); sc[b].append(q)
+        gp0[a] += 1; gp0[b] += 1
         if p != q:
             wi, lo = (a, b) if p > q else (b, a)
             wins0[wi] += 1
@@ -1323,11 +1325,15 @@ def bracket_view(bracket, final_label):
             label = "Quarterfinal"
         # display winner = who scored more (the bracket's own w field means
         # "advancer", which in the toilet bowl is the game's LOSER)
+        # only a scored week has a winner; a week in progress shows its live
+        # scores without crowning anybody
         disp_w = None
-        if s1 is not None and s2 is not None:
+        live = s1 is not None and s2 is not None and wk > last_scored
+        if s1 is not None and s2 is not None and not live and s1 != s2:
             disp_w = ref("t1") if s1 > s2 else ref("t2")
         out.append(dict(m=mt.get("m"), r=r, week=wk, label=label,
-                        t1=ref("t1"), t2=ref("t2"), s1=s1, s2=s2, w=disp_w))
+                        t1=ref("t1"), t2=ref("t2"), s1=s1, s2=s2, w=disp_w,
+                        **({"live": True} if live else {})))
     return out
 
 # ---------------- 5. write now.json ----------------
@@ -1390,7 +1396,7 @@ else:
 standings = []
 for i, t in enumerate(seed_order, 1):
     standings.append(dict(seed=i, owner=OWNER[t], team=teamname[t],
-                          rec=f"{wins0[t]}-{last_scored - wins0[t]}", pf=round(pf0[t], 1),
+                          rec=f"{wins0[t]}-{gp0[t] - wins0[t]}", pf=round(pf0[t], 1),
                           div=DIVNAME[division[t]],
                           **({"leader": True} if t in leaders else {}),
                           **({"status": status[t]} if t in status else {})))
