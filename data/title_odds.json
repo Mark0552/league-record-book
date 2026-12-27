@@ -3,32 +3,32 @@
  "sims": 100000,
  "odds": [
   {
-   "owner": "Austin",
-   "playoffs": 100.0,
-   "bye": 100.0,
-   "final": 53.13,
-   "champ": 35.303
-  },
-  {
    "owner": "Lerch",
    "playoffs": 100.0,
    "bye": 0.0,
-   "final": 46.87,
-   "champ": 26.784
+   "final": 70.18,
+   "champ": 40.071
   },
   {
    "owner": "Steve",
    "playoffs": 100.0,
    "bye": 0.0,
-   "final": 66.63,
-   "champ": 22.416
+   "final": 66.14,
+   "champ": 23.598
+  },
+  {
+   "owner": "Austin",
+   "playoffs": 100.0,
+   "bye": 100.0,
+   "final": 29.82,
+   "champ": 19.774
   },
   {
    "owner": "Cliff",
    "playoffs": 100.0,
    "bye": 100.0,
-   "final": 33.37,
-   "champ": 15.497
+   "final": 33.85,
+   "champ": 16.557
   },
   {
    "owner": "Mark",
