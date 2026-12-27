@@ -621,6 +621,36 @@
     "Timmy": 0.0,
     "Luke": 0.0
    }
+  },
+  "16": {
+   "playoffs": {
+    "Mark": 0.0,
+    "Clancy": 0.0,
+    "Will": 0.0,
+    "Sam": 0.0,
+    "Steve": 100.0,
+    "Timmy": 0.0,
+    "Bob": 100.0,
+    "Lerch": 100.0,
+    "Martin": 100.0,
+    "Luke": 0.0,
+    "Austin": 100.0,
+    "Cliff": 100.0
+   },
+   "champ": {
+    "Mark": 0.0,
+    "Clancy": 0.0,
+    "Will": 0.0,
+    "Sam": 0.0,
+    "Steve": 20.29,
+    "Timmy": 0.0,
+    "Bob": 0.0,
+    "Lerch": 27.753,
+    "Martin": 0.0,
+    "Luke": 0.0,
+    "Austin": 33.462,
+    "Cliff": 18.495
+   }
   }
  },
  "clinch": [],
@@ -659,7 +689,10 @@
     "s1": 53.64,
     "s2": 63.74,
     "w": null,
-    "live": true
+    "live": true,
+    "p1": 69.2,
+    "x1": 118.1,
+    "x2": 107.4
    },
    {
     "m": 4,
@@ -671,7 +704,10 @@
     "s1": 42.8,
     "s2": 30.3,
     "w": null,
-    "live": true
+    "live": true,
+    "p1": 3.7,
+    "x1": 84.6,
+    "x2": 117.3
    },
    {
     "m": 5,
@@ -683,7 +719,11 @@
     "s1": 31.9,
     "s2": 58.4,
     "w": null,
-    "live": true
+    "live": true,
+    "p": 5,
+    "p1": 76.1,
+    "x1": 114.8,
+    "x2": 94.4
    },
    {
     "m": 6,
@@ -694,7 +734,8 @@
     "t2": "Winner of M4",
     "s1": null,
     "s2": null,
-    "w": null
+    "w": null,
+    "p": 1
    },
    {
     "m": 7,
@@ -705,7 +746,8 @@
     "t2": "Loser of M4",
     "s1": null,
     "s2": null,
-    "w": null
+    "w": null,
+    "p": 3
    }
   ],
   "lerch": [
@@ -741,7 +783,10 @@
     "s1": 38.1,
     "s2": 0.0,
     "w": null,
-    "live": true
+    "live": true,
+    "p1": 45.9,
+    "x1": 111.7,
+    "x2": 114.9
    },
    {
     "m": 4,
@@ -753,7 +798,10 @@
     "s1": 51.9,
     "s2": 38.7,
     "w": null,
-    "live": true
+    "live": true,
+    "p1": 68.7,
+    "x1": 125.4,
+    "x2": 112.7
    },
    {
     "m": 5,
@@ -765,7 +813,11 @@
     "s1": 19.04,
     "s2": 30.2,
     "w": null,
-    "live": true
+    "live": true,
+    "p": 5,
+    "p1": 53.0,
+    "x1": 99.5,
+    "x2": 97.1
    },
    {
     "m": 6,
@@ -776,7 +828,8 @@
     "t2": "Loser of M4",
     "s1": null,
     "s2": null,
-    "w": null
+    "w": null,
+    "p": 1
    },
    {
     "m": 7,
@@ -787,10 +840,17 @@
     "t2": "Winner of M4",
     "s1": null,
     "s2": null,
-    "w": null
+    "w": null,
+    "p": 3
    }
   ],
   "projected": false
  },
- "machine": null
+ "machine": null,
+ "phase": "playoffs",
+ "po": {
+  "week": 16,
+  "live": true
+ },
+ "final": null
 }
