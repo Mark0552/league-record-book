@@ -669,7 +669,7 @@
     "t1": "Cliff",
     "t2": "Steve",
     "s1": 42.8,
-    "s2": 31.3,
+    "s2": 30.3,
     "w": null,
     "live": true
    },
@@ -681,7 +681,7 @@
     "t1": "Martin",
     "t2": "Bob",
     "s1": 31.9,
-    "s2": 57.0,
+    "s2": 58.4,
     "w": null,
     "live": true
    },
@@ -762,8 +762,8 @@
     "label": "Place game",
     "t1": "Clancy",
     "t2": "Mark",
-    "s1": 18.76,
-    "s2": 28.5,
+    "s1": 19.04,
+    "s2": 30.2,
     "w": null,
     "live": true
    },
