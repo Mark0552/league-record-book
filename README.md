@@ -11,6 +11,11 @@ era-adjusted), money, luck, trades, and the halls of fame & shame.
   ESPN + FantasyPros weekly projections blended into an ensemble), runs a
   100k-season full-bracket simulation plus tie-exact clinch/elimination solvers,
   then calls `build.py`.
+- **League Status has three phases**, set by `refresh.py` as `now.phase`: `regular` (the
+  race: standings, odds, clinch/elimination watch, projected bracket), `playoffs` (live
+  bracket with win chances and title odds that follow the scoreboard) and `complete`
+  (champion banner + season in review). The playoff/complete layouts are an overlay in
+  `template.html` ("PLAYOFF MODE") that does nothing while the phase is `regular`.
 - `build.py` merges the full archive and renders `site/index.html` from
   `template.html`.
 - `validate.py` asserts site-wide invariants after every build (game-log vs

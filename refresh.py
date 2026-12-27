@@ -3,7 +3,7 @@ odds, eliminations), rebuild site/index.html.
 
 Usage: python refresh.py [--fast]   (--fast skips the elimination solver)
 """
-import json, sys, random, statistics, itertools, urllib.request
+import json, sys, math, random, statistics, itertools, urllib.request
 from pathlib import Path
 from collections import defaultdict, deque
 
@@ -547,8 +547,8 @@ WSD = {t: {w: sdv[t] for w in weeks_left + PLAYOFF_WEEKS} for t in TEAMS}
 NFL_ALIAS = {"LA": "LAR"}   # nflverse -> Sleeper team codes
 blended = False
 
-def nfl_game_state():
-    """Remaining-game fraction per NFL team whose current-week game has kicked
+def nfl_game_state(wk):
+    """Remaining-game fraction per NFL team whose week-`wk` game has kicked
     off (absent = not started). Kickoffs are in ET (EST offset is close
     enough: no kickoff falls near the 5am run). Wall clock over a nominal
     3h10m game stands in for game progress: a live starter is then valued at
@@ -563,7 +563,7 @@ def nfl_game_state():
     rem = {}
     with open(RAW / "nfl_games.csv", encoding="utf-8") as f:
         for r in _csv.DictReader(f):
-            if r["season"] == str(season) and r["week"] == str(cur_week) and r["game_type"] == "REG":
+            if r["season"] == str(season) and r["week"] == str(wk) and r["game_type"] == "REG":
                 ko = datetime.strptime(r["gameday"] + " " + (r.get("gametime") or "13:00"), "%Y-%m-%d %H:%M")
                 if ko <= now_et:
                     frac = max(0.0, 1.0 - (now_et - ko) / timedelta(minutes=190))
@@ -571,65 +571,126 @@ def nfl_game_state():
                         rem[NFL_ALIAS.get(r[s], r[s])] = frac
     return rem
 
-if weeks_left:
+def blend_week(wk):
+    """Lock the part of week `wk` that has already been played into WP / WSD.
+    Returns True when at least one NFL game of that week has kicked off."""
     try:
-        nfl_rem = nfl_game_state()
+        nfl_rem = nfl_game_state(wk)
     except Exception as e:
         print(f"current-week blend skipped ({e}); using pure projections")
-        nfl_rem = {}
-    if nfl_rem:
-        SKILL = {"QB", "RB", "WR", "TE"}
-        slots_all = [s for s in lg["roster_positions"] if s not in ("BN", "IR")]
-        mrows = {x["roster_id"]: x for x in json.load(open(yr_dir / f"matchups_{cur_week}.json"))}
-        rposmap = {r["roster_id"]: r for r in rosters}
-        for rid in TEAMS:
-            m = mrows.get(rid)
-            if not m:
+        return False
+    if not nfl_rem:
+        return False
+    SKILL = {"QB", "RB", "WR", "TE"}
+    slots_all = [s for s in lg["roster_positions"] if s not in ("BN", "IR")]
+    mrows = {x["roster_id"]: x for x in json.load(open(yr_dir / f"matchups_{wk}.json"))}
+    rposmap = {r["roster_id"]: r for r in rosters}
+    for rid in TEAMS:
+        m = mrows.get(rid)
+        if not m:
+            continue
+        starters = m.get("starters") or []
+        ppts = m.get("players_points") or {}
+        locked_sum, open_slots, locked_pids, inplay_w = 0.0, [], set(), 0.0
+        for slot, pid in zip(slots_all, starters):
+            nflteam = (players.get(pid) or {}).get("team")
+            if pid and pid != "0" and nflteam in nfl_rem:
+                # slot locked: banked points + remaining share of projection
+                r = nfl_rem[nflteam]
+                locked_sum += (ppts.get(pid) or 0.0) + r * eproj(pid, wk)
+                locked_pids.add(pid)
+                inplay_w += r
+            else:
+                open_slots.append((slot, pid))
+        # unlocked candidates: active roster, game not yet kicked off
+        r_ = rposmap[rid]
+        resv = set(r_.get("reserve") or [])
+        cand = sorted(((eproj(p, wk), players[p]["position"])
+                       for p in (r_["players"] or [])
+                       if p not in resv and p not in locked_pids
+                       and (players.get(p) or {}).get("position") in SKILL
+                       and (players.get(p) or {}).get("team") not in nfl_rem), reverse=True)
+        pools = {pos: [c for c in cand if c[1] == pos] for pos in SKILL}
+        open_proj, flex_n = 0.0, 0
+        vals = []
+        for slot, pid in open_slots:
+            if slot in SKILL:
+                vals.append((pools[slot].pop(0)[0] if pools[slot] else 0.0, slot))
+            elif slot == "FLEX":
+                flex_n += 1
+            else:   # K, DEF etc: keep the current occupant, no mid-week streaming
+                open_proj += eproj(pid, wk)
+        flexpool = sorted(pools["RB"] + pools["WR"] + pools["TE"], reverse=True)
+        for i in range(flex_n):
+            vals.append((flexpool[i][0] if i < len(flexpool) else 0.0, "FLEX"))
+        for v, sl in vals:
+            if v < 0.5:
+                v = max(repl[wk].get(p, 0) for p in ("RB", "WR", "TE")) if sl == "FLEX" else repl[wk].get(sl, 0)
+            open_proj += v
+        WP[rid][wk] = locked_sum + open_proj
+        WSD[rid][wk] = sdv[rid] * ((len(open_slots) + inplay_w) / max(1, len(slots_all))) ** 0.5
+    nfinal = sum(1 for v in nfl_rem.values() if v == 0)
+    print(f"current-week blend: {nfinal} NFL teams final, {len(nfl_rem) - nfinal} in progress; "
+          f"week {wk} mixes banked points with projections for the rest")
+    return True
+
+# the playoff week being played right now: None during the regular season and
+# again once the title game has been scored
+PO_LIVE_WEEK = (last_scored + 1
+                if not weeks_left and PSTART <= last_scored + 1 <= PLAYOFF_WEEKS[-1] else None)
+WP_PRE = {t: dict(WP[t]) for t in TEAMS}   # pure projections, before any live blend
+po_blended = False   # kept apart from `blended`, which drives regular-season logic only
+if weeks_left:
+    blended = blend_week(cur_week)
+elif PO_LIVE_WEEK:
+    po_blended = blend_week(PO_LIVE_WEEK)
+
+def win_prob(m1, s1, m2, s2):
+    """P(team 1 outscores team 2) for two independent normal scores."""
+    sd = (s1 * s1 + s2 * s2) ** 0.5
+    if sd <= 0:
+        return 1.0 if m1 > m2 else 0.0 if m1 < m2 else 0.5
+    return 0.5 * (1 + math.erf((m1 - m2) / (sd * 2 ** 0.5)))
+
+def bracket_sim(wb, wp, wsd, nb=100000):
+    """Play out what is LEFT of the winners bracket nb times: finished games keep
+    their result, the rest are drawn from each team's projection for that week
+    (wsd carries the live week's shrunken spread; anything missing = full spread)."""
+    random.seed(7)
+    gauss = random.gauss
+    finals_c = {t: 0 for t in TEAMS}; champs_c = {t: 0 for t in TEAMS}
+    order_ = sorted(wb, key=lambda m: (m.get("r", 1), m.get("m", 0)))
+    for _ in range(nb):
+        res = {}  # match id -> (winner_roster, loser_roster)
+        for mt in order_:
+            ab = []
+            for side in ("t1", "t2"):
+                v = mt.get(side)
+                if not isinstance(v, int):
+                    fr = mt.get(side + "_from") or {}
+                    if "w" in fr and fr["w"] in res:
+                        v = res[fr["w"]][0]
+                    elif "l" in fr and fr["l"] in res:
+                        v = res[fr["l"]][1]
+                    else:
+                        v = None
+                ab.append(v)
+            a, b = ab
+            if a is None or b is None:
                 continue
-            starters = m.get("starters") or []
-            ppts = m.get("players_points") or {}
-            locked_sum, open_slots, locked_pids, inplay_w = 0.0, [], set(), 0.0
-            for slot, pid in zip(slots_all, starters):
-                nflteam = (players.get(pid) or {}).get("team")
-                if pid and pid != "0" and nflteam in nfl_rem:
-                    # slot locked: banked points + remaining share of projection
-                    r = nfl_rem[nflteam]
-                    locked_sum += (ppts.get(pid) or 0.0) + r * eproj(pid, cur_week)
-                    locked_pids.add(pid)
-                    inplay_w += r
-                else:
-                    open_slots.append((slot, pid))
-            # unlocked candidates: active roster, game not yet kicked off
-            r_ = rposmap[rid]
-            resv = set(r_.get("reserve") or [])
-            cand = sorted(((eproj(p, cur_week), players[p]["position"])
-                           for p in (r_["players"] or [])
-                           if p not in resv and p not in locked_pids
-                           and (players.get(p) or {}).get("position") in SKILL
-                           and (players.get(p) or {}).get("team") not in nfl_rem), reverse=True)
-            pools = {pos: [c for c in cand if c[1] == pos] for pos in SKILL}
-            open_proj, flex_n = 0.0, 0
-            vals = []
-            for slot, pid in open_slots:
-                if slot in SKILL:
-                    vals.append((pools[slot].pop(0)[0] if pools[slot] else 0.0, slot))
-                elif slot == "FLEX":
-                    flex_n += 1
-                else:   # K, DEF etc: keep the current occupant, no mid-week streaming
-                    open_proj += eproj(pid, cur_week)
-            flexpool = sorted(pools["RB"] + pools["WR"] + pools["TE"], reverse=True)
-            for i in range(flex_n):
-                vals.append((flexpool[i][0] if i < len(flexpool) else 0.0, "FLEX"))
-            for v, sl in vals:
-                if v < 0.5:
-                    v = max(repl[cur_week].get(p, 0) for p in ("RB", "WR", "TE")) if sl == "FLEX" else repl[cur_week].get(sl, 0)
-                open_proj += v
-            WP[rid][cur_week] = locked_sum + open_proj
-            WSD[rid][cur_week] = sdv[rid] * ((len(open_slots) + inplay_w) / max(1, len(slots_all))) ** 0.5
-        blended = True
-        nfinal = sum(1 for v in nfl_rem.values() if v == 0)
-        print(f"current-week blend: {nfinal} NFL teams final, {len(nfl_rem) - nfinal} in progress; "
-              f"week {cur_week} mixes banked points with projections for the rest")
+            if isinstance(mt.get("w"), int):           # already played
+                res[mt["m"]] = (mt["w"], mt["l"])
+            else:
+                wk = min(PSTART + mt.get("r", 1) - 1, PLAYOFF_WEEKS[-1])
+                pa = gauss(wp[a].get(wk, 100), wsd[a].get(wk, sdv[a]))
+                pb = gauss(wp[b].get(wk, 100), wsd[b].get(wk, sdv[b]))
+                res[mt["m"]] = (a, b) if pa >= pb else (b, a)
+            if mt.get("p") == 1:
+                fa, fb = res[mt["m"]]
+                finals_c[fa] += 1; finals_c[fb] += 1
+                champs_c[fa] += 1
+    return finals_c, champs_c
+
 status = {}   # owner clinch/elimination status, filled by the solver or by the settled field
 N_TITLE = 100000
 title_counts = {k: {t: 0 for t in TEAMS} for k in ("made", "bye", "finals", "champs")}
@@ -698,37 +759,8 @@ else:
     try:
         wb_raw = json.load(open(yr_dir / "winners_bracket.json"))
         if any(isinstance(mt.get("t1"), int) for mt in wb_raw):
-            random.seed(7)
-            gauss = random.gauss
-            finals_c = {t: 0 for t in TEAMS}; champs_c = {t: 0 for t in TEAMS}
-            byes_c = {t: 0 for t in TEAMS}
             NB = 100000
-            for s in range(NB):
-                res = {}  # match id -> (winner_roster, loser_roster)
-                for mt in sorted(wb_raw, key=lambda m: (m.get("r", 1), m.get("m", 0))):
-                    def resolve(side):
-                        v = mt.get(side)
-                        if isinstance(v, int):
-                            return v
-                        fr = mt.get(side + "_from") or {}
-                        if "w" in fr and fr["w"] in res:
-                            return res[fr["w"]][0]
-                        if "l" in fr and fr["l"] in res:
-                            return res[fr["l"]][1]
-                        return None
-                    a, b = resolve("t1"), resolve("t2")
-                    if a is None or b is None:
-                        continue
-                    if isinstance(mt.get("w"), int):           # already played
-                        res[mt["m"]] = (mt["w"], mt["l"])
-                    else:
-                        wk = min(PSTART + mt.get("r", 1) - 1, 17)
-                        pa = gauss(WP[a].get(wk, 100), sdv[a]); pb = gauss(WP[b].get(wk, 100), sdv[b])
-                        res[mt["m"]] = (a, b) if pa >= pb else (b, a)
-                    if mt.get("p") == 1:
-                        fa, fb = (res[mt["m"]][0], res[mt["m"]][1])
-                        finals_c[fa] += 1; finals_c[fb] += 1
-                        champs_c[fa] += 1
+            finals_c, champs_c = bracket_sim(wb_raw, WP, WSD, NB)
             r1_teams = {mt.get("t1") for mt in wb_raw if mt.get("r") == 1} | \
                        {mt.get("t2") for mt in wb_raw if mt.get("r") == 1}
             title_odds = sorted([dict(owner=OWNER[t],
@@ -737,7 +769,9 @@ else:
                                       final=round(100 * finals_c[t] / NB, 2),
                                       champ=round(100 * champs_c[t] / NB, 3)) for t in TEAMS],
                                 key=lambda o: -o["champ"])
-            json.dump(dict(asof=f"playoffs, {season} (through week {last_scored})", sims=NB, odds=title_odds),
+            json.dump(dict(asof=(f"playoffs, {season} (week {PO_LIVE_WEEK} in progress)" if po_blended
+                                 else f"playoffs, {season} (through week {last_scored})"),
+                           sims=NB, odds=title_odds, live=po_blended, week=PO_LIVE_WEEK),
                       open("data/title_odds.json", "w", encoding="utf-8"), indent=1)
             print("wrote data/title_odds.json (live bracket simulation)")
     except Exception as ex:
@@ -818,13 +852,20 @@ if weeks_left:
                   open(ODDS_HIST, "w", encoding="utf-8"), indent=1)
         print(f"odds history: {len(odds_hist)} weeks on file")
 else:
-    # regular season over: pin the settled after-week-14 point once
-    if odds_hist and PSTART not in odds_hist and "title_odds" in globals():
-        odds_hist[PSTART] = dict(playoffs={OWNER[t]: round(100.0 * made[t] / N, 1) for t in TEAMS},
-                                 champ={o["owner"]: o["champ"] for o in title_odds})
+    # regular season over: pin one point per playoff week, the odds ENTERING it
+    # (key PSTART = the settled field, then after each round, then the champion).
+    # A week already under way is pinned from the pure pre-game projections.
+    _key = min(last_scored + 1, PLAYOFF_WEEKS[-1] + 1)
+    if odds_hist and _key not in odds_hist and "title_odds" in globals():
+        _ch = {o["owner"]: o["champ"] for o in title_odds}
+        if po_blended:
+            _f, _c = bracket_sim(wb_raw, WP_PRE, {t: {} for t in TEAMS}, 100000)
+            _ch = {OWNER[t]: round(100 * _c[t] / 100000, 3) for t in TEAMS}
+        odds_hist[_key] = dict(playoffs={OWNER[t]: round(100.0 * made[t] / N, 1) for t in TEAMS},
+                               champ=_ch)
         json.dump(dict(season=season, weeks={str(k): v for k, v in sorted(odds_hist.items())}),
                   open(ODDS_HIST, "w", encoding="utf-8"), indent=1)
-        print("odds history: final settled point recorded")
+        print(f"odds history: playoff point {_key} recorded")
 
 # ---------------- 4. elimination solver (house rule, witness-verified) ----------------
 def maxflow_feasible(glist, budget):
@@ -1325,15 +1366,33 @@ def bracket_view(bracket, final_label):
             label = "Quarterfinal"
         # display winner = who scored more (the bracket's own w field means
         # "advancer", which in the toilet bowl is the game's LOSER)
-        # only a scored week has a winner; a week in progress shows its live
+        # only a finished game has a winner; a week in progress shows its live
         # scores without crowning anybody
+        a_, b_ = mt.get("t1"), mt.get("t2")
+        both = isinstance(a_, int) and isinstance(b_, int)
+        decided = isinstance(mt.get("w"), int) or wk <= last_scored
+        live = s1 is not None and s2 is not None and not decided
         disp_w = None
-        live = s1 is not None and s2 is not None and wk > last_scored
-        if s1 is not None and s2 is not None and not live and s1 != s2:
-            disp_w = ref("t1") if s1 > s2 else ref("t2")
+        if decided and both:
+            if s1 is not None and s2 is not None and s1 != s2:
+                disp_w = ref("t1") if s1 > s2 else ref("t2")
+            elif isinstance(mt.get("w"), int):   # no scores on file, or a dead heat
+                disp_w = OWNER.get(mt["l"] if final_label == "lerch" else mt["w"], "?")
+        extra = {}
+        if live:
+            extra["live"] = True
+        if p:
+            extra["p"] = p
+        if both and not decided and wk in WP[a_] and wk in WP[b_]:
+            # chance each side ends up with more points; in the week being played
+            # that is banked points plus projections for whoever is still to play
+            extra["p1"] = round(100 * win_prob(WP[a_][wk], WSD[a_][wk], WP[b_][wk], WSD[b_][wk]), 1)
+            if po_blended and wk == PO_LIVE_WEEK:
+                extra["x1"] = round(WP[a_][wk], 1); extra["x2"] = round(WP[b_][wk], 1)
+                if WSD[a_][wk] == 0 and WSD[b_][wk] == 0:
+                    extra["done"] = True       # every starter on both sides has finished
         out.append(dict(m=mt.get("m"), r=r, week=wk, label=label,
-                        t1=ref("t1"), t2=ref("t2"), s1=s1, s2=s2, w=disp_w,
-                        **({"live": True} if live else {})))
+                        t1=ref("t1"), t2=ref("t2"), s1=s1, s2=s2, w=disp_w, **extra))
     return out
 
 # ---------------- 5. write now.json ----------------
@@ -1393,6 +1452,25 @@ else:
                             projected=False)
     except Exception as ex:
         print("bracket build skipped:", ex)
+# which page the League Status tab should be: the regular-season race, the
+# playoffs in progress, or the finished season (title game scored)
+phase, final = ("regular" if weeks_left else "playoffs"), None
+if not weeks_left:
+    try:
+        _places, _n = {}, len(TEAMS)
+        for mt in globals().get("wb_raw") or []:
+            if mt.get("p") and isinstance(mt.get("w"), int):
+                _places[mt["p"]] = mt["w"]; _places[mt["p"] + 1] = mt["l"]
+        for mt in globals().get("lb_raw") or []:
+            # toilet bowl: the bracket's "w" is the score LOSER, who takes the worse place
+            if mt.get("p") and isinstance(mt.get("w"), int):
+                _places[_n + 1 - mt["p"]] = mt["w"]; _places[_n - mt["p"]] = mt["l"]
+        if 1 in _places:
+            phase = "complete"
+            final = dict(places=[dict(place=k, owner=OWNER[v], team=teamname[v])
+                                 for k, v in sorted(_places.items())])
+    except Exception as ex:
+        print("final placings skipped:", ex)
 standings = []
 for i, t in enumerate(seed_order, 1):
     standings.append(dict(seed=i, owner=OWNER[t], team=teamname[t],
@@ -1469,6 +1547,9 @@ now = dict(
     clinchnote="Lock up a playoff spot no matter what happens the rest of the season." if clinch_cards else "",
     brackets=brackets,
     machine=machine,
+    phase=phase,
+    po=(dict(week=PO_LIVE_WEEK, live=po_blended) if phase != "regular" else None),
+    final=final,
 )
 json.dump(now, open("data/now.json", "w", encoding="utf-8"), indent=1)
 print("wrote data/now.json")

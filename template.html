@@ -130,6 +130,21 @@ select{flex:1;min-width:110px;padding:9px 10px;border-radius:10px;background:var
 .meet{display:flex;justify-content:space-between;font-size:13.5px;padding:6px 2px;border-top:1px solid var(--line);
   font-variant-numeric:tabular-nums}
 .meet .w{font-weight:700}
+.lv{color:var(--gold);font-weight:700;font-size:11px}
+.wp{display:flex;align-items:center;gap:8px;padding:0 2px 3px;font-size:11.5px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.wp .on{color:var(--ink);font-weight:700}
+.wp .wpb{flex:1;height:6px;border-radius:4px;background:var(--surface2);overflow:hidden;min-width:40px}
+.wp .wpb i{display:block;height:100%;background:var(--accent);border-radius:4px 0 0 4px}
+.wpn{font-size:11.5px;color:var(--ink3);padding:0 2px 7px}
+#champcard{border-color:var(--bwb)}
+.chb{display:flex;align-items:center;gap:12px;margin:2px 0 8px}
+.chb .chi{font-size:38px;line-height:1}
+.chb .chn{font-size:24px;font-weight:800;color:var(--bwb);line-height:1.15}
+.chb .cht{font-size:12.5px;color:var(--ink2)}
+.chs{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--ink2);margin-top:8px}
+.wrgrid{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;font-size:13.5px}
+.wrrow{display:flex;gap:8px;align-items:baseline;padding:6px 2px;border-top:1px solid var(--line);font-size:13.5px}
+.wrrow .k{color:var(--ink3);font-size:12px;min-width:104px;flex:0 0 auto}
 ol.rec{list-style:none}
 ol.rec li{display:flex;align-items:baseline;gap:8px;padding:7px 2px;border-top:1px solid var(--line);font-size:14px}
 ol.rec li:first-child{border-top:none}
@@ -231,15 +246,17 @@ footer{text-align:center;font-size:11.5px;color:var(--ink3);padding:18px 16px 4p
 </nav>
 <main>
   <section id="now">
+    <div class="card" id="champcard" style="display:none"><h2>Champion</h2><div id="champbody"></div></div>
+    <div class="card" id="wrapcard" style="display:none"><h2>Season in review</h2><div id="wrapbody"></div></div>
     <div class="card" id="newrec" style="display:none"><h2 id="newrec_h">New in the record book</h2><div id="newrec_list"></div>
       <div class="note">Anything from the latest completed week that cracked an all-time top 10. Tap one to see the list.</div></div>
-    <div class="card swcard" data-sw="0"><h2>Standings</h2>
+    <div class="card swcard" id="stcard" data-sw="0"><h2>Standings</h2>
       <div class="swtabs"><button class="swtab on">Overall</button><button class="swtab">Divisions</button></div>
       <div class="swpane on"><div class="tscroll"><table id="standings"></table></div>
         <div class="note">Top of each division (badged) gets a bye. Dashed line = playoff cut. &#10003; IN = clinched a spot; OUT = mathematically eliminated (house tiebreak rules).</div></div>
       <div class="swpane"><div id="standingsDiv"></div>
         <div class="note">Division winners take seeds 1&ndash;2 and the first-round byes; everyone else fights for the four wildcards.</div></div></div>
-    <div class="card swcard" data-sw="0"><h2>Playoff &amp; championship odds</h2>
+    <div class="card swcard" id="oddscard" data-sw="0"><h2>Playoff &amp; championship odds</h2>
       <div class="swtabs"><button class="swtab on">Now</button><button class="swtab">Playoff trend</button><button class="swtab">Title trend</button></div>
       <div class="swpane on"><div id="odds"></div><div class="note" id="oddsnote"></div></div>
       <div class="swpane"><div id="oddsTrendP"></div>
@@ -2592,12 +2609,9 @@ $('ringlist').addEventListener('click', e=>{
   row.classList.add('open');
 });
 
-/* ---------------- NEW IN THE RECORD BOOK (latest completed week) ---------------- */
-(function(){
-  const y = YEARS[0], wks = G.filter(g=>g[0]===y).map(g=>g[1]);
-  if(!wks.length) return;
-  const w = Math.max(...wks), items = [];
-  const isNew = e => e.year===y && e.week===w;
+/* every all-time top-10 list on the Records page, scanned for the entries isNew() picks out */
+function scanRecords(isNew){
+  const items = [];
   const scan = (list, label, link, text) => (list||[]).forEach((e,i)=>{ if(isNew(e)) items.push({rk:i+1, label, link, text:text(e)}); });
   const win = g => g.sa>g.sb ? [g.a,g.b] : [g.b,g.a];
   scan(R.top, 'highest team score', 'records/team-scores', e=>`${esc(e.owner)} ${f2(e.pts)}`);
@@ -2610,6 +2624,16 @@ $('ringlist').addEventListener('click', e=>{
   scan(R.shootouts, 'highest-scoring matchup', 'records/highest-scoring-matchups', g=>`${esc(g.a)} vs ${esc(g.b)}, ${f1(g.total)} combined`);
   scan(R.loss_high, 'most points in a loss', 'records/cruel-games', e=>`${esc(e.owner)} ${f2(e.pts)}`);
   scan(R.win_low, 'fewest points in a win', 'records/cruel-games/1', e=>`${esc(e.owner)} ${f2(e.pts)}`);
+  return items;
+}
+
+/* ---------------- NEW IN THE RECORD BOOK (latest completed week) ---------------- */
+(function(){
+  const y = YEARS[0], wks = G.filter(g=>g[0]===y).map(g=>g[1]);
+  if(!wks.length) return;
+  const w = Math.max(...wks);
+  const isNew = e => e.year===y && e.week===w;
+  const items = scanRecords(isNew);
   // career scoring lists: who climbed this week
   const tot = {}, wk = {};
   for(const [k, lu] of Object.entries(DATA.lineups||{})){
@@ -2634,6 +2658,135 @@ $('ringlist').addEventListener('click', e=>{
   $('newrec').style.display = '';
   $('newrec_h').textContent = `New in the record book · week ${w}`;
   $('newrec_list').innerHTML = items.map(it=>`<a href="#${it.link}"><span class="rk2">#${it.rk}</span><span>${it.rk===1?'<b>New record</b> — ':''}all-time ${it.label}: ${it.text}</span></a>`).join('');
+})();
+
+/* ---------------- PLAYOFF MODE (League Status once the regular season is over) ----------------
+   An overlay on the regular-season page: it only runs when refresh.py reports
+   phase 'playoffs' or 'complete'. With phase 'regular' (every week of next
+   season until the last regular-season game is scored) nothing here executes
+   and League Status is exactly the regular-season layout. */
+(function(){
+  const phase = now.phase || 'regular';
+  if(phase === 'regular' || !now.brackets || now.brackets.projected || !now.standings) return;
+  const y = YEARS[0], sec = $('now'), done = phase === 'complete';
+  const live = !!(now.po && now.po.live);
+  // playoffs: brackets, title odds, new records, final standings.
+  // season over: champion and the season in review come first.
+  (done ? ['champcard','wrapcard','brcard','oddscard','newrec','stcard']
+        : ['brcard','oddscard','newrec','stcard','champcard','wrapcard']).forEach(id=>sec.appendChild($(id)));
+  $('clinchcard').style.display = 'none';   // the race is over: the standings badges carry who got in
+  $('elimcard').style.display = 'none';
+  $('stcard').querySelector('h2').textContent = 'Final regular-season standings';
+  $('brhdr').textContent = done ? 'Playoff brackets (final)' : 'Playoff brackets';
+
+  /* brackets: live scores, win chances, and real names instead of "Winner of M3" */
+  const isRef = t => /^(Winner|Loser) of M\d+$/.test(t) || t === 'TBD';
+  const renderPO = (list, el) => {
+    const byM = {}; (list||[]).forEach(mt=>byM[mt.m] = mt);
+    const refTxt = t => { const m = /^(Winner|Loser) of M(\d+)$/.exec(t), src = m && byM[+m[2]];
+      return src && !isRef(src.t1) && !isRef(src.t2) ? `${m[1]} of ${src.t1}–${src.t2}` : t; };
+    let html = '', lastR = null;
+    (list||[]).forEach(mt=>{
+      if(mt.r !== lastR){ html += `<h2 style="margin:12px 0 2px">Week ${mt.week}</h2>`; lastR = mt.r; }
+      const fin = mt.label === 'Buck Wong Bowl' || mt.label === 'Lerch Cup game';
+      const lab = `<span style="${fin?'color:var(--bwb);font-weight:700':''}">${esc(mt.label)}${mt.live?` <span class="lv">· ${mt.done?'UNOFFICIAL':'LIVE'}</span>`:''}</span>`;
+      if(isRef(mt.t1) || isRef(mt.t2)){
+        html += `<div class="meet" style="display:block">${lab}<div style="color:var(--ink3);font-size:12.5px;margin-top:2px">${esc(refTxt(mt.t1))} vs ${esc(refTxt(mt.t2)).replace(/^[WL]/, c=>c.toLowerCase())}</div></div>`;
+        return;
+      }
+      const cell = (t, sc) => `<span class="${mt.w===t?'wk-w':''}">${esc(t)}${sc!=null?' '+sc.toFixed(2):''}</span>`;
+      html += `<div class="meet">${lab}<span>${cell(mt.t1, mt.s1)} — ${cell(mt.t2, mt.s2)}</span></div>`;
+      if(mt.p1 != null){
+        // never 100 / 0 before the week is officially scored
+        const a = mt.p1, b = 100 - a, f = v => v >= 99.5 ? '&gt;99' : v < 0.5 ? '&lt;1' : Math.round(v);
+        html += `<div class="wp"><span class="${a>=b?'on':''}">${esc(mt.t1)} ${f(a)}%</span><span class="wpb"><i style="width:${a}%"></i></span><span class="${b>a?'on':''}">${f(b)}% ${esc(mt.t2)}</span></div>`
+          + `<div class="wpn">${mt.x1 != null ? `Projected final ${mt.x1.toFixed(1)} – ${mt.x2.toFixed(1)}` : 'Chance to win, from this week’s projections'}</div>`;
+      }
+    });
+    el.innerHTML = html;
+  };
+  renderPO(now.brackets.bwb, $('bwb'));
+  renderPO(now.brackets.lerch, $('lc'));
+  const anyP = [...(now.brackets.bwb||[]), ...(now.brackets.lerch||[])].some(mt=>mt.p1 != null);
+  const wpNote = !anyP ? '' : live
+    ? ' Win chances count the points already scored plus projections for players still to play, and refresh every few minutes while games are on.'
+    : ' Win chances come from this week’s projections and go live at kickoff.';
+  $('bwbnote').textContent = 'Seeds 1-2 (division winners) have byes into the semifinals.' + wpNote;
+  $('lcnote').textContent = 'The toilet bowl: losers advance, and the loser of the Lerch Cup game takes last place.' + wpNote;
+
+  /* odds: only the title is still in play */
+  const bw = now.brackets.bwb || [];
+  const T = (now.title && now.title.odds) || [];
+  const outIn = {};
+  bw.forEach(mt=>{ if(mt.w && (!mt.p || mt.p === 1)) outIn[mt.w===mt.t1 ? mt.t2 : mt.t1] = mt.label; });
+  const field = T.filter(t=>t.playoffs >= 100);
+  if(field.length){
+    const pc = v => done ? v.toFixed(1)+'%' : v >= 99.95 ? '&gt;99.9%' : v < 0.05 ? '&lt;0.1%' : v.toFixed(1)+'%';
+    const how = {'Quarterfinal':'lost in the quarterfinals', 'Semifinal':'lost in the semifinals', 'Buck Wong Bowl':'lost the Buck Wong Bowl'};
+    const rnk = l => ['Buck Wong Bowl','Semifinal','Quarterfinal'].indexOf(l);
+    $('oddscard').querySelector('h2').textContent = 'Championship odds';
+    $('odds').innerHTML =
+      field.filter(t=>!outIn[t.owner]).sort((a,b)=>b.champ-a.champ).map(t=>
+        `<div class="bar"><div class="nm">${esc(t.owner)}</div><div style="flex:1"><div class="tr"><div class="fl g" style="width:${Math.max(t.champ,.6)}%"></div></div></div>`
+        + `<div class="pc" style="width:74px;color:var(--bwb);font-weight:700">${pc(t.champ)}${done?'':`<div style="font-size:10.5px;color:var(--ink3);font-weight:400">final ${pc(t.final)}</div>`}</div></div>`).join('')
+      + field.filter(t=>outIn[t.owner]).sort((a,b)=>rnk(outIn[a.owner])-rnk(outIn[b.owner])).map(t=>
+        `<div class="bar" style="opacity:.6"><div class="nm">${esc(t.owner)}</div><div style="flex:1;font-size:12.5px;color:var(--ink3)">${how[outIn[t.owner]]||'eliminated'}</div></div>`).join('');
+    $('oddsnote').textContent = done
+      ? 'The title game is in the books. The trend tabs show how the race and the title odds moved all season.'
+      : '100,000 simulations of what is left of the bracket. Gold bar = chance to win the championship; “final” = chance to reach the title game.'
+        + (live ? ' This week’s points already scored are locked in and only players still to play are projected, so these move with the live scoreboard.'
+                : ' Based on this week’s projections; they follow the live scoreboard once games kick off.');
+  }
+  if(!done) return;
+
+  /* champion banner */
+  const F = (now.final && now.final.places) || [];
+  const at_ = pl => F.find(x=>x.place === pl) || {};
+  const ch = at_(1), ru = at_(2), th = at_(3), last = at_(now.standings.length);
+  if(ch.owner){
+    const fg = bw.find(mt=>mt.p === 1) || {};
+    const nT = DATA.champs.filter(c=>c.owner === ch.owner).length + (DATA.champs.some(c=>c.year === y) ? 0 : 1);
+    const ord = n => n + (n%100 > 10 && n%100 < 14 ? 'th' : (['th','st','nd','rd'][n%10] || 'th'));
+    const score = fg.s1 != null && fg.s2 != null && ru.owner
+      ? `Beat ${esc(ru.owner)} ${Math.max(fg.s1,fg.s2).toFixed(2)}–${Math.min(fg.s1,fg.s2).toFixed(2)} in the Buck Wong Bowl. ` : '';
+    $('champcard').querySelector('h2').textContent = `${y} champion`;
+    $('champbody').innerHTML = `<div class="chb"><div class="chi">🏆</div><div><div class="chn">${esc(ch.owner)}</div><div class="cht">${esc(ch.team||'')}</div></div></div>`
+      + `<div style="font-size:13.5px">${score}${nT > 1 ? ord(nT)+' championship.' : 'First championship.'}</div>`
+      + `<div class="chs">${ru.owner?`<span>🥈 ${esc(ru.owner)}</span>`:''}${th.owner?`<span>🥉 ${esc(th.owner)}</span>`:''}${last.owner?`<span>🥄 Lerch Cup (last place): ${esc(last.owner)}</span>`:''}</div>`;
+    $('champcard').style.display = '';
+  }
+
+  /* season in review */
+  const st = regStandings(y), yg = G.filter(g=>g[0] === y && (g[2] === 'R' || g[2] === 'P') && (g[4] || g[6]));
+  const rows = [], row = (k, v) => rows.push(`<div class="wrrow"><span class="k">${k}</span><span>${v}</span></div>`);
+  if(st.length){
+    const top = st[0], pf = st.slice().sort((a,b)=>b.pf-a.pf)[0];
+    row('Best record', `<b>${esc(top.o)}</b> ${top.w}-${top.l}`);
+    row('Most points', `<b>${esc(pf.o)}</b> ${f1(pf.pf)} in the regular season`);
+    const dv = (DATA.divisions||{})[y];
+    if(dv) row('Division titles', dv.names.map((nm,i)=>{ const w = st.find(r=>dv.owners[r.o] === i+1);
+      return w ? `${esc(nm.replace(/ Division$/i,''))}: <b>${esc(w.o)}</b>` : ''; }).filter(Boolean).join(' · '));
+  }
+  if(yg.length){
+    const sides = yg.flatMap(g=>[{o:g[3], p:g[4], g}, {o:g[5], p:g[6], g}]);
+    const hi = sides.slice().sort((a,b)=>b.p-a.p)[0], lo = sides.filter(x=>x.p > 0).sort((a,b)=>a.p-b.p)[0];
+    const mg = g => Math.abs(g[4]-g[6]), wl = g => g[4] > g[6] ? [g[3],g[5]] : [g[5],g[3]];
+    const bl = yg.slice().sort((a,b)=>mg(b)-mg(a))[0], cl = yg.filter(g=>g[4] !== g[6]).sort((a,b)=>mg(a)-mg(b))[0];
+    row('Highest score', `<b>${esc(hi.o)}</b> ${f2(hi.p)} (${wkLabel(hi.g)})`);
+    if(lo) row('Lowest score', `<b>${esc(lo.o)}</b> ${f2(lo.p)} (${wkLabel(lo.g)})`);
+    row('Biggest blowout', `<b>${esc(wl(bl)[0])}</b> over ${esc(wl(bl)[1])} by ${f2(mg(bl))} (${wkLabel(bl)})`);
+    if(cl) row('Closest game', `<b>${esc(wl(cl)[0])}</b> over ${esc(wl(cl)[1])} by ${f2(mg(cl))} (${wkLabel(cl)})`);
+  }
+  const recs = scanRecords(e=>e.year === y).sort((a,b)=>a.rk-b.rk);
+  $('wrapcard').querySelector('h2').textContent = `${y} season in review`;
+  $('wrapbody').innerHTML =
+    (F.length ? `<div class="trgrp" style="margin-top:0">Final order</div><div class="wrgrid">${F.map(x=>`<div><span style="color:var(--ink3);display:inline-block;min-width:22px">${x.place}.</span> ${x.place===1?'<b>':''}${esc(x.owner)}${x.place===1?'</b>':''}</div>`).join('')}</div>` : '')
+    + (rows.length ? `<div class="trgrp">Honors</div>${rows.join('')}` : '')
+    + `<div class="trgrp">Entered the record book this season</div>`
+    + (recs.length ? `<div id="wraprecs">${recs.map(it=>`<a href="#${it.link}" style="color:inherit;text-decoration:none;display:flex;gap:10px;align-items:baseline;padding:5px 0;border-top:1px solid var(--line);font-size:13px"><span style="font-weight:800;color:var(--bwb);min-width:30px">#${it.rk}</span><span>all-time ${it.label}: ${it.text}</span></a>`).join('')}</div>`
+                   : '<div class="note">Nothing from this season cracked an all-time top 10.</div>')
+    + `<div class="note"><a href="#seasons/${y}" style="color:var(--accent)">Full ${y} season page: standings, weekly scores, brackets →</a></div>`;
+  $('wrapcard').style.display = '';
 })();
 
 // every page carries its own title (the menu labels are the source of truth)

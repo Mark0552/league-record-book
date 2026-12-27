@@ -71,6 +71,12 @@ lg26 = load(2026, "league")
 playoff_start_26 = lg26["settings"]["playoff_week_start"]
 last_scored_26 = lg26["settings"].get("last_scored_leg") or 0
 wb26 = load(2026, "winners_bracket") or []
+# current-season team names by roster id (for the champion / last-place entries
+# that come straight from the bracket before the sheet is updated)
+_users26 = {u["user_id"]: u for u in (load(2026, "users") or [])}
+team = {r["roster_id"]: (((_users26.get(r.get("owner_id")) or {}).get("metadata") or {}).get("team_name")
+                         or (_users26.get(r.get("owner_id")) or {}).get("display_name") or "").strip()
+        for r in (load(2026, "rosters") or [])}
 po_pairs = set()
 for mt in wb26:
     if isinstance(mt.get("t1"), int) and isinstance(mt.get("t2"), int):
@@ -1526,7 +1532,8 @@ for yr in sorted({g["year"] for g in games}):
             clinch_rows[kind].append(dict(owner=t, year=yr, week=wk, of=regweeks, spare=regweeks - wk))
     # regression tripwire: strict clinches/eliminations must agree with reality
     po = [g for g in games if g["year"] == yr and g["type"] == "Playoff"]
-    if po:
+    # (the bye teams only show up in round 2, so wait for it before judging the field)
+    if po and len({g["week"] for g in po}) >= 2:
         field = {g["a"] for g in po} | {g["b"] for g in po}
         w1 = min(g["week"] for g in po)
         rd1 = {g["a"] for g in po if g["week"] == w1} | {g["b"] for g in po if g["week"] == w1}
