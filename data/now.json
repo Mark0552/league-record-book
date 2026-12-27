@@ -5,7 +5,7 @@
    "seed": 1,
    "owner": "Austin",
    "team": "Dern close cliff!",
-   "rec": "10-5",
+   "rec": "10-4",
    "pf": 1648.1,
    "div": "Gooch",
    "leader": true,
@@ -15,7 +15,7 @@
    "seed": 2,
    "owner": "Cliff",
    "team": "The Bull Nutz",
-   "rec": "9-6",
+   "rec": "9-5",
    "pf": 1489.6,
    "div": "Sphincter",
    "leader": true,
@@ -25,7 +25,7 @@
    "seed": 3,
    "owner": "Bob",
    "team": "Fuck Face Stan",
-   "rec": "10-5",
+   "rec": "10-4",
    "pf": 1569.3,
    "div": "Gooch",
    "status": "clinched"
@@ -34,7 +34,7 @@
    "seed": 4,
    "owner": "Lerch",
    "team": "Burrow McCockiner",
-   "rec": "9-6",
+   "rec": "9-5",
    "pf": 1552.0,
    "div": "Sphincter",
    "status": "clinched"
@@ -43,7 +43,7 @@
    "seed": 5,
    "owner": "Martin",
    "team": "Undern da sea",
-   "rec": "9-6",
+   "rec": "9-5",
    "pf": 1596.6,
    "div": "Gooch",
    "status": "clinched"
@@ -52,7 +52,7 @@
    "seed": 6,
    "owner": "Steve",
    "team": "Sam loves Trains",
-   "rec": "7-8",
+   "rec": "7-7",
    "pf": 1591.7,
    "div": "Sphincter",
    "status": "clinched"
@@ -61,7 +61,7 @@
    "seed": 7,
    "owner": "Mark",
    "team": "Deer Jesus its Mark agern",
-   "rec": "7-8",
+   "rec": "7-7",
    "pf": 1530.7,
    "div": "Sphincter",
    "status": "out"
@@ -70,7 +70,7 @@
    "seed": 8,
    "owner": "Clancy",
    "team": "My Team Stinks",
-   "rec": "7-8",
+   "rec": "7-7",
    "pf": 1480.5,
    "div": "Gooch",
    "status": "out"
@@ -79,7 +79,7 @@
    "seed": 9,
    "owner": "Sam",
    "team": "Dernty Martini, One Olave",
-   "rec": "6-9",
+   "rec": "6-8",
    "pf": 1506.6,
    "div": "Gooch",
    "status": "out"
@@ -88,7 +88,7 @@
    "seed": 10,
    "owner": "Luke",
    "team": "\u00a1Viva la REBA-lution!",
-   "rec": "5-10",
+   "rec": "5-9",
    "pf": 1377.3,
    "div": "Sphincter",
    "status": "out"
@@ -97,7 +97,7 @@
    "seed": 11,
    "owner": "Will",
    "team": "Surrounded By Assholes",
-   "rec": "3-12",
+   "rec": "3-11",
    "pf": 1324.9,
    "div": "Sphincter",
    "status": "out"
@@ -106,7 +106,7 @@
    "seed": 12,
    "owner": "Timmy",
    "team": "Un-DERN-fined",
-   "rec": "2-13",
+   "rec": "2-12",
    "pf": 1169.7,
    "div": "Gooch",
    "status": "out"
@@ -658,7 +658,8 @@
     "t2": "Lerch",
     "s1": 53.64,
     "s2": 63.74,
-    "w": "Lerch"
+    "w": null,
+    "live": true
    },
    {
     "m": 4,
@@ -669,7 +670,8 @@
     "t2": "Steve",
     "s1": 42.8,
     "s2": 31.3,
-    "w": "Cliff"
+    "w": null,
+    "live": true
    },
    {
     "m": 5,
@@ -680,7 +682,8 @@
     "t2": "Bob",
     "s1": 31.9,
     "s2": 57.0,
-    "w": "Bob"
+    "w": null,
+    "live": true
    },
    {
     "m": 6,
@@ -737,7 +740,8 @@
     "t2": "Sam",
     "s1": 38.1,
     "s2": 0.0,
-    "w": "Timmy"
+    "w": null,
+    "live": true
    },
    {
     "m": 4,
@@ -748,7 +752,8 @@
     "t2": "Luke",
     "s1": 51.9,
     "s2": 38.7,
-    "w": "Will"
+    "w": null,
+    "live": true
    },
    {
     "m": 5,
@@ -759,7 +764,8 @@
     "t2": "Mark",
     "s1": 18.76,
     "s2": 28.5,
-    "w": "Mark"
+    "w": null,
+    "live": true
    },
    {
     "m": 6,
