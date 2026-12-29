@@ -651,6 +651,36 @@
     "Austin": 33.462,
     "Cliff": 18.495
    }
+  },
+  "17": {
+   "playoffs": {
+    "Mark": 0.0,
+    "Clancy": 0.0,
+    "Will": 0.0,
+    "Sam": 0.0,
+    "Steve": 100.0,
+    "Timmy": 0.0,
+    "Bob": 100.0,
+    "Lerch": 100.0,
+    "Martin": 100.0,
+    "Luke": 0.0,
+    "Austin": 100.0,
+    "Cliff": 100.0
+   },
+   "champ": {
+    "Austin": 33.192,
+    "Lerch": 28.293,
+    "Steve": 19.359,
+    "Cliff": 19.156,
+    "Mark": 0.0,
+    "Clancy": 0.0,
+    "Will": 0.0,
+    "Sam": 0.0,
+    "Timmy": 0.0,
+    "Bob": 0.0,
+    "Martin": 0.0,
+    "Luke": 0.0
+   }
   }
  },
  "clinch": [],
@@ -688,12 +718,7 @@
     "t2": "Lerch",
     "s1": 108.04,
     "s2": 121.74,
-    "w": null,
-    "live": true,
-    "p1": 0.0,
-    "x1": 108.0,
-    "x2": 121.7,
-    "done": true
+    "w": "Lerch"
    },
    {
     "m": 4,
@@ -704,12 +729,7 @@
     "t2": "Steve",
     "s1": 79.2,
     "s2": 92.98,
-    "w": null,
-    "live": true,
-    "p1": 0.0,
-    "x1": 79.2,
-    "x2": 93.0,
-    "done": true
+    "w": "Steve"
    },
    {
     "m": 5,
@@ -720,13 +740,8 @@
     "t2": "Bob",
     "s1": 127.04,
     "s2": 72.9,
-    "w": null,
-    "live": true,
-    "p": 5,
-    "p1": 100.0,
-    "x1": 127.0,
-    "x2": 72.9,
-    "done": true
+    "w": "Martin",
+    "p": 5
    },
    {
     "m": 6,
@@ -785,12 +800,7 @@
     "t2": "Sam",
     "s1": 98.64,
     "s2": 112.92,
-    "w": null,
-    "live": true,
-    "p1": 0.0,
-    "x1": 98.6,
-    "x2": 112.9,
-    "done": true
+    "w": "Sam"
    },
    {
     "m": 4,
@@ -801,12 +811,7 @@
     "t2": "Luke",
     "s1": 119.94,
     "s2": 112.34,
-    "w": null,
-    "live": true,
-    "p1": 100.0,
-    "x1": 119.9,
-    "x2": 112.3,
-    "done": true
+    "w": "Will"
    },
    {
     "m": 5,
@@ -817,13 +822,8 @@
     "t2": "Mark",
     "s1": 89.74,
     "s2": 76.9,
-    "w": null,
-    "live": true,
-    "p": 5,
-    "p1": 100.0,
-    "x1": 89.7,
-    "x2": 76.9,
-    "done": true
+    "w": "Clancy",
+    "p": 5
    },
    {
     "m": 6,
@@ -855,8 +855,8 @@
  "machine": null,
  "phase": "playoffs",
  "po": {
-  "week": 16,
-  "live": true
+  "week": 17,
+  "live": false
  },
  "final": null
 }

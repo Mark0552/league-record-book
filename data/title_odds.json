@@ -1,20 +1,34 @@
 {
- "asof": "playoffs, 2026 (week 16 in progress)",
+ "asof": "playoffs, 2026 (through week 16)",
  "sims": 100000,
  "odds": [
+  {
+   "owner": "Austin",
+   "playoffs": 100.0,
+   "bye": 100.0,
+   "final": 51.29,
+   "champ": 33.192
+  },
   {
    "owner": "Lerch",
    "playoffs": 100.0,
    "bye": 0.0,
-   "final": 100.0,
-   "champ": 63.57
+   "final": 48.71,
+   "champ": 28.293
   },
   {
    "owner": "Steve",
    "playoffs": 100.0,
    "bye": 0.0,
-   "final": 100.0,
-   "champ": 36.43
+   "final": 58.54,
+   "champ": 19.359
+  },
+  {
+   "owner": "Cliff",
+   "playoffs": 100.0,
+   "bye": 100.0,
+   "final": 41.46,
+   "champ": 19.156
   },
   {
    "owner": "Mark",
@@ -71,22 +85,8 @@
    "bye": 0.0,
    "final": 0.0,
    "champ": 0.0
-  },
-  {
-   "owner": "Austin",
-   "playoffs": 100.0,
-   "bye": 100.0,
-   "final": 0.0,
-   "champ": 0.0
-  },
-  {
-   "owner": "Cliff",
-   "playoffs": 100.0,
-   "bye": 100.0,
-   "final": 0.0,
-   "champ": 0.0
   }
  ],
- "live": true,
- "week": 16
+ "live": false,
+ "week": 17
 }
