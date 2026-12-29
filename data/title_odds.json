@@ -14,17 +14,10 @@
    "playoffs": 100.0,
    "bye": 0.0,
    "final": 100.0,
-   "champ": 36.328
+   "champ": 36.329
   },
   {
    "owner": "Austin",
-   "playoffs": 100.0,
-   "bye": 100.0,
-   "final": 0.0,
-   "champ": 0.001
-  },
-  {
-   "owner": "Cliff",
    "playoffs": 100.0,
    "bye": 100.0,
    "final": 0.0,
@@ -83,6 +76,13 @@
    "owner": "Luke",
    "playoffs": 0.0,
    "bye": 0.0,
+   "final": 0.0,
+   "champ": 0.0
+  },
+  {
+   "owner": "Cliff",
+   "playoffs": 100.0,
+   "bye": 100.0,
    "final": 0.0,
    "champ": 0.0
   }
